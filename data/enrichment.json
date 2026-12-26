@@ -1,0 +1,1235 @@
+{
+  "sadat-city": {
+    "cityEn": "Sadat City",
+    "cityAr": "مدينة السادات",
+    "governorateEn": "Menoufia",
+    "governorateAr": "المنوفية"
+  },
+  "6thofoctobertechnologicaluniversity": {
+    "cityEn": "6th of October City",
+    "cityAr": "مدينة 6 أكتوبر",
+    "governorateEn": "Giza",
+    "governorateAr": "الجيزة",
+    "addressEn": "6th of October City, Giza Governorate, Egypt.",
+    "addressAr": "مدينة السادس من أكتوبر، محافظة الجيزة، مصر.",
+    "website": "https://otu.edu.eg/",
+    "latitude": 29.95447,
+    "longitude": 30.96103,
+    "coordinatePrecisionEn": "Approximate campus point from Wikipedia; confirm entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية للحرم الجامعي من ويكيبيديا؛ يُرجى تأكيد البوابة قبل السفر",
+    "locationSource": "https://otu.edu.eg/",
+    "coordinateSource": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_6_%D8%A3%D9%83%D8%AA%D9%88%D8%A8%D8%B1_%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A9"
+  },
+  "acu": {
+    "cityEn": "6th of October City",
+    "cityAr": "مدينة 6 أكتوبر",
+    "governorateEn": "Giza",
+    "governorateAr": "الجيزة",
+    "addressEn": "Banks Complex Street, Fourth Industrial Zone, 6th of October City, Giza Governorate, Egypt.",
+    "addressAr": "شارع مجمع البنوك، المنطقة الصناعية الرابعة، مدينة السادس من أكتوبر، محافظة الجيزة، مصر.",
+    "latitude": 29.93528,
+    "longitude": 30.88278,
+    "coordinatePrecisionEn": "Approximate campus point from Wikipedia; confirm entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية للحرم الجامعي من ويكيبيديا؛ يُرجى تأكيد البوابة قبل السفر",
+    "locationSource": "https://acu.edu.eg/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Ahram_Canadian_University"
+  },
+  "ainshamsnationaluniversity": {
+    "cityEn": "New Administrative Capital",
+    "cityAr": "العاصمة الإدارية الجديدة",
+    "governorateEn": "Cairo",
+    "governorateAr": "القاهرة",
+    "addressEn": "Learning and Innovation Valley, Ain Sokhna Road Entrance, New Administrative Capital, Cairo Governorate, Egypt.",
+    "addressAr": "وادي التعلم والابتكار، مدخل العاصمة الإدارية الجديدة على طريق العين السخنة، محافظة القاهرة، مصر.",
+    "locationSource": "https://www.asu.edu.eg/"
+  },
+  "ain-shams": {
+    "cityEn": "Cairo",
+    "cityAr": "القاهرة",
+    "governorateEn": "Cairo",
+    "governorateAr": "القاهرة"
+  },
+  "alameininternationaluniversity": {
+    "cityEn": "New Alamein City",
+    "cityAr": "مدينة العلمين الجديدة",
+    "governorateEn": "Matrouh",
+    "governorateAr": "مطروح",
+    "addressEn": "District EG1, C4B Road, South-Eastern Region, New Alamein City, Matrouh Governorate, Egypt.",
+    "addressAr": "منطقة EG1، طريق C4B، المنطقة الجنوبية الشرقية، مدينة العلمين الجديدة، محافظة مطروح، مصر.",
+    "latitude": 30.8168,
+    "longitude": 28.9323,
+    "coordinatePrecisionEn": "Approximate campus point from Wikidata/OpenStreetMap; confirm entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية للحرم الجامعي من ويكي بيانات/OpenStreetMap؛ يُرجى تأكيد البوابة قبل السفر",
+    "locationSource": "https://aiu.edu.eg/",
+    "coordinateSource": "https://www.wikidata.org/wiki/Q97302627"
+  },
+  "alexandrianationaluniversity": {
+    "cityEn": "Alexandria",
+    "cityAr": "الإسكندرية",
+    "governorateEn": "Alexandria",
+    "governorateAr": "الإسكندرية",
+    "addressEn": "Alexandria University Campus, Abis, New Smouha, Alexandria Governorate, Egypt.",
+    "addressAr": "حرم جامعة الإسكندرية، أبيس، سموحة الجديدة، محافظة الإسكندرية، مصر.",
+    "latitude": 31.214,
+    "longitude": 29.9761,
+    "coordinatePrecisionEn": "Approximate campus point from Wikipedia; confirm entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية للحرم الجامعي من ويكيبيديا؛ يُرجى تأكيد البوابة قبل السفر",
+    "locationSource": "http://anu.alexu.edu.eg/",
+    "coordinateSource": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A%D8%A9"
+  },
+  "alexandria": {
+    "cityEn": "Alexandria",
+    "cityAr": "الإسكندرية",
+    "governorateEn": "Alexandria",
+    "governorateAr": "الإسكندرية"
+  },
+  "hayah": {
+    "cityEn": "New Cairo",
+    "cityAr": "القاهرة الجديدة",
+    "governorateEn": "Cairo",
+    "governorateAr": "القاهرة",
+    "latitude": 29.975031,
+    "longitude": 31.524554,
+    "coordinatePrecisionEn": "Approximate campus point from Wikipedia; confirm entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية للحرم الجامعي من ويكيبيديا؛ يُرجى تأكيد البوابة قبل السفر",
+    "locationSource": "https://ahuc.edu.eg/",
+    "coordinateSource": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9_(%D9%85%D8%B5%D8%B1)"
+  },
+  "alsalamuniversityinegypt": {
+    "cityEn": "Tanta",
+    "cityAr": "طنطا",
+    "governorateEn": "Gharbia",
+    "governorateAr": "الغربية",
+    "addressEn": "Cairo–Alexandria Agricultural Road, Kafr El-Zayat / Tanta intersection, Gharbia Governorate, Egypt.",
+    "addressAr": "طريق القاهرة–الإسكندرية الزراعي، تقاطع طريق كفر الزيات–طنطا، محافظة الغربية، مصر.",
+    "locationSource": "https://sue.edu.eg/"
+  },
+  "angliaruskinuniversitybranchinegypt": {
+    "cityEn": "New Administrative Capital",
+    "cityAr": "العاصمة الإدارية الجديدة",
+    "governorateEn": "Cairo",
+    "governorateAr": "القاهرة",
+    "addressEn": "Hosted at the Universities of Canada in Egypt (UOC) Complex, Plot X1-05, New Administrative Capital, Cairo Governorate, Egypt.",
+    "addressAr": "مجمع الجامعات الكندية في مصر (UOC)، قطعة X1-05، العاصمة الإدارية الجديدة، محافظة القاهرة، مصر.",
+    "latitude": 30.0291,
+    "longitude": 31.712562,
+    "coordinatePrecisionEn": "Approximate hosting-campus point decoded from Open Location Code 8G2H2PH7+J2W (UOC complex); confirm entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية لمجمع الاستضافة (الجامعات الكندية في مصر) من رمز الموقع المفتوح 8G2H2PH7+J2W؛ يُرجى تأكيد البوابة قبل السفر",
+    "locationSource": "https://sis.gov.eg/en/egyptians-abroad-portal/education/university-education/updated-list-of-accredited-higher-education-institutions/",
+    "coordinateSource": "https://www.uofcanada.edu.eg/"
+  },
+  "arabacademyforsciencetechnologyandmaritimetransport": {
+    "cityEn": "Alexandria",
+    "cityAr": "الإسكندرية",
+    "governorateEn": "Alexandria",
+    "governorateAr": "الإسكندرية",
+    "addressEn": "Abu Qir Main Campus, Alexandria (with branches in Miami, New Alamein, Heliopolis, Dokki, Smart Village, Port Said, and Aswan).",
+    "addressAr": "المقر الرئيسي بأبي قير، الإسكندرية (مع فروع في ميامي والعلمين الجديدة ومصر الجديدة والدقي والقرية الذكية وبورسعيد وأسوان).",
+    "latitude": 31.3099,
+    "longitude": 30.0653,
+    "coordinatePrecisionEn": "Approximate Abu Qir main campus point from Wikipedia; confirm branch campus before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية للمقر الرئيسي بأبي قير من ويكيبيديا؛ يُرجى تأكيد الفرع قبل السفر",
+    "locationSource": "https://aast.edu/ar/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Arab_Academy_for_Science,_Technology_and_Maritime_Transport"
+  },
+  "arabopenuniversityegypt": {
+    "cityEn": "El Shorouk City",
+    "cityAr": "مدينة الشروق",
+    "governorateEn": "Cairo",
+    "governorateAr": "القاهرة",
+    "addressEn": "Km 37, Cairo–Suez Road, 2nd District, Services Center No. 20 (behind El Shorouk City Hall), El Shorouk City, Cairo Governorate, Egypt.",
+    "addressAr": "الكيلو 37 طريق القاهرة–السويس، الحي الثاني، مركز الخدمات رقم 20 (خلف جهاز مدينة الشروق)، مدينة الشروق، محافظة القاهرة، مصر.",
+    "latitude": 30.155,
+    "longitude": 31.6128,
+    "coordinatePrecisionEn": "Approximate campus point from Wikimapia; confirm entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية للحرم الجامعي من Wikimapia؛ يُرجى تأكيد البوابة قبل السفر",
+    "locationSource": "https://www.aou.edu.eg/Pages/default.aspx",
+    "coordinateSource": "https://wikimapia.org/"
+  },
+  "arish": {
+    "cityEn": "Arish",
+    "cityAr": "العريش",
+    "governorateEn": "North Sinai",
+    "governorateAr": "شمال سيناء"
+  },
+  "assiutinternationaltechnologicaluniversity": {
+    "cityEn": "Assiut",
+    "cityAr": "أسيوط",
+    "governorateEn": "Assiut",
+    "governorateAr": "أسيوط",
+    "addressEn": "Integrated Technical Education Cluster (ITEC), Qasr El-Eini Street, Al-Walidiya, Assiut, Assiut Governorate, Egypt.",
+    "addressAr": "مجمع التعليم التكنولوجي المتكامل، شارع القصر العيني، الوليدية القبلية، قسم ثان أسيوط، محافظة أسيوط، مصر.",
+    "locationSource": "https://scu.eg/"
+  },
+  "assiutnationaluniversity": {
+    "cityEn": "New Assiut City",
+    "cityAr": "مدينة أسيوط الجديدة",
+    "governorateEn": "Assiut",
+    "governorateAr": "أسيوط",
+    "addressEn": "New Assiut City, Assiut Governorate, Egypt.",
+    "addressAr": "مدينة أسيوط الجديدة، محافظة أسيوط، مصر.",
+    "latitude": 27.27502,
+    "longitude": 31.27426,
+    "coordinatePrecisionEn": "Approximate campus point from Wikipedia/Wikidata; confirm entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية للحرم الجامعي من ويكيبيديا/ويكي بيانات؛ يُرجى تأكيد البوابة قبل السفر",
+    "locationSource": "http://asnu.edu.eg/",
+    "coordinateSource": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A3%D8%B3%D9%8A%D9%88%D8%B7_%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A%D8%A9"
+  },
+  "assuit": {
+    "cityEn": "Assiut",
+    "cityAr": "أسيوط",
+    "governorateEn": "Assiut",
+    "governorateAr": "أسيوط"
+  },
+  "aswan": {
+    "cityEn": "Aswan",
+    "cityAr": "أسوان",
+    "governorateEn": "Aswan",
+    "governorateAr": "أسوان"
+  },
+  "bua": {
+    "cityEn": "New Nasser City",
+    "cityAr": "مدينة ناصر الجديدة",
+    "governorateEn": "Assiut",
+    "governorateAr": "أسيوط",
+    "addressEn": "Badr University Project, New Nasser City, West of Assiut, Assiut Governorate, Egypt.",
+    "addressAr": "مشروع جامعة بدر، مدينة ناصر الجديدة، غرب أسيوط، محافظة أسيوط، مصر.",
+    "locationSource": "https://bua.edu.eg/"
+  },
+  "buc": {
+    "cityEn": "Badr City",
+    "cityAr": "مدينة بدر",
+    "governorateEn": "Cairo",
+    "governorateAr": "القاهرة",
+    "addressEn": "Entertainment Area, Badr City, Cairo Governorate, Egypt.",
+    "addressAr": "المنطقة الترفيهية، مدينة بدر، محافظة القاهرة، مصر.",
+    "locationSource": "https://buc.edu.eg/"
+  },
+  "badyauniversity": {
+    "cityEn": "October Gardens",
+    "cityAr": "حدائق أكتوبر",
+    "governorateEn": "Giza",
+    "governorateAr": "الجيزة",
+    "addressEn": "Badya City, South of Al Wahat Road, October Gardens, Giza Governorate 3256201, Egypt.",
+    "addressAr": "مدينة باديا، جنوب طريق الواحات، حدائق أكتوبر، محافظة الجيزة 3256201، مصر.",
+    "locationSource": "https://www.badyauni.edu.eg/"
+  },
+  "banhanationaluniversity": {
+    "cityEn": "Obour City",
+    "cityAr": "مدينة العبور",
+    "governorateEn": "Qalyubia",
+    "governorateAr": "القليوبية",
+    "addressEn": "Entertainment District, Main Obour Axis, Obour City, Qalyubia Governorate, Egypt.",
+    "addressAr": "الحي الترفيهي، المحور الرئيسي لمدينة العبور، مدينة العبور، محافظة القليوبية، مصر.",
+    "latitude": 30.24416,
+    "longitude": 31.45745,
+    "coordinatePrecisionEn": "Approximate campus point from Wikipedia/Wikidata; confirm entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية للحرم الجامعي من ويكيبيديا/ويكي بيانات؛ يُرجى تأكيد البوابة قبل السفر",
+    "locationSource": "https://bnu.bu.edu.eg/",
+    "coordinateSource": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A8%D9%86%D9%87%D8%A7_%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A%D8%A9"
+  },
+  "banha": {
+    "cityEn": "Benha",
+    "cityAr": "بنها",
+    "governorateEn": "Qalyubia",
+    "governorateAr": "القليوبية"
+  },
+  "benisuefnationaluniversity": {
+    "cityEn": "New Beni Suef City",
+    "cityAr": "مدينة بني سويف الجديدة",
+    "governorateEn": "Beni Suef",
+    "governorateAr": "بني سويف",
+    "addressEn": "East of the Nile (330-Feddan University Complex, Bayyad Al Arab), New Beni Suef City, Beni Suef Governorate, Egypt.",
+    "addressAr": "شرق النيل (مجمع الجامعات بمساحة 330 فدانًا، بياض العرب)، مدينة بني سويف الجديدة، محافظة بني سويف، مصر.",
+    "latitude": 29.034722,
+    "longitude": 31.121944,
+    "coordinatePrecisionEn": "Approximate campus point from Wikipedia; confirm entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية للحرم الجامعي من ويكيبيديا؛ يُرجى تأكيد البوابة قبل السفر",
+    "locationSource": "http://nu.bsu.edu.eg/",
+    "coordinateSource": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A8%D9%86%D9%8A_%D8%B3%D9%88%D9%8A%D9%81_%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A%D8%A9"
+  },
+  "benisueftechnologicaluniversity": {
+    "cityEn": "New Beni Suef City",
+    "cityAr": "مدينة بني سويف الجديدة",
+    "governorateEn": "Beni Suef",
+    "governorateAr": "بني سويف",
+    "addressEn": "1st District, 1st Neighborhood, Narges Street (off Bayram Al-Tunisi St.), opposite Nahda University, East of the Nile, New Beni Suef City, Beni Suef Governorate, Egypt.",
+    "addressAr": "الحي الأول، المجاورة الأولى، شارع النرجس المتفرع من شارع بيرم التونسي، أمام جامعة النهضة، شرق النيل، مدينة بني سويف الجديدة، محافظة بني سويف، مصر.",
+    "locationSource": "https://btu.edu.eg/"
+  },
+  "beni-suef": {
+    "cityEn": "Beni Suef",
+    "cityAr": "بني سويف",
+    "governorateEn": "Beni Suef",
+    "governorateAr": "بني سويف"
+  },
+  "berlinuniversityofappliedsciences": {
+    "cityEn": "El Gouna",
+    "cityAr": "الجونة",
+    "governorateEn": "Red Sea",
+    "governorateAr": "البحر الأحمر",
+    "addressEn": "TU Berlin Campus El Gouna, Mohamed Ibrahim Kamel Street, El Gouna, Red Sea Governorate, Egypt.",
+    "addressAr": "حرم جامعة برلين التقنية بالجونة، شارع محمد إبراهيم كامل، الجونة، محافظة البحر الأحمر، مصر.",
+    "website": "https://www.campus-elgouna.tu-berlin.de/",
+    "latitude": 27.3983,
+    "longitude": 33.6692,
+    "coordinatePrecisionEn": "Approximate campus point from Wikimapia; confirm entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية للحرم الجامعي من Wikimapia؛ يُرجى تأكيد البوابة قبل السفر",
+    "locationSource": "https://www.campus-elgouna.tu-berlin.de/",
+    "coordinateSource": "https://wikimapia.org/"
+  },
+  "borgelarabtechnologicaluniversity": {
+    "cityEn": "New Borg El Arab City",
+    "cityAr": "مدينة برج العرب الجديدة",
+    "governorateEn": "Alexandria",
+    "governorateAr": "الإسكندرية",
+    "addressEn": "Universities District, New Borg El Arab City, Alexandria Governorate, Egypt.",
+    "addressAr": "منطقة الجامعات، مدينة برج العرب الجديدة، محافظة الإسكندرية، مصر.",
+    "latitude": 30.8577,
+    "longitude": 29.5717,
+    "coordinatePrecisionEn": "Approximate campus point from Wikipedia; confirm entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية للحرم الجامعي من ويكيبيديا؛ يُرجى تأكيد البوابة قبل السفر",
+    "locationSource": "https://batechu.com/",
+    "coordinateSource": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A8%D8%B1%D8%AC_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8_%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A9"
+  },
+  "caironationaluniversity": {
+    "cityEn": "6th of October City",
+    "cityAr": "مدينة 6 أكتوبر",
+    "governorateEn": "Giza",
+    "governorateAr": "الجيزة",
+    "addressEn": "Waslet Dahshour Road (opposite Sheikh Zayed City), 6th of October City, Giza Governorate, Egypt.",
+    "addressAr": "طريق وصلة دهشور (مقابل مدينة الشيخ زايد)، مدينة السادس من أكتوبر، محافظة الجيزة، مصر.",
+    "locationSource": "https://cnu.cu.edu.eg/Home"
+  },
+  "cairo": {
+    "cityEn": "Giza",
+    "cityAr": "الجيزة",
+    "governorateEn": "Giza",
+    "governorateAr": "الجيزة"
+  },
+  "capital": {
+    "cityEn": "Helwan",
+    "cityAr": "حلوان",
+    "governorateEn": "Cairo",
+    "governorateAr": "القاهرة"
+  },
+  "city-cairo": {
+    "cityEn": "Badr City",
+    "cityAr": "مدينة بدر",
+    "governorateEn": "Cairo",
+    "governorateAr": "القاهرة"
+  },
+  "coventryuniversitybranchinegypt": {
+    "cityEn": "New Administrative Capital",
+    "cityAr": "العاصمة الإدارية الجديدة",
+    "governorateEn": "Cairo",
+    "governorateAr": "القاهرة",
+    "addressEn": "The Knowledge Hub Universities (TKH), Residential Area 7 (R7), New Administrative Capital, Cairo Governorate, Egypt.",
+    "addressAr": "مؤسسة جامعات المعرفة الدولية (TKH)، الحي السكني السابع (R7)، العاصمة الإدارية الجديدة، محافظة القاهرة، مصر.",
+    "locationSource": "https://tkh.edu.eg/"
+  },
+  "damanhournationaluniversity": {
+    "cityEn": "Delengat",
+    "cityAr": "الدلنجات",
+    "governorateEn": "Beheira",
+    "governorateAr": "البحيرة"
+  },
+  "damanhour": {
+    "cityEn": "Damanhour",
+    "cityAr": "دمنهور",
+    "governorateEn": "Beheira",
+    "governorateAr": "البحيرة"
+  },
+  "damiettanationaluniversity": {
+    "cityEn": "New Damietta",
+    "cityAr": "دمياط الجديدة",
+    "governorateEn": "Damietta",
+    "governorateAr": "دمياط",
+    "addressEn": "New Damietta City, Damietta Governorate, Egypt.",
+    "addressAr": "مدينة دمياط الجديدة، محافظة دمياط، مصر.",
+    "locationSource": "https://www.dam-nu.edu.eg/"
+  },
+  "damietta": {
+    "cityEn": "New Damietta",
+    "cityAr": "دمياط الجديدة",
+    "governorateEn": "Damietta",
+    "governorateAr": "دمياط"
+  },
+  "deltatechnologicaluniversity": {
+    "cityEn": "Quesna",
+    "cityAr": "قويسنا",
+    "governorateEn": "Menoufia",
+    "governorateAr": "المنوفية",
+    "addressEn": "Industrial Zone, Quesna City, Menoufia Governorate, Egypt.",
+    "addressAr": "المنطقة الصناعية، مدينة قويسنا، محافظة المنوفية، مصر.",
+    "latitude": 30.540778,
+    "longitude": 31.170139,
+    "coordinatePrecisionEn": "Approximate campus point from Wikipedia; confirm entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية للحرم الجامعي من ويكيبيديا؛ يُرجى تأكيد البوابة قبل السفر",
+    "locationSource": "https://dtu.edu.eg/",
+    "coordinateSource": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D8%AF%D9%84%D8%AA%D8%A7_%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A9"
+  },
+  "delta": {
+    "cityEn": "Gamasa",
+    "cityAr": "جمصة",
+    "governorateEn": "Dakahlia",
+    "governorateAr": "الدقهلية"
+  },
+  "deraya": {
+    "cityEn": "New Minya City",
+    "cityAr": "مدينة المنيا الجديدة",
+    "governorateEn": "Minya",
+    "governorateAr": "المنيا"
+  },
+  "eastportsaidnationaluniversity": {
+    "cityEn": "Salam Misr City",
+    "cityAr": "مدينة سلام مصر",
+    "governorateEn": "Port Said",
+    "governorateAr": "بورسعيد",
+    "addressEn": "Salam Misr City, East Port Said, Port Said Governorate, Egypt.",
+    "addressAr": "مدينة سلام مصر، شرق بورسعيد، محافظة بورسعيد، مصر.",
+    "latitude": 31.0216,
+    "longitude": 32.627,
+    "coordinatePrecisionEn": "Approximate campus point from Wikipedia/Wikidata; confirm entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية للحرم الجامعي من ويكيبيديا/ويكي بيانات؛ يُرجى تأكيد البوابة قبل السفر",
+    "locationSource": "https://epsu.edu.eg/",
+    "coordinateSource": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%B4%D8%B1%D9%82_%D8%A8%D9%88%D8%B1%D8%B3%D8%B9%D9%8A%D8%AF_%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A%D8%A9"
+  },
+  "eastportsaidtechnologicaluniversity": {
+    "cityEn": "Salam Misr City",
+    "cityAr": "مدينة سلام مصر",
+    "governorateEn": "Port Said",
+    "governorateAr": "بورسعيد",
+    "addressEn": "Salam Misr City, East Port Said, Port Said Governorate, Egypt.",
+    "addressAr": "مدينة سلام مصر، شرق بورسعيد، محافظة بورسعيد، مصر.",
+    "latitude": 31.019722,
+    "longitude": 32.621944,
+    "coordinatePrecisionEn": "Approximate campus point from Wikipedia; confirm entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية للحرم الجامعي من ويكيبيديا؛ يُرجى تأكيد البوابة قبل السفر",
+    "locationSource": "https://ept.edu.eg/",
+    "coordinateSource": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%B4%D8%B1%D9%82_%D8%A8%D9%88%D8%B1%D8%B3%D8%B9%D9%8A%D8%AF_%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A9"
+  },
+  "egyptinternationaltechnologicaluniversity": {
+    "cityEn": "Cairo",
+    "cityAr": "القاهرة",
+    "governorateEn": "Cairo",
+    "governorateAr": "القاهرة",
+    "addressEn": "39 El-Sawah Street, Al-Amiriya Integrated Technological Education Cluster, Cairo Governorate, Egypt.",
+    "addressAr": "39 شارع السواح، مجمع الأميرية للتعليم التكنولوجي المتكامل، محافظة القاهرة، مصر.",
+    "locationSource": "https://portal.mohesr.gov.eg/"
+  },
+  "egyptuniversityofinformatics": {
+    "cityEn": "New Administrative Capital",
+    "cityAr": "العاصمة الإدارية الجديدة",
+    "governorateEn": "Cairo",
+    "governorateAr": "القاهرة",
+    "addressEn": "Knowledge City, New Administrative Capital, Cairo Governorate, Egypt.",
+    "addressAr": "مدينة المعرفة، العاصمة الإدارية الجديدة، محافظة القاهرة، مصر.",
+    "latitude": 30.023556,
+    "longitude": 31.707833,
+    "coordinatePrecisionEn": "Approximate campus point from Wikipedia/Wikidata; confirm entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية للحرم الجامعي من ويكيبيديا/ويكي بيانات؛ يُرجى تأكيد البوابة قبل السفر",
+    "locationSource": "https://eui.edu.eg/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Egypt_University_of_Informatics"
+  },
+  "egyptjapanuniversityofscienceandtechnology": {
+    "cityEn": "New Borg El Arab City",
+    "cityAr": "مدينة برج العرب الجديدة",
+    "governorateEn": "Alexandria",
+    "governorateAr": "الإسكندرية",
+    "addressEn": "Universities Area, New Borg El Arab City, Alexandria Governorate 21934, Egypt.",
+    "addressAr": "منطقة الجامعات، مدينة برج العرب الجديدة، محافظة الإسكندرية 21934، مصر.",
+    "latitude": 30.86,
+    "longitude": 29.563583,
+    "coordinatePrecisionEn": "Approximate campus point from Wikipedia; confirm entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية للحرم الجامعي من ويكيبيديا؛ يُرجى تأكيد البوابة قبل السفر",
+    "locationSource": "https://www.ejust.edu.eg/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Egypt-Japan_University_of_Science_and_Technology"
+  },
+  "ecu": {
+    "cityEn": "Cairo",
+    "cityAr": "القاهرة",
+    "governorateEn": "Cairo",
+    "governorateAr": "القاهرة"
+  },
+  "egyptianelearninguniversity": {
+    "cityEn": "Giza",
+    "cityAr": "الجيزة",
+    "governorateEn": "Giza",
+    "governorateAr": "الجيزة",
+    "addressEn": "33 Al Mesaha Street, Dokki, Giza Governorate, Egypt.",
+    "addressAr": "33 شارع المساحة، الدقي، محافظة الجيزة، مصر.",
+    "latitude": 30.0378,
+    "longitude": 31.2168,
+    "coordinatePrecisionEn": "Approximate headquarters point from Wikipedia; confirm study center before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية للمقر الرئيسي من ويكيبيديا؛ يُرجى تأكيد المركز الدراسي قبل السفر",
+    "locationSource": "https://www.eelu.edu.eg/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Egyptian_E-Learning_University"
+  },
+  "eru": {
+    "cityEn": "Badr City",
+    "cityAr": "مدينة بدر",
+    "governorateEn": "Cairo",
+    "governorateAr": "القاهرة"
+  },
+  "egyptianuniversityinelalamein": {
+    "cityEn": "New Alamein City",
+    "cityAr": "مدينة العلمين الجديدة",
+    "governorateEn": "Matrouh",
+    "governorateAr": "مطروح",
+    "addressEn": "Tel El Eis Area, New Alamein City, Matrouh Governorate, Egypt.",
+    "addressAr": "منطقة تل العيس، مدينة العلمين الجديدة، محافظة مطروح، مصر.",
+    "locationSource": "https://eua.edu.eg/"
+  },
+  "riada": {
+    "cityEn": "Sadat City",
+    "cityAr": "مدينة السادات",
+    "governorateEn": "Menoufia",
+    "governorateAr": "المنوفية"
+  },
+  "new-salhia": {
+    "cityEn": "New Salhia City",
+    "cityAr": "مدينة الصالحية الجديدة",
+    "governorateEn": "Sharqia",
+    "governorateAr": "الشرقية"
+  },
+  "elsewedyuniversityoftechnology": {
+    "cityEn": "10th of Ramadan City",
+    "cityAr": "مدينة العاشر من رمضان",
+    "governorateEn": "Sharqia",
+    "governorateAr": "الشرقية",
+    "addressEn": "Km 51, Cairo–Ismailia Desert Road, 10th of Ramadan City, Sharqia Governorate, Egypt.",
+    "addressAr": "الكيلو 51 طريق القاهرة–الإسماعيلية الصحراوي، مدينة العاشر من رمضان، محافظة الشرقية، مصر.",
+    "latitude": 30.232857,
+    "longitude": 31.702462,
+    "coordinatePrecisionEn": "Approximate campus point from Wikipedia; confirm entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية للحرم الجامعي من ويكيبيديا؛ يُرجى تأكيد البوابة قبل السفر",
+    "locationSource": "https://sut.edu.eg/",
+    "coordinateSource": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%AF%D9%8A_%D9%84%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7"
+  },
+  "eslscauniversityegypt": {
+    "cityEn": "Giza",
+    "cityAr": "الجيزة",
+    "governorateEn": "Giza",
+    "governorateAr": "الجيزة",
+    "addressEn": "Pyramids Heights, Building B06, Km 22 Cairo–Alexandria Desert Road, Giza (with campuses in Dokki and Heliopolis).",
+    "addressAr": "بيراميدز هايتس، مبنى B06، الكيلو 22 طريق القاهرة–الإسكندرية الصحراوي، الجيزة (مع فروع في الدقي ومصر الجديدة).",
+    "locationSource": "https://eslsca.edu.eg/"
+  },
+  "fayouminternationaltechnologicaluniversity": {
+    "cityEn": "Fayoum",
+    "cityAr": "الفيوم",
+    "governorateEn": "Fayoum",
+    "governorateAr": "الفيوم",
+    "addressEn": "Integrated Technical Education Cluster (ITEC), Demo, Fayoum Governorate, Egypt.",
+    "addressAr": "مجمع التعليم التكنولوجي المتكامل بدمو، محافظة الفيوم، مصر.",
+    "locationSource": "https://scu.eg/"
+  },
+  "fayoumnationaluniversity": {
+    "cityEn": "New Fayoum City",
+    "cityAr": "مدينة الفيوم الجديدة",
+    "governorateEn": "Fayoum",
+    "governorateAr": "الفيوم",
+    "addressEn": "New Fayoum City, Cairo–Assiut Western Desert Road, Fayoum Governorate, Egypt.",
+    "addressAr": "مدينة الفيوم الجديدة، طريق القاهرة–أسيوط الصحراوي الغربي، محافظة الفيوم، مصر.",
+    "locationSource": "https://fnu.edu.eg/"
+  },
+  "fayoum": {
+    "cityEn": "Fayoum",
+    "cityAr": "الفيوم",
+    "governorateEn": "Fayoum",
+    "governorateAr": "الفيوم",
+    "latitude": 29.32111,
+    "longitude": 30.83556,
+    "coordinatePrecisionEn": "Approximate main campus point from Wikipedia/Wikidata (fixes swapped lat/lng); confirm entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية للحرم الرئيسي من ويكيبيديا/ويكي بيانات (تصحيح خطأ تبديل الإحداثيات)؛ يُرجى تأكيد البوابة قبل السفر",
+    "coordinateSource": "https://www.wikidata.org/wiki/Q4118050"
+  },
+  "frenchuniversityinegypt": {
+    "cityEn": "El Shorouk City",
+    "cityAr": "مدينة الشروق",
+    "governorateEn": "Cairo",
+    "governorateAr": "القاهرة",
+    "addressEn": "Km 37, Cairo–Ismailia Desert Road, El Shorouk City, Cairo Governorate, Egypt.",
+    "addressAr": "الكيلو 37 طريق القاهرة–الإسماعيلية الصحراوي، مدينة الشروق، محافظة القاهرة، مصر.",
+    "latitude": 30.150278,
+    "longitude": 31.606389,
+    "coordinatePrecisionEn": "Approximate campus point from Wikipedia; confirm entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية للحرم الجامعي من ويكيبيديا؛ يُرجى تأكيد البوابة قبل السفر",
+    "locationSource": "https://ufe.edu.eg/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/French_University_of_Egypt"
+  },
+  "future": {
+    "cityEn": "New Cairo",
+    "cityAr": "القاهرة الجديدة",
+    "governorateEn": "Cairo",
+    "governorateAr": "القاهرة"
+  },
+  "galalauniversitygu": {
+    "cityEn": "Galala City",
+    "cityAr": "مدينة الجلالة",
+    "governorateEn": "Suez",
+    "governorateAr": "السويس",
+    "addressEn": "Galala Plateau, Attaka, Suez Governorate, Egypt.",
+    "addressAr": "هضبة الجلالة، عتاقة، محافظة السويس، مصر.",
+    "latitude": 29.429167,
+    "longitude": 32.400278,
+    "coordinatePrecisionEn": "Approximate campus point from Wikimapia; confirm entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية للحرم الجامعي من Wikimapia؛ يُرجى تأكيد البوابة قبل السفر",
+    "locationSource": "https://www.gu.edu.eg/",
+    "coordinateSource": "https://wikimapia.org/"
+  },
+  "germaninternationaluniversity": {
+    "cityEn": "New Administrative Capital",
+    "cityAr": "العاصمة الإدارية الجديدة",
+    "governorateEn": "Cairo",
+    "governorateAr": "القاهرة",
+    "addressEn": "Regional Ring Road, New Administrative Capital, Cairo Governorate, Egypt.",
+    "addressAr": "الطريق الدائري الإقليمي، العاصمة الإدارية الجديدة، محافظة القاهرة، مصر.",
+    "locationSource": "https://www.giu-uni.de/"
+  },
+  "guc": {
+    "cityEn": "New Cairo",
+    "cityAr": "القاهرة الجديدة",
+    "governorateEn": "Cairo",
+    "governorateAr": "القاهرة"
+  },
+  "heliopolis": {
+    "cityEn": "Cairo",
+    "cityAr": "القاهرة",
+    "governorateEn": "Cairo",
+    "governorateAr": "القاهرة"
+  },
+  "helwannationaluniversity": {
+    "cityEn": "Helwan",
+    "cityAr": "حلوان",
+    "governorateEn": "Cairo",
+    "governorateAr": "القاهرة",
+    "addressEn": "Helwan University Campus, Ain Helwan, Helwan, Cairo Governorate, Egypt.",
+    "addressAr": "حرم جامعة حلوان، عين حلوان، حلوان، محافظة القاهرة، مصر.",
+    "latitude": 29.87052,
+    "longitude": 31.31688,
+    "coordinatePrecisionEn": "Approximate campus point from OpenStreetMap/Mapcarta; confirm entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية للحرم الجامعي من OpenStreetMap/Mapcarta؛ يُرجى تأكيد البوابة قبل السفر",
+    "locationSource": "http://www.hnu.edu.eg/",
+    "coordinateSource": "https://mapcarta.com/"
+  },
+  "horus": {
+    "cityEn": "New Damietta",
+    "cityAr": "دمياط الجديدة",
+    "governorateEn": "Damietta",
+    "governorateAr": "دمياط"
+  },
+  "hurghada": {
+    "cityEn": "Hurghada",
+    "cityAr": "الغردقة",
+    "governorateEn": "Red Sea",
+    "governorateAr": "البحر الأحمر"
+  },
+  "innovation": {
+    "cityEn": "10th of Ramadan City",
+    "cityAr": "مدينة العاشر من رمضان",
+    "governorateEn": "Sharqia",
+    "governorateAr": "الشرقية"
+  },
+  "internationaluniversityforscienceartsandtechnology": {
+    "cityEn": "New Administrative Capital",
+    "cityAr": "العاصمة الإدارية الجديدة",
+    "governorateEn": "Cairo",
+    "governorateAr": "القاهرة",
+    "addressEn": "New Administrative Capital, Cairo Governorate, Egypt (established by Presidential Decree No. 18 of 2026).",
+    "addressAr": "العاصمة الإدارية الجديدة، محافظة القاهرة، مصر (أُنشئت بالقرار الجمهوري رقم 18 لسنة 2026).",
+    "locationSource": "https://sis.gov.eg/en/egyptians-abroad-portal/education/university-education/updated-list-of-accredited-higher-education-institutions/"
+  },
+  "kafrelsheikhnationaluniversity": {
+    "cityEn": "Kafr El Sheikh",
+    "cityAr": "كفر الشيخ",
+    "governorateEn": "Kafr El Sheikh",
+    "governorateAr": "كفر الشيخ",
+    "addressEn": "Kafr El Sheikh City, Kafr El Sheikh Governorate, Egypt.",
+    "addressAr": "مدينة كفر الشيخ، محافظة كفر الشيخ، مصر.",
+    "locationSource": "https://knu.edu.eg/"
+  },
+  "kafr-el-sheikh": {
+    "cityEn": "Kafr El Sheikh",
+    "cityAr": "كفر الشيخ",
+    "governorateEn": "Kafr El Sheikh",
+    "governorateAr": "كفر الشيخ"
+  },
+  "kazanfederaluniversitybranchinegypt": {
+    "cityEn": "Cairo",
+    "cityAr": "القاهرة",
+    "governorateEn": "Cairo",
+    "governorateAr": "القاهرة",
+    "addressEn": "Wadi El Nile Medical Complex, behind Al-Qubba Republican Palace, Kobry El Qobba, Cairo Governorate, Egypt.",
+    "addressAr": "مجمع وادي النيل الطبي، خلف قصر القبة الرئاسي، كوبري القبة، محافظة القاهرة، مصر.",
+    "website": "https://kfu.edu.eg/",
+    "latitude": 30.09911,
+    "longitude": 31.29487,
+    "coordinatePrecisionEn": "Approximate Wadi El Nile Medical Complex point from OpenStreetMap/Mapcarta; confirm campus entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية لمجمع وادي النيل الطبي من OpenStreetMap/Mapcarta؛ يُرجى تأكيد بوابة الفرع قبل السفر",
+    "locationSource": "https://kfu.edu.eg/",
+    "coordinateSource": "https://mapcarta.com/"
+  },
+  "kingsalmaninternationaluniversity": {
+    "cityEn": "El Tor",
+    "cityAr": "طور سيناء",
+    "governorateEn": "South Sinai",
+    "governorateAr": "جنوب سيناء",
+    "addressEn": "Sahely Road, El Tor, South Sinai Governorate, Egypt (with branch campuses in Ras Sudr and Sharm El Sheikh).",
+    "addressAr": "طريق الساحل، طور سيناء، محافظة جنوب سيناء، مصر (مع فرعين في رأس سدر وشرم الشيخ).",
+    "latitude": 29.58899,
+    "longitude": 32.77364,
+    "coordinatePrecisionEn": "Approximate Ras Sudr branch campus point from Wikipedia/Wikidata (KSIU operates campuses in El Tor, Ras Sudr, and Sharm El Sheikh); confirm campus before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية لفرع رأس سدر من ويكيبيديا/ويكي بيانات (للجامعة فروع في طور سيناء ورأس سدر وشرم الشيخ)؛ يُرجى تأكيد الفرع قبل السفر",
+    "locationSource": "https://ksiu.edu.eg/ar/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/King_Salman_International_University"
+  },
+  "lotusuniversity": {
+    "cityEn": "New Minya City",
+    "cityAr": "مدينة المنيا الجديدة",
+    "governorateEn": "Minya",
+    "governorateAr": "المنيا"
+  },
+  "luxornationaluniversity": {
+    "cityEn": "New Taiba City",
+    "cityAr": "مدينة طيبة الجديدة",
+    "governorateEn": "Luxor",
+    "governorateAr": "الأقصر",
+    "addressEn": "New Taiba City, next to Faculty of Science and Future Schools, Luxor Governorate, Egypt.",
+    "addressAr": "مدينة طيبة الجديدة، بجوار كلية العلوم ومدارس المستقبل، محافظة الأقصر، مصر.",
+    "locationSource": "https://lnu.luxor.edu.eg/"
+  },
+  "luxor": {
+    "cityEn": "Luxor",
+    "cityAr": "الأقصر",
+    "governorateEn": "Luxor",
+    "governorateAr": "الأقصر"
+  },
+  "mansouranationaluniversity": {
+    "cityEn": "Gamasa",
+    "cityAr": "جمصة",
+    "governorateEn": "Dakahlia",
+    "governorateAr": "الدقهلية"
+  },
+  "mansoura": {
+    "cityEn": "Mansoura",
+    "cityAr": "المنصورة",
+    "governorateEn": "Dakahlia",
+    "governorateAr": "الدقهلية"
+  },
+  "matrouh": {
+    "cityEn": "Marsa Matrouh",
+    "cityAr": "مرسى مطروح",
+    "governorateEn": "Matrouh",
+    "governorateAr": "مطروح"
+  },
+  "may": {
+    "cityEn": "15th of May City",
+    "cityAr": "مدينة 15 مايو",
+    "governorateEn": "Cairo",
+    "governorateAr": "القاهرة"
+  },
+  "memphisuniversity": {
+    "cityEn": "New Cairo",
+    "cityAr": "القاهرة الجديدة",
+    "governorateEn": "Cairo",
+    "governorateAr": "القاهرة"
+  },
+  "menoufia": {
+    "cityEn": "Shebin El Kom",
+    "cityAr": "شبين الكوم",
+    "governorateEn": "Menoufia",
+    "governorateAr": "المنوفية"
+  },
+  "menoufianationaluniversity": {
+    "cityEn": "Birket El Sab",
+    "cityAr": "بركة السبع",
+    "governorateEn": "Menoufia",
+    "governorateAr": "المنوفية",
+    "addressEn": "Km 70, Cairo–Alexandria Agricultural Road, Tokh Tanbisha, Birket El Sab, Menoufia Governorate, Egypt.",
+    "addressAr": "الكيلو 70 طريق القاهرة–الإسكندرية الزراعي، طوخ طنبشا، مركز بركة السبع، محافظة المنوفية، مصر.",
+    "locationSource": "https://mnu.menofia.education/"
+  },
+  "merit": {
+    "cityEn": "New Sohag City",
+    "cityAr": "مدينة سوهاج الجديدة",
+    "governorateEn": "Sohag",
+    "governorateAr": "سوهاج"
+  },
+  "minianationaluniversitymnu": {
+    "cityEn": "New Minya City",
+    "cityAr": "مدينة المنيا الجديدة",
+    "governorateEn": "Minya",
+    "governorateAr": "المنيا",
+    "latitude": 28.08032,
+    "longitude": 30.83371,
+    "coordinatePrecisionEn": "Approximate New Minya campus point from Wikipedia (fixes duplicate Minia University main-campus pin); confirm entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية لحرم المنيا الجديدة من ويكيبيديا (تصحيح إحداثيات مكررة من الحرم القديم)؛ يُرجى تأكيد البوابة قبل السفر",
+    "locationSource": "http://minianu.edu.eg/index.aspx",
+    "coordinateSource": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D9%85%D9%86%D9%8A%D8%A7_%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A%D8%A9"
+  },
+  "minya": {
+    "cityEn": "Minya",
+    "cityAr": "المنيا",
+    "governorateEn": "Minya",
+    "governorateAr": "المنيا"
+  },
+  "misraljadidauniversity": {
+    "cityEn": "6th of October City",
+    "cityAr": "مدينة 6 أكتوبر",
+    "governorateEn": "Giza",
+    "governorateAr": "الجيزة",
+    "addressEn": "Central Industrial Axis, 6th of October City, Giza Governorate, Egypt (established by Presidential Decree No. 376 of 2025).",
+    "addressAr": "المحور المركزي الصناعي، مدينة السادس من أكتوبر، محافظة الجيزة، مصر (أُنشئت بالقرار الجمهوري رقم 376 لسنة 2025).",
+    "locationSource": "https://sis.gov.eg/en/egyptians-abroad-portal/education/university-education/updated-list-of-accredited-higher-education-institutions/"
+  },
+  "miu": {
+    "cityEn": "Obour City",
+    "cityAr": "مدينة العبور",
+    "governorateEn": "Qalyubia",
+    "governorateAr": "القليوبية"
+  },
+  "must": {
+    "cityEn": "6th of October City",
+    "cityAr": "مدينة 6 أكتوبر",
+    "governorateEn": "Giza",
+    "governorateAr": "الجيزة"
+  },
+  "mti": {
+    "cityEn": "Cairo",
+    "cityAr": "القاهرة",
+    "governorateEn": "Cairo",
+    "governorateAr": "القاهرة"
+  },
+  "nahda": {
+    "cityEn": "New Beni Suef City",
+    "cityAr": "مدينة بني سويف الجديدة",
+    "governorateEn": "Beni Suef",
+    "governorateAr": "بني سويف"
+  },
+  "nationaluniversityofsadatcity": {
+    "cityEn": "Sadat City",
+    "cityAr": "مدينة السادات",
+    "governorateEn": "Menoufia",
+    "governorateAr": "المنوفية",
+    "addressEn": "Sadat City, Menoufia Governorate 6011007, Egypt.",
+    "addressAr": "مدينة السادات، محافظة المنوفية 6011007، مصر.",
+    "locationSource": "https://nusc.edu.eg/"
+  },
+  "newassiuttechnologicaluniversity": {
+    "cityEn": "New Assiut City",
+    "cityAr": "مدينة أسيوط الجديدة",
+    "governorateEn": "Assiut",
+    "governorateAr": "أسيوط",
+    "addressEn": "New Assiut City, Assiut Governorate, Egypt.",
+    "addressAr": "مدينة أسيوط الجديدة، محافظة أسيوط، مصر.",
+    "website": "https://natechu.com/",
+    "latitude": 27.256139,
+    "longitude": 31.329361,
+    "coordinatePrecisionEn": "Approximate campus point from Wikipedia/Wikidata; confirm entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية للحرم الجامعي من ويكيبيديا/ويكي بيانات؛ يُرجى تأكيد البوابة قبل السفر",
+    "locationSource": "https://natechu.com/",
+    "coordinateSource": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A3%D8%B3%D9%8A%D9%88%D8%B7_%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9_%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A9"
+  },
+  "newcairotechnologicaluniversity": {
+    "cityEn": "New Cairo",
+    "cityAr": "القاهرة الجديدة",
+    "governorateEn": "Cairo",
+    "governorateAr": "القاهرة",
+    "addressEn": "Al-Nasr Street, South Lotus, Fifth Settlement (opposite Banque Misr Club), New Cairo, Cairo Governorate, Egypt.",
+    "addressAr": "شارع النصر، اللوتس الجنوبية، التجمع الخامس (أمام نادي بنك مصر)، القاهرة الجديدة، محافظة القاهرة، مصر.",
+    "latitude": 30.0229,
+    "longitude": 31.5232,
+    "coordinatePrecisionEn": "Approximate campus point from Wikipedia; confirm entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية للحرم الجامعي من ويكيبيديا؛ يُرجى تأكيد البوابة قبل السفر",
+    "locationSource": "https://nctu.edu.eg/",
+    "coordinateSource": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9_%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9_%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A9"
+  },
+  "ngu": {
+    "cityEn": "New Giza",
+    "cityAr": "الجيزة الجديدة",
+    "governorateEn": "Giza",
+    "governorateAr": "الجيزة"
+  },
+  "newismailianationaluniversity": {
+    "cityEn": "New Ismailia City",
+    "cityAr": "مدينة الإسماعيلية الجديدة",
+    "governorateEn": "Ismailia",
+    "governorateAr": "الإسماعيلية",
+    "addressEn": "New Ismailia City, East of the Suez Canal, Ismailia Governorate (administrative office at Suez Canal University, Ring Road, Ismailia).",
+    "addressAr": "مدينة الإسماعيلية الجديدة، شرق قناة السويس، محافظة الإسماعيلية (المقر الإداري داخل جامعة قناة السويس، الطريق الدائري، الإسماعيلية).",
+    "locationSource": "http://ninu.edu.eg/"
+  },
+  "newmansourauniversity": {
+    "cityEn": "New Mansoura City",
+    "cityAr": "مدينة المنصورة الجديدة",
+    "governorateEn": "Dakahlia",
+    "governorateAr": "الدقهلية"
+  },
+  "newvalleynationaluniversity": {
+    "cityEn": "Kharga",
+    "cityAr": "الخارجة",
+    "governorateEn": "New Valley",
+    "governorateAr": "الوادي الجديد",
+    "addressEn": "Kharga City, New Valley Governorate, Egypt (established by Presidential Decree No. 249 of 2025).",
+    "addressAr": "مدينة الخارجة، محافظة الوادي الجديد، مصر (أُنشئت بالقرار الجمهوري رقم 249 لسنة 2025).",
+    "locationSource": "https://sis.gov.eg/en/egyptians-abroad-portal/education/university-education/updated-list-of-accredited-higher-education-institutions/"
+  },
+  "new-valley": {
+    "cityEn": "Kharga",
+    "cityAr": "الخارجة",
+    "governorateEn": "New Valley",
+    "governorateAr": "الوادي الجديد"
+  },
+  "nu": {
+    "cityEn": "Sheikh Zayed City",
+    "cityAr": "مدينة الشيخ زايد",
+    "governorateEn": "Giza",
+    "governorateAr": "الجيزة"
+  },
+  "novauniversitylisbonbranchinegypt": {
+    "cityEn": "New Administrative Capital",
+    "cityAr": "العاصمة الإدارية الجديدة",
+    "governorateEn": "Cairo",
+    "governorateAr": "القاهرة",
+    "addressEn": "The Knowledge Hub Universities (TKH), Residential Area 7 (R7), New Administrative Capital, Cairo Governorate, Egypt.",
+    "addressAr": "مؤسسة جامعات المعرفة الدولية (TKH)، الحي السكني السابع (R7)، العاصمة الإدارية الجديدة، محافظة القاهرة، مصر.",
+    "website": "https://novacairo.unl.pt/",
+    "locationSource": "https://tkh.edu.eg/"
+  },
+  "obouruniversityforsciencetechnology": {
+    "cityEn": "Obour City",
+    "cityAr": "مدينة العبور",
+    "governorateEn": "Qalyubia",
+    "governorateAr": "القليوبية",
+    "addressEn": "Km 21, Cairo–Belbeis Desert Road, Obour City, Qalyubia Governorate 11828, Egypt.",
+    "addressAr": "الكيلو 21 طريق القاهرة–بلبيس الصحراوي، مدينة العبور، محافظة القليوبية 11828، مصر.",
+    "locationSource": "https://www.oust.edu.eg/"
+  },
+  "o6u": {
+    "cityEn": "6th of October City",
+    "cityAr": "مدينة 6 أكتوبر",
+    "governorateEn": "Giza",
+    "governorateAr": "الجيزة"
+  },
+  "msa": {
+    "cityEn": "6th of October City",
+    "cityAr": "مدينة 6 أكتوبر",
+    "governorateEn": "Giza",
+    "governorateAr": "الجيزة"
+  },
+  "pharos": {
+    "cityEn": "Alexandria",
+    "cityAr": "الإسكندرية",
+    "governorateEn": "Alexandria",
+    "governorateAr": "الإسكندرية"
+  },
+  "portsaid": {
+    "cityEn": "Port Said",
+    "cityAr": "بورسعيد",
+    "governorateEn": "Port Said",
+    "governorateAr": "بورسعيد"
+  },
+  "south-valley": {
+    "cityEn": "Qena",
+    "cityAr": "قنا",
+    "governorateEn": "Qena",
+    "governorateAr": "قنا"
+  },
+  "rashiduniversity": {
+    "cityEn": "New Rashid City",
+    "cityAr": "مدينة رشيد الجديدة",
+    "governorateEn": "Beheira",
+    "governorateAr": "البحيرة",
+    "addressEn": "Al-Sharikat Road, New Rashid City, Beheira Governorate, Egypt.",
+    "addressAr": "طريق الشركات، مدينة رشيد الجديدة، محافظة البحيرة، مصر.",
+    "locationSource": "https://rashiduniv.edu.eg/"
+  },
+  "saintpetersburguniversitybranchinegypt": {
+    "cityEn": "Cairo",
+    "cityAr": "القاهرة",
+    "governorateEn": "Cairo",
+    "governorateAr": "القاهرة",
+    "addressEn": "Wadi El Nile Medical Complex, behind Al-Qubba Republican Palace, Kobry El Qobba, Cairo Governorate, Egypt.",
+    "addressAr": "مجمع وادي النيل الطبي، خلف قصر القبة الرئاسي، كوبري القبة، محافظة القاهرة، مصر.",
+    "website": "https://spbu.edu.eg/",
+    "latitude": 30.09911,
+    "longitude": 31.29487,
+    "coordinatePrecisionEn": "Approximate Wadi El Nile Medical Complex point from OpenStreetMap/Mapcarta; confirm campus entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية لمجمع وادي النيل الطبي من OpenStreetMap/Mapcarta؛ يُرجى تأكيد بوابة الفرع قبل السفر",
+    "locationSource": "https://spbu.edu.eg/",
+    "coordinateSource": "https://mapcarta.com/"
+  },
+  "samannoudtechnologicaluniversity": {
+    "cityEn": "Samannoud",
+    "cityAr": "سمنود",
+    "governorateEn": "Gharbia",
+    "governorateAr": "الغربية",
+    "addressEn": "Behbit El-Hagara, Samannoud Center, Gharbia Governorate, Egypt.",
+    "addressAr": "بهبيت الحجارة، مركز سمنود، محافظة الغربية، مصر.",
+    "latitude": 31.026694,
+    "longitude": 31.292806,
+    "coordinatePrecisionEn": "Approximate campus point from Wikipedia; confirm entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية للحرم الجامعي من ويكيبيديا؛ يُرجى تأكيد البوابة قبل السفر",
+    "locationSource": "https://scu.eg/",
+    "coordinateSource": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%B3%D9%85%D9%86%D9%88%D8%AF_%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A9"
+  },
+  "saxonyegyptuniversityforappliedscienceandtechnology": {
+    "cityEn": "Badr City",
+    "cityAr": "مدينة بدر",
+    "governorateEn": "Cairo",
+    "governorateAr": "القاهرة",
+    "addressEn": "Cairo–Suez Road, Badr City Entrance, Gate 1, Cairo Governorate, Egypt.",
+    "addressAr": "طريق القاهرة–السويس، مدخل مدينة بدر، بوابة 1، محافظة القاهرة، مصر.",
+    "locationSource": "https://seu.edu.eg/ar/"
+  },
+  "senghoruniversity": {
+    "cityEn": "New Borg El Arab City",
+    "cityAr": "مدينة برج العرب الجديدة",
+    "governorateEn": "Alexandria",
+    "governorateAr": "الإسكندرية",
+    "addressEn": "New Borg El Arab City, Alexandria Governorate, Egypt.",
+    "addressAr": "مدينة برج العرب الجديدة، محافظة الإسكندرية، مصر.",
+    "website": "https://www.usenghor-francophonie.org/",
+    "latitude": 30.865139,
+    "longitude": 29.565583,
+    "coordinatePrecisionEn": "Approximate New Borg El Arab campus point from Wikipedia; confirm entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية لحرم مدينة برج العرب الجديدة من ويكيبيديا؛ يُرجى تأكيد البوابة قبل السفر",
+    "locationSource": "https://www.usenghor-francophonie.org/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Senghor_University"
+  },
+  "sinai": {
+    "cityEn": "Arish",
+    "cityAr": "العريش",
+    "governorateEn": "North Sinai",
+    "governorateAr": "شمال سيناء"
+  },
+  "sohagnationaluniversity": {
+    "cityEn": "New Sohag City",
+    "cityAr": "مدينة سوهاج الجديدة",
+    "governorateEn": "Sohag",
+    "governorateAr": "سوهاج",
+    "addressEn": "Universities District, New Sohag City, Sohag Governorate, Egypt.",
+    "addressAr": "حي الجامعات، مدينة سوهاج الجديدة، محافظة سوهاج، مصر.",
+    "latitude": 26.455559,
+    "longitude": 31.662942,
+    "coordinatePrecisionEn": "Approximate campus point from Wikipedia; confirm entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية للحرم الجامعي من ويكيبيديا؛ يُرجى تأكيد البوابة قبل السفر",
+    "locationSource": "https://sonu.edu.eg/",
+    "coordinateSource": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%B3%D9%88%D9%87%D8%A7%D8%AC_%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A%D8%A9"
+  },
+  "sohag": {
+    "cityEn": "Sohag",
+    "cityAr": "سوهاج",
+    "governorateEn": "Sohag",
+    "governorateAr": "سوهاج"
+  },
+  "southvalleynationaluniversity": {
+    "cityEn": "Qena",
+    "cityAr": "قنا",
+    "governorateEn": "Qena",
+    "governorateAr": "قنا",
+    "addressEn": "Qena–Safaga Tourist Road, northeastern section of South Valley University campus, Qena Governorate, Egypt.",
+    "addressAr": "طريق قنا–سفاجا السياحي، الجزء الشمالي الشرقي من حرم جامعة جنوب الوادي، محافظة قنا، مصر.",
+    "latitude": 26.2025,
+    "longitude": 32.746389,
+    "coordinatePrecisionEn": "Approximate campus point from Wikipedia; confirm entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية للحرم الجامعي من ويكيبيديا؛ يُرجى تأكيد البوابة قبل السفر",
+    "locationSource": "http://svnu.edu.eg/",
+    "coordinateSource": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%AC%D9%86%D9%88%D8%A8_%D8%A7%D9%84%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A%D8%A9"
+  },
+  "sphinx": {
+    "cityEn": "New Assiut City",
+    "cityAr": "مدينة أسيوط الجديدة",
+    "governorateEn": "Assiut",
+    "governorateAr": "أسيوط"
+  },
+  "suez-canal": {
+    "cityEn": "Ismailia",
+    "cityAr": "الإسماعيلية",
+    "governorateEn": "Ismailia",
+    "governorateAr": "الإسماعيلية",
+    "latitude": 30.62278,
+    "longitude": 32.275,
+    "coordinatePrecisionEn": "Approximate main campus point from Wikipedia/Wikidata (fixes erroneous out-of-Egypt pin); confirm entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية للحرم الرئيسي من ويكيبيديا/ويكي بيانات (تصحيح إحداثيات خاطئة خارج مصر)؛ يُرجى تأكيد البوابة قبل السفر",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Suez_Canal_University"
+  },
+  "sueznationaluniversity": {
+    "cityEn": "Suez",
+    "cityAr": "السويس",
+    "governorateEn": "Suez",
+    "governorateAr": "السويس",
+    "addressEn": "Al-Salam 1 City, Cairo–Suez Road, Suez Governorate, Egypt.",
+    "addressAr": "مدينة السلام 1، طريق القاهرة–السويس، محافظة السويس، مصر.",
+    "locationSource": "https://snu.edu.eg/"
+  },
+  "suez": {
+    "cityEn": "Suez",
+    "cityAr": "السويس",
+    "governorateEn": "Suez",
+    "governorateAr": "السويس"
+  },
+  "taibatechnologicaluniversity": {
+    "cityEn": "New Taiba City",
+    "cityAr": "مدينة طيبة الجديدة",
+    "governorateEn": "Luxor",
+    "governorateAr": "الأقصر",
+    "addressEn": "Investment Zone, behind the New Traffic Department, New Taiba City, Luxor Governorate, Egypt.",
+    "addressAr": "المنطقة الاستثمارية، خلف إدارة المرور الجديدة، مدينة طيبة الجديدة، محافظة الأقصر، مصر.",
+    "website": "https://tiba-tu.mohesr.gov.eg/",
+    "latitude": 25.76225,
+    "longitude": 32.78375,
+    "coordinatePrecisionEn": "Approximate campus point from Wikipedia; confirm entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية للحرم الجامعي من ويكيبيديا؛ يُرجى تأكيد البوابة قبل السفر",
+    "locationSource": "https://tiba-tu.mohesr.gov.eg/",
+    "coordinateSource": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D8%B7%D9%8A%D8%A8%D8%A9_%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A9"
+  },
+  "tantanationaluniversity": {
+    "cityEn": "Tanta",
+    "cityAr": "طنطا",
+    "governorateEn": "Gharbia",
+    "governorateAr": "الغربية",
+    "addressEn": "Sebrbay Campus, Tanta, Gharbia Governorate, Egypt.",
+    "addressAr": "مجمع كليات سبرباي، طنطا، محافظة الغربية، مصر.",
+    "locationSource": "https://tnu.edu.eg/"
+  },
+  "tanta": {
+    "cityEn": "Tanta",
+    "cityAr": "طنطا",
+    "governorateEn": "Gharbia",
+    "governorateAr": "الغربية"
+  },
+  "auc": {
+    "cityEn": "New Cairo",
+    "cityAr": "القاهرة الجديدة",
+    "governorateEn": "Cairo",
+    "governorateAr": "القاهرة"
+  },
+  "bue": {
+    "cityEn": "El Shorouk City",
+    "cityAr": "مدينة الشروق",
+    "governorateEn": "Cairo",
+    "governorateAr": "القاهرة"
+  },
+  "universityofeastcapital": {
+    "cityEn": "El Shorouk City",
+    "cityAr": "مدينة الشروق",
+    "governorateEn": "Cairo",
+    "governorateAr": "القاهرة"
+  },
+  "universityofeastlondonbranchinegypt": {
+    "cityEn": "New Administrative Capital",
+    "cityAr": "العاصمة الإدارية الجديدة",
+    "governorateEn": "Cairo",
+    "governorateAr": "القاهرة",
+    "addressEn": "European Universities in Egypt (EUE), R3 District (next to Sports City), New Administrative Capital, Cairo Governorate, Egypt.",
+    "addressAr": "الجامعات الأوروبية في مصر (EUE)، الحي الثالث R3 (بجوار المدينة الرياضية)، العاصمة الإدارية الجديدة، محافظة القاهرة، مصر.",
+    "website": "https://eue.edu.eg/",
+    "latitude": 30.040241,
+    "longitude": 31.707228,
+    "coordinatePrecisionEn": "Approximate EUE hosting-campus point from Wikipedia/University of London; confirm entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية لمجمع الجامعات الأوروبية في مصر (EUE) من ويكيبيديا؛ يُرجى تأكيد البوابة قبل السفر",
+    "locationSource": "https://www.uel.ac.uk/about-uel/global-uel/uel-egypt",
+    "coordinateSource": "https://en.wikipedia.org/wiki/European_Universities_in_Egypt"
+  },
+  "universityofhertfordshirebranchinegypt": {
+    "cityEn": "New Administrative Capital",
+    "cityAr": "العاصمة الإدارية الجديدة",
+    "governorateEn": "Cairo",
+    "governorateAr": "القاهرة",
+    "addressEn": "Global Academic Foundation (GAF), Plot 6, R5 (New Garden City), New Administrative Capital, Cairo Governorate, Egypt.",
+    "addressAr": "مؤسسة جلوبال الجامعية (GAF)، قطعة 6، الحي السكني الخامس R5 (جاردن سيتي الجديدة)، العاصمة الإدارية الجديدة، محافظة القاهرة، مصر.",
+    "latitude": 29.99663,
+    "longitude": 31.6332,
+    "coordinatePrecisionEn": "Approximate GAF hosting-campus point from OpenStreetMap/Mapcarta; confirm entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية لحرم مؤسسة جلوبال الجامعية (GAF) من OpenStreetMap/Mapcarta؛ يُرجى تأكيد البوابة قبل السفر",
+    "locationSource": "https://www.gaf.edu.eg/",
+    "coordinateSource": "https://mapcarta.com/"
+  },
+  "universityoflancashirebranchinegypt": {
+    "cityEn": "New Administrative Capital",
+    "cityAr": "العاصمة الإدارية الجديدة",
+    "governorateEn": "Cairo",
+    "governorateAr": "القاهرة",
+    "addressEn": "European Universities in Egypt (EUE), R3 District (next to Sports City), New Administrative Capital, Cairo Governorate, Egypt.",
+    "addressAr": "الجامعات الأوروبية في مصر (EUE)، الحي الثالث R3 (بجوار المدينة الرياضية)، العاصمة الإدارية الجديدة، محافظة القاهرة، مصر.",
+    "website": "https://eue.edu.eg/",
+    "latitude": 30.040241,
+    "longitude": 31.707228,
+    "coordinatePrecisionEn": "Approximate EUE hosting-campus point from Wikipedia/University of London; confirm entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية لمجمع الجامعات الأوروبية في مصر (EUE) من ويكيبيديا؛ يُرجى تأكيد البوابة قبل السفر",
+    "locationSource": "https://eue.edu.eg/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/European_Universities_in_Egypt"
+  },
+  "universityoflondonbranchinegypt": {
+    "cityEn": "New Administrative Capital",
+    "cityAr": "العاصمة الإدارية الجديدة",
+    "governorateEn": "Cairo",
+    "governorateAr": "القاهرة",
+    "addressEn": "European Universities in Egypt (EUE), R3 District (next to Sports City), New Administrative Capital, Cairo Governorate, Egypt.",
+    "addressAr": "الجامعات الأوروبية في مصر (EUE)، الحي الثالث R3 (بجوار المدينة الرياضية)، العاصمة الإدارية الجديدة، محافظة القاهرة، مصر.",
+    "website": "https://eue.edu.eg/",
+    "latitude": 30.040241,
+    "longitude": 31.707228,
+    "coordinatePrecisionEn": "Approximate EUE hosting-campus point from Wikipedia/University of London; confirm entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية لمجمع الجامعات الأوروبية في مصر (EUE) من ويكيبيديا؛ يُرجى تأكيد البوابة قبل السفر",
+    "locationSource": "https://www.london.ac.uk/ways-study/study-locally/egypt",
+    "coordinateSource": "https://en.wikipedia.org/wiki/European_Universities_in_Egypt"
+  },
+  "universityofprinceedwardislandbranchinegypt": {
+    "cityEn": "New Administrative Capital",
+    "cityAr": "العاصمة الإدارية الجديدة",
+    "governorateEn": "Cairo",
+    "governorateAr": "القاهرة",
+    "addressEn": "Universities of Canada in Egypt (UOC), Plot X1-05, New Administrative Capital, Cairo Governorate, Egypt.",
+    "addressAr": "الجامعات الكندية في مصر (UOC)، قطعة X1-05، العاصمة الإدارية الجديدة، محافظة القاهرة، مصر.",
+    "latitude": 30.0291,
+    "longitude": 31.712562,
+    "coordinatePrecisionEn": "Approximate hosting-campus point decoded from Open Location Code 8G2H2PH7+J2W (UOC complex); confirm entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية لمجمع الجامعات الكندية في مصر من رمز الموقع المفتوح 8G2H2PH7+J2W؛ يُرجى تأكيد البوابة قبل السفر",
+    "locationSource": "https://upei.uofcanada.edu.eg/",
+    "coordinateSource": "https://www.uofcanada.edu.eg/"
+  },
+  "wadi-nile": {
+    "cityEn": "Fayoum",
+    "cityAr": "الفيوم",
+    "governorateEn": "Fayoum",
+    "governorateAr": "الفيوم",
+    "addressEn": "Fayoum–Beni Suef Road, Demo, Fayoum Governorate 2943050, Egypt.",
+    "addressAr": "طريق الفيوم–بني سويف، منطقة حدائق دمو، محافظة الفيوم، مصر.",
+    "latitude": 29.2822,
+    "longitude": 30.917,
+    "coordinatePrecisionEn": "Approximate campus point from Wikipedia; confirm entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية للحرم الجامعي من ويكيبيديا؛ يُرجى تأكيد البوابة قبل السفر",
+    "locationSource": "https://nv.edu.eg/",
+    "coordinateSource": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9_%D9%88%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D9%86%D9%8A%D9%84_%D8%A8%D8%A7%D9%84%D9%81%D9%8A%D9%88%D9%85"
+  },
+  "zagazignationaluniversity": {
+    "cityEn": "10th of Ramadan City",
+    "cityAr": "مدينة العاشر من رمضان",
+    "governorateEn": "Sharqia",
+    "governorateAr": "الشرقية"
+  },
+  "zagazig": {
+    "cityEn": "Zagazig",
+    "cityAr": "الزقازيق",
+    "governorateEn": "Sharqia",
+    "governorateAr": "الشرقية"
+  },
+  "zewailcityofsciencetechnologyandinnovation": {
+    "cityEn": "October Gardens",
+    "cityAr": "حدائق أكتوبر",
+    "governorateEn": "Giza",
+    "governorateAr": "الجيزة",
+    "addressEn": "Plot 12578, Ahmed Zewail Road, October Gardens, 6th of October City, Giza Governorate, Egypt.",
+    "addressAr": "قطعة 12578، طريق أحمد زويل، حدائق أكتوبر، مدينة السادس من أكتوبر، محافظة الجيزة، مصر.",
+    "latitude": 29.939444,
+    "longitude": 31.065,
+    "coordinatePrecisionEn": "Approximate campus point from Wikipedia; confirm entrance before travel",
+    "coordinatePrecisionAr": "نقطة تقريبية للحرم الجامعي من ويكيبيديا؛ يُرجى تأكيد البوابة قبل السفر",
+    "locationSource": "https://www.zewailcity.edu.eg/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Zewail_City_of_Science,_Technology_and_Innovation"
+  }
+}

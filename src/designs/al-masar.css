@@ -1,0 +1,1229 @@
+/* ==========================================================================
+   Design World #1: al-masar (المسار) — Cairo Metro Wayfinding & Swiss Clarity
+   Strictly scoped under html[data-design='al-masar'] so zero rules leak.
+   WCAG 2.1 AA >= 4.5:1 verified · Strict RTL/LTR logical CSS · 390px+ safe
+   ========================================================================== */
+
+html[data-design='al-masar'] {
+  /* Light palette — Pure white surfaces, cool stone canvas, civic cobalt */
+  --bg-canvas: #f1f4f8;
+  --bg-surface: #ffffff;
+  --bg-subtle: #e5ebf2;
+  --bg-subtle-2: #d6e0ec;
+  --bg-elevated: #ffffff;
+
+  --ink-primary: #0f172a;
+  --ink-secondary: #334155;
+  --ink-muted: #475569;
+  --ink-inverse: #ffffff;
+
+  --border-subtle: #cbd5e1;
+  --border-strong: #94a3b8;
+
+  --accent-clay: #1d4ed8;
+  --accent-clay-hover: #1e40af;
+  --accent-clay-ink: #ffffff;
+  --accent-clay-bright: #2563eb;
+  --accent-lime: #facc15;
+  --accent-lime-ink: #0f172a;
+
+  --status-ok-bg: #ecfdf5;
+  --status-ok-ink: #047857;
+  --status-warn-bg: #fffbeb;
+  --status-warn-ink: #b45309;
+  --status-danger-bg: #fef2f2;
+  --status-danger-ink: #b91c1c;
+
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.08), 0 1px 2px -1px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 10px 24px -8px rgba(15, 23, 42, 0.14), 0 2px 6px -2px rgba(15, 23, 42, 0.06);
+  --shadow-lg: 0 22px 44px -14px rgba(15, 23, 42, 0.22);
+
+  /* Civic precision radii (6px–8px) */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 8px;
+  --radius-pill: 999px;
+
+  /* Typography */
+  --font-ar: 'Tajawal', system-ui, -apple-system, sans-serif;
+  --font-en: 'Rubik', 'Tajawal', system-ui, -apple-system, sans-serif;
+  --font-sans: var(--font-ar);
+
+  /* Civic institution line indicators */
+  --masar-line-public: #1d4ed8;
+  --masar-line-national: #047857;
+  --masar-line-private: #b45309;
+  --masar-line-tech: #4338ca;
+  --masar-line-foreign: #9f1239;
+
+  /* Study field surface tints — crisp Swiss cool tones (>= 5:1 ink contrast) */
+  --tone-cs-bg: #dbeafe;
+  --tone-cs-ink: #1e3a8a;
+  --tone-engineering-bg: #e0e7ff;
+  --tone-engineering-ink: #312e81;
+  --tone-health-bg: #ffe4e6;
+  --tone-health-ink: #881337;
+  --tone-business-bg: #fef3c7;
+  --tone-business-ink: #78350f;
+  --tone-design-bg: #ffedd5;
+  --tone-design-ink: #7c2d12;
+  --tone-law-bg: #ede9fe;
+  --tone-law-ink: #4c1d95;
+  --tone-sciences-bg: #cffafe;
+  --tone-sciences-ink: #164e63;
+  --tone-humanities-bg: #fce7f3;
+  --tone-humanities-ink: #831843;
+  --tone-agriculture-bg: #dcfce7;
+  --tone-agriculture-ink: #14532d;
+  --tone-education-bg: #fef9c3;
+  --tone-education-ink: #713f12;
+}
+
+html[data-design='al-masar'][dir='ltr'] {
+  --font-sans: var(--font-en);
+}
+
+html[data-design='al-masar'][dir='rtl'],
+html[data-design='al-masar'][dir='rtl'] h1,
+html[data-design='al-masar'][dir='rtl'] h2,
+html[data-design='al-masar'][dir='rtl'] h3,
+html[data-design='al-masar'][dir='rtl'] h4,
+html[data-design='al-masar'][dir='rtl'] .brand-name,
+html[data-design='al-masar'][dir='rtl'] .nav-link,
+html[data-design='al-masar'][dir='rtl'] .btn,
+html[data-design='al-masar'][dir='rtl'] .badge {
+  letter-spacing: 0 !important;
+}
+
+html[data-design='al-masar'][data-theme='dark'] {
+  /* Dark palette — Midnight Slate & Electric Sky */
+  --bg-canvas: #0b1120;
+  --bg-surface: #111827;
+  --bg-subtle: #1e293b;
+  --bg-subtle-2: #273549;
+  --bg-elevated: #172033;
+
+  --ink-primary: #f8fafc;
+  --ink-secondary: #cbd5e1;
+  --ink-muted: #94a3b8;
+  --ink-inverse: #0b1120;
+
+  --border-subtle: #334155;
+  --border-strong: #475569;
+
+  --accent-clay: #38bdf8;
+  --accent-clay-hover: #7dd3fc;
+  --accent-clay-ink: #0b1120;
+  --accent-clay-bright: #38bdf8;
+  --accent-lime: #facc15;
+  --accent-lime-ink: #0b1120;
+
+  --status-ok-bg: #064e3b;
+  --status-ok-ink: #6ee7b7;
+  --status-warn-bg: #451a03;
+  --status-warn-ink: #fcd34d;
+  --status-danger-bg: #450a0a;
+  --status-danger-ink: #fca5a5;
+
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.36);
+  --shadow-md: 0 12px 28px -8px rgba(0, 0, 0, 0.54);
+  --shadow-lg: 0 24px 50px -14px rgba(0, 0, 0, 0.68);
+
+  --masar-line-public: #38bdf8;
+  --masar-line-national: #34d399;
+  --masar-line-private: #fbbf24;
+  --masar-line-tech: #818cf8;
+  --masar-line-foreign: #fb7185;
+
+  --tone-cs-bg: #172554;
+  --tone-cs-ink: #93c5fd;
+  --tone-engineering-bg: #1e1b4b;
+  --tone-engineering-ink: #a5b4fc;
+  --tone-health-bg: #4c0519;
+  --tone-health-ink: #fda4af;
+  --tone-business-bg: #451a03;
+  --tone-business-ink: #fcd34d;
+  --tone-design-bg: #431407;
+  --tone-design-ink: #fdba74;
+  --tone-law-bg: #2e1065;
+  --tone-law-ink: #c4b5fd;
+  --tone-sciences-bg: #083344;
+  --tone-sciences-ink: #67e8f9;
+  --tone-humanities-bg: #500724;
+  --tone-humanities-ink: #f9a8d4;
+  --tone-agriculture-bg: #052e16;
+  --tone-agriculture-ink: #86efac;
+  --tone-education-bg: #422006;
+  --tone-education-ink: #fde047;
+}
+
+/* ==========================================================================
+   Browser Surfaces & Base Rhythm
+   ========================================================================== */
+
+html[data-design='al-masar'] body {
+  background: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  caret-color: var(--accent-clay);
+}
+
+html[data-design='al-masar'] ::selection {
+  background: var(--accent-lime);
+  color: var(--accent-lime-ink);
+}
+
+html[data-design='al-masar'] ::-webkit-scrollbar-track {
+  background: var(--bg-canvas);
+}
+
+html[data-design='al-masar'] ::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 4px;
+  border: 2px solid var(--bg-canvas);
+}
+
+html[data-design='al-masar'] :focus-visible {
+  outline: 2.5px solid var(--accent-clay);
+  outline-offset: 2px;
+}
+
+/* ==========================================================================
+   Cross-App Header, Navigation & Integrity Bar
+   ========================================================================== */
+
+html[data-design='al-masar'] .site-header {
+  background: var(--bg-surface);
+  backdrop-filter: none;
+  border-bottom: 2px solid var(--ink-primary);
+}
+
+html[data-design='al-masar'][data-theme='dark'] .site-header {
+  border-bottom: 1px solid var(--border-strong);
+}
+
+html[data-design='al-masar'] .brand-mark {
+  border-radius: 6px;
+  background: var(--accent-clay);
+  color: var(--accent-clay-ink);
+}
+
+html[data-design='al-masar'][data-theme='dark'] .brand-mark {
+  background: var(--accent-clay);
+  color: var(--accent-clay-ink);
+}
+
+html[data-design='al-masar'] .brand-dot {
+  color: var(--accent-clay);
+}
+
+html[data-design='al-masar'] .nav-link {
+  border-radius: 6px;
+  padding: 9px 12px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+}
+
+html[data-design='al-masar'] .nav-link:hover {
+  background: var(--bg-canvas);
+  color: var(--ink-primary);
+}
+
+html[data-design='al-masar'] .nav-link.active {
+  background: color-mix(in srgb, var(--accent-clay) 9%, var(--bg-surface));
+  color: var(--accent-clay);
+  font-weight: 700;
+  box-shadow: inset 0 -3px 0 var(--accent-clay);
+}
+
+html[data-design='al-masar'][data-theme='dark'] .nav-link.active {
+  background: color-mix(in srgb, var(--accent-clay) 14%, var(--bg-surface));
+  color: var(--accent-clay);
+}
+
+html[data-design='al-masar'] .icon-chip {
+  border-radius: 6px;
+  border-color: var(--border-subtle);
+  background: var(--bg-surface);
+}
+
+html[data-design='al-masar'] .icon-chip:hover {
+  border-color: var(--accent-clay);
+  background: var(--bg-canvas);
+}
+
+html[data-design='al-masar'] .shortlist-pill {
+  border-radius: 6px;
+  background: var(--ink-primary);
+  color: var(--ink-inverse);
+}
+
+html[data-design='al-masar'] .shortlist-pill .count-badge {
+  border-radius: 4px;
+  background: var(--accent-lime);
+  color: var(--accent-lime-ink);
+}
+
+html[data-design='al-masar'] .integrity-strip {
+  background: var(--bg-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+  color: var(--ink-secondary);
+}
+
+html[data-design='al-masar'] .integrity-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  background: var(--status-ok-ink);
+}
+
+/* ==========================================================================
+   Cross-App Controls, Buttons, Badges, Filter Panels & Cards
+   ========================================================================== */
+
+html[data-design='al-masar'] .btn {
+  border-radius: 6px;
+}
+
+html[data-design='al-masar'] .btn-primary {
+  background: var(--accent-clay);
+  color: var(--accent-clay-ink);
+  border-color: var(--accent-clay);
+}
+
+html[data-design='al-masar'] .btn-primary:hover:not(:disabled) {
+  background: var(--accent-clay-hover);
+  border-color: var(--accent-clay-hover);
+}
+
+html[data-design='al-masar'] .btn-secondary {
+  background: var(--bg-surface);
+  color: var(--ink-primary);
+  border-color: var(--border-strong);
+}
+
+html[data-design='al-masar'] .btn-secondary:hover:not(:disabled) {
+  background: var(--bg-canvas);
+  border-color: var(--accent-clay);
+  color: var(--accent-clay);
+}
+
+html[data-design='al-masar'] .btn-icon {
+  border-radius: 6px;
+}
+
+html[data-design='al-masar'] .btn-icon.selected {
+  background: var(--accent-lime);
+  color: var(--accent-lime-ink);
+  border-color: var(--ink-primary);
+}
+
+html[data-design='al-masar'] .badge {
+  border-radius: 4px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-canvas);
+  color: var(--ink-secondary);
+  padding: 3px 8px;
+}
+
+html[data-design='al-masar'] .badge-ok {
+  background: var(--status-ok-bg);
+  color: var(--status-ok-ink);
+  border-color: color-mix(in srgb, var(--status-ok-ink) 28%, transparent);
+}
+
+html[data-design='al-masar'] .badge-warn {
+  background: var(--status-warn-bg);
+  color: var(--status-warn-ink);
+  border-color: color-mix(in srgb, var(--status-warn-ink) 28%, transparent);
+}
+
+html[data-design='al-masar'] .badge-lime {
+  background: var(--accent-lime);
+  color: var(--accent-lime-ink);
+  border-color: color-mix(in srgb, var(--ink-primary) 22%, transparent);
+}
+
+/* Filter Panel — Swiss precision frame */
+html[data-design='al-masar'] .filter-panel {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  padding: 16px 18px;
+}
+
+html[data-design='al-masar'] .filter-pill {
+  border-radius: 6px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  color: var(--ink-secondary);
+}
+
+html[data-design='al-masar'] .filter-pill:hover {
+  border-color: var(--accent-clay);
+  color: var(--accent-clay);
+}
+
+html[data-design='al-masar'] .filter-pill.active {
+  background: var(--accent-clay);
+  color: var(--accent-clay-ink);
+  border-color: var(--accent-clay);
+}
+
+html[data-design='al-masar'] .field input,
+html[data-design='al-masar'] .field select,
+html[data-design='al-masar'] .field textarea {
+  border-radius: 6px;
+  border-color: var(--border-strong);
+  background: var(--bg-surface);
+}
+
+html[data-design='al-masar'] .field input:focus,
+html[data-design='al-masar'] .field select:focus,
+html[data-design='al-masar'] .field textarea:focus {
+  border-color: var(--accent-clay);
+}
+
+/* University Cards — crisp 8px corners + 3px solid top civic cobalt line */
+html[data-design='al-masar'] .uni-card {
+  border-radius: 8px;
+  border: 1px solid var(--border-subtle);
+  border-top: 3px solid var(--accent-clay);
+  background: var(--bg-surface);
+  transition: border-color 0.16s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.16s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html[data-design='al-masar'] .uni-card:hover {
+  border-color: var(--accent-clay);
+  box-shadow: var(--shadow-sm);
+}
+
+html[data-design='al-masar'] .uni-card-media {
+  height: 152px;
+  background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+}
+
+html[data-design='al-masar'] .uni-card-media-fallback {
+  color: #f8fafc;
+  background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+}
+
+html[data-design='al-masar'] .uni-card-kind {
+  border-radius: 4px;
+  background: rgba(15, 23, 42, 0.88);
+  color: #f8fafc;
+  backdrop-filter: none;
+  font-size: 11.5px;
+  padding: 3px 8px;
+}
+
+html[data-design='al-masar'] .uni-logo-badge {
+  border-radius: 6px;
+  border: 1px solid var(--border-subtle);
+}
+
+html[data-design='al-masar'] .uni-card-body {
+  padding: 14px 16px;
+  gap: 7px;
+}
+
+html[data-design='al-masar'] .uni-card-title {
+  font-size: 16px;
+  line-height: 1.38;
+}
+
+html[data-design='al-masar'] .coverage-track {
+  height: 4px;
+  border-radius: 2px;
+}
+
+html[data-design='al-masar'] .coverage-fill {
+  border-radius: 2px;
+  background: var(--accent-clay);
+}
+
+html[data-design='al-masar'] .uni-card-actions {
+  padding: 10px 16px 12px;
+  background: var(--bg-canvas);
+  border-top: 1px solid var(--border-subtle);
+}
+
+/* Program cards, Catalog rows, Stats, Detail cells & Estimator */
+html[data-design='al-masar'] .program-card,
+html[data-design='al-masar'] .catalog-row,
+html[data-design='al-masar'] .stat-card,
+html[data-design='al-masar'] .detail-cell,
+html[data-design='al-masar'] .estimator-panel,
+html[data-design='al-masar'] details.tbn-details {
+  border-radius: 8px;
+  border-color: var(--border-subtle);
+}
+
+html[data-design='al-masar'] .program-card {
+  border-top: 3px solid var(--accent-clay);
+}
+
+html[data-design='al-masar'] .catalog-row:hover {
+  border-color: var(--accent-clay);
+}
+
+/* Swiss Timetable Comparison Table */
+html[data-design='al-masar'] .compare-scroll {
+  border-radius: 8px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-surface);
+}
+
+html[data-design='al-masar'] .compare-table th,
+html[data-design='al-masar'] .compare-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid var(--border-subtle);
+  border-inline-end: 1px solid var(--border-subtle);
+  font-variant-numeric: tabular-nums;
+}
+
+html[data-design='al-masar'] .compare-table thead th,
+html[data-design='al-masar'] .compare-table thead td {
+  background: var(--bg-subtle);
+  border-bottom: 2px solid var(--ink-primary);
+  font-weight: 700;
+}
+
+html[data-design='al-masar'][data-theme='dark'] .compare-table thead th,
+html[data-design='al-masar'][data-theme='dark'] .compare-table thead td {
+  border-bottom-color: var(--border-strong);
+}
+
+html[data-design='al-masar'] .compare-table tbody tr:nth-child(even) td {
+  background: var(--bg-canvas);
+}
+
+html[data-design='al-masar'] .compare-table tbody tr:nth-child(even) th {
+  background: color-mix(in srgb, var(--bg-subtle) 78%, var(--bg-canvas));
+}
+
+html[data-design='al-masar'] .compare-table tbody tr.compare-row-diff td {
+  background: color-mix(in srgb, var(--accent-lime) 18%, var(--bg-surface));
+}
+
+html[data-design='al-masar'][data-theme='dark'] .compare-table tbody tr.compare-row-diff td {
+  background: color-mix(in srgb, var(--accent-lime) 10%, var(--bg-surface));
+}
+
+/* Profile Hero & Overlays — Slate Navy instead of teal */
+html[data-design='al-masar'] .profile-hero {
+  border-radius: 8px;
+  background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+}
+
+html[data-design='al-masar'][dir='rtl'] .profile-hero-scrim {
+  background: linear-gradient(to left, rgba(15, 23, 42, 0.88) 0%, rgba(15, 23, 42, 0.44) 55%, rgba(15, 23, 42, 0.16) 100%),
+    linear-gradient(to top, rgba(15, 23, 42, 0.76) 0%, transparent 55%);
+}
+
+html[data-design='al-masar'][dir='ltr'] .profile-hero-scrim {
+  background: linear-gradient(to right, rgba(15, 23, 42, 0.88) 0%, rgba(15, 23, 42, 0.44) 55%, rgba(15, 23, 42, 0.16) 100%),
+    linear-gradient(to top, rgba(15, 23, 42, 0.76) 0%, transparent 55%);
+}
+
+html[data-design='al-masar'] .profile-hero-logo {
+  border-radius: 8px;
+}
+
+html[data-design='al-masar'] .photo-credit-pill {
+  border-radius: 4px;
+  background: rgba(15, 23, 42, 0.84);
+  backdrop-filter: none;
+}
+
+html[data-design='al-masar'] .mobile-drawer-backdrop,
+html[data-design='al-masar'] .modal-backdrop {
+  background: rgba(15, 23, 42, 0.62);
+}
+
+html[data-design='al-masar'] .modal-panel,
+html[data-design='al-masar'] .cmd-panel,
+html[data-design='al-masar'] .design-popover {
+  border-radius: 8px;
+  border-color: var(--border-strong);
+}
+
+html[data-design='al-masar'] .compare-dock {
+  border-radius: 8px;
+  background: #0f172a;
+  color: #f8fafc;
+  border: 1px solid #334155;
+}
+
+html[data-design='al-masar'][data-theme='dark'] .compare-dock {
+  background: #172033;
+  color: #f8fafc;
+  border-color: var(--accent-clay);
+}
+
+html[data-design='al-masar'] .compare-dock-count {
+  color: var(--accent-lime);
+}
+
+html[data-design='al-masar'] .toast-banner {
+  border-radius: 6px;
+  background: #0f172a;
+  color: #f8fafc;
+  border: 1px solid #334155;
+}
+
+html[data-design='al-masar'][data-theme='dark'] .toast-banner {
+  background: var(--accent-lime);
+  color: var(--accent-lime-ink);
+  border-color: var(--accent-lime);
+}
+
+html[data-design='al-masar'] .site-footer {
+  border-top: 2px solid var(--border-subtle);
+  background: var(--bg-surface);
+}
+
+/* ==========================================================================
+   Al-Masar Bespoke Home — Wayfinding Command Board (.masar-*)
+   ========================================================================== */
+
+html[data-design='al-masar'] .masar-home {
+  padding-block: 24px 40px;
+}
+
+/* 1. Command Board Header Block */
+html[data-design='al-masar'] .masar-command-board {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-top: 4px solid var(--accent-clay);
+  border-radius: 8px;
+  padding: 26px 28px 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+html[data-design='al-masar'] .masar-board-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+html[data-design='al-masar'] .masar-board-title-group {
+  min-width: 0;
+  flex: 1 1 420px;
+}
+
+html[data-design='al-masar'] .masar-board-title-group h1 {
+  font-size: clamp(1.55rem, 3.1vw, 2.3rem);
+  line-height: 1.25;
+  font-weight: 800;
+  color: var(--ink-primary);
+  margin-bottom: 6px;
+}
+
+html[data-design='al-masar'] .masar-board-sub {
+  font-size: 14.5px;
+  color: var(--ink-secondary);
+  line-height: 1.6;
+  max-width: 68ch;
+}
+
+html[data-design='al-masar'] .masar-board-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-subtle);
+  color: var(--ink-secondary);
+  font-size: 12.5px;
+  font-weight: 700;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+html[data-design='al-masar'] .masar-board-meta svg {
+  color: var(--status-ok-ink);
+  flex-shrink: 0;
+}
+
+/* Search Bar */
+html[data-design='al-masar'] .masar-search-form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px;
+  border-radius: 8px;
+  background: var(--bg-canvas);
+  border: 2px solid var(--ink-primary);
+  transition: border-color 0.16s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+html[data-design='al-masar'][data-theme='dark'] .masar-search-form {
+  border-color: var(--border-strong);
+  background: var(--bg-canvas);
+}
+
+html[data-design='al-masar'] .masar-search-form:focus-within {
+  border-color: var(--accent-clay);
+  background: var(--bg-surface);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-clay) 18%, transparent);
+}
+
+html[data-design='al-masar'] .masar-search-field {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  min-width: 0;
+  padding-inline: 10px 6px;
+}
+
+html[data-design='al-masar'] .masar-search-icon {
+  color: var(--ink-muted);
+  flex-shrink: 0;
+}
+
+html[data-design='al-masar'] .masar-search-form:focus-within .masar-search-icon {
+  color: var(--accent-clay);
+}
+
+html[data-design='al-masar'] .masar-search-field input {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  border: 0;
+  background: transparent;
+  color: var(--ink-primary);
+  font-size: 15.5px;
+  font-weight: 500;
+  outline: none;
+}
+
+html[data-design='al-masar'] .masar-search-field input::placeholder {
+  color: var(--ink-muted);
+}
+
+html[data-design='al-masar'] .masar-search-clear {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  display: inline-grid;
+  place-items: center;
+  color: var(--ink-muted);
+  flex-shrink: 0;
+}
+
+html[data-design='al-masar'] .masar-search-clear:hover {
+  background: var(--bg-subtle);
+  color: var(--ink-primary);
+}
+
+html[data-design='al-masar'] .masar-search-submit {
+  min-height: 44px;
+  padding: 0 22px;
+  border-radius: 6px;
+  background: var(--accent-clay);
+  color: var(--accent-clay-ink);
+  font-size: 14.5px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-shrink: 0;
+  transition: background-color 0.15s ease;
+}
+
+html[data-design='al-masar'] .masar-search-submit:hover {
+  background: var(--accent-clay-hover);
+}
+
+/* 5 Instant Start Chips */
+html[data-design='al-masar'] .masar-chips-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+html[data-design='al-masar'] .masar-chips-label {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  margin-inline-end: 4px;
+}
+
+html[data-design='al-masar'] .masar-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 34px;
+  padding: 5px 11px;
+  border-radius: 6px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-size: 13px;
+  font-weight: 600;
+  transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+
+html[data-design='al-masar'] .masar-chip:hover {
+  border-color: var(--accent-clay);
+  background: color-mix(in srgb, var(--accent-clay) 8%, var(--bg-surface));
+  color: var(--accent-clay);
+}
+
+html[data-design='al-masar'] .masar-chip-highlight {
+  background: var(--status-ok-bg);
+  color: var(--status-ok-ink);
+  border-color: color-mix(in srgb, var(--status-ok-ink) 32%, transparent);
+}
+
+html[data-design='al-masar'] .masar-chip-highlight:hover {
+  border-color: var(--status-ok-ink);
+  background: var(--status-ok-bg);
+  color: var(--status-ok-ink);
+}
+
+/* 2. Four Civic Route Lanes */
+html[data-design='al-masar'] .masar-lanes-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+
+html[data-design='al-masar'] .masar-lane {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+  padding: 18px 18px 16px;
+  border-radius: 8px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-top: 3px solid var(--ink-primary);
+  transition: border-color 0.18s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.18s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html[data-design='al-masar'][data-theme='dark'] .masar-lane {
+  border-top-color: var(--border-strong);
+}
+
+html[data-design='al-masar'] .masar-lane:hover {
+  border-color: var(--accent-clay);
+  border-top-color: var(--accent-clay);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+html[data-design='al-masar'] .masar-lane-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+html[data-design='al-masar'] .masar-route-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 34px;
+  height: 26px;
+  padding-inline: 8px;
+  border-radius: 4px;
+  background: var(--ink-primary);
+  color: var(--accent-lime);
+  font-family: var(--font-en);
+  font-size: 13px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+html[data-design='al-masar'][data-theme='dark'] .masar-route-badge {
+  background: var(--accent-lime);
+  color: var(--accent-lime-ink);
+}
+
+html[data-design='al-masar'] .masar-lane:hover .masar-route-badge {
+  background: var(--accent-clay);
+  color: var(--accent-clay-ink);
+}
+
+html[data-design='al-masar'] .masar-lane-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 6px;
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-subtle);
+  color: var(--ink-secondary);
+  display: inline-grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+html[data-design='al-masar'] .masar-lane:hover .masar-lane-icon {
+  color: var(--accent-clay);
+  border-color: color-mix(in srgb, var(--accent-clay) 40%, transparent);
+}
+
+html[data-design='al-masar'] .masar-lane h2 {
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.35;
+  color: var(--ink-primary);
+}
+
+html[data-design='al-masar'] .masar-lane p {
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+}
+
+html[data-design='al-masar'] .masar-lane-foot {
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--accent-clay);
+}
+
+html[data-design='al-masar'] .masar-lane-arrow {
+  flex-shrink: 0;
+  transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html[data-design='al-masar'][dir='rtl'] .masar-lane:hover .masar-lane-arrow {
+  transform: translateX(-3px);
+}
+
+html[data-design='al-masar'][dir='ltr'] .masar-lane:hover .masar-lane-arrow {
+  transform: translateX(3px);
+}
+
+/* 3. Quick Institution-Type Index Strip */
+html[data-design='al-masar'] .masar-type-strip {
+  margin-top: 20px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  padding: 16px 18px;
+}
+
+html[data-design='al-masar'] .masar-strip-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+html[data-design='al-masar'] .masar-strip-head h2 {
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--ink-primary);
+}
+
+html[data-design='al-masar'] .masar-type-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+}
+
+html[data-design='al-masar'] .masar-type-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-width: 0;
+  padding: 11px 12px;
+  border-radius: 6px;
+  background: var(--bg-canvas);
+  border: 1px solid var(--border-subtle);
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+html[data-design='al-masar'] .masar-type-item:hover {
+  border-color: var(--accent-clay);
+  background: var(--bg-surface);
+}
+
+html[data-design='al-masar'] .masar-type-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--ink-primary);
+}
+
+html[data-design='al-masar'] .masar-type-label span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+html[data-design='al-masar'] .masar-line-swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+html[data-design='al-masar'] .masar-line-swatch[data-line='public'] { background: var(--masar-line-public); }
+html[data-design='al-masar'] .masar-line-swatch[data-line='national'] { background: var(--masar-line-national); }
+html[data-design='al-masar'] .masar-line-swatch[data-line='private'] { background: var(--masar-line-private); }
+html[data-design='al-masar'] .masar-line-swatch[data-line='tech'] { background: var(--masar-line-tech); }
+html[data-design='al-masar'] .masar-line-swatch[data-line='foreign'] { background: var(--masar-line-foreign); }
+
+html[data-design='al-masar'] .masar-type-count {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--ink-primary);
+  padding: 2px 7px;
+  border-radius: 4px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  flex-shrink: 0;
+}
+
+html[data-design='al-masar'] .masar-type-item:hover .masar-type-count {
+  border-color: var(--accent-clay);
+  color: var(--accent-clay);
+}
+
+/* 4. 10 Study Fields Compact Directory Grid */
+html[data-design='al-masar'] .masar-section {
+  margin-top: 38px;
+}
+
+html[data-design='al-masar'] .masar-section-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+html[data-design='al-masar'] .masar-section-head h2 {
+  font-size: clamp(1.25rem, 2.2vw, 1.6rem);
+  font-weight: 800;
+  color: var(--ink-primary);
+}
+
+html[data-design='al-masar'] .masar-section-head p {
+  font-size: 13.5px;
+  color: var(--ink-secondary);
+  margin-top: 3px;
+}
+
+html[data-design='al-masar'] .masar-section-links {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+html[data-design='al-masar'] .masar-fields-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+}
+
+html[data-design='al-masar'] .masar-field-tile {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+  text-align: start;
+  padding: 14px;
+  border-radius: 8px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  transition: border-color 0.16s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.16s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.16s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html[data-design='al-masar'] .masar-field-tile:hover {
+  border-color: var(--accent-clay);
+  box-shadow: var(--shadow-sm);
+  transform: translateY(-2px);
+}
+
+html[data-design='al-masar'] .masar-field-tile-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+html[data-design='al-masar'] .masar-field-icon {
+  width: 46px;
+  height: 40px;
+  border-radius: 6px;
+  display: grid;
+  place-items: center;
+  padding: 5px;
+  flex-shrink: 0;
+}
+
+html[data-design='al-masar'] .masar-field-icon svg {
+  width: 34px;
+  height: 30px;
+}
+
+html[data-design='al-masar'] .masar-field-icon[data-tone='cs'] { background: var(--tone-cs-bg); color: var(--tone-cs-ink); }
+html[data-design='al-masar'] .masar-field-icon[data-tone='engineering'] { background: var(--tone-engineering-bg); color: var(--tone-engineering-ink); }
+html[data-design='al-masar'] .masar-field-icon[data-tone='health'] { background: var(--tone-health-bg); color: var(--tone-health-ink); }
+html[data-design='al-masar'] .masar-field-icon[data-tone='business'] { background: var(--tone-business-bg); color: var(--tone-business-ink); }
+html[data-design='al-masar'] .masar-field-icon[data-tone='design'] { background: var(--tone-design-bg); color: var(--tone-design-ink); }
+html[data-design='al-masar'] .masar-field-icon[data-tone='law'] { background: var(--tone-law-bg); color: var(--tone-law-ink); }
+html[data-design='al-masar'] .masar-field-icon[data-tone='sciences'] { background: var(--tone-sciences-bg); color: var(--tone-sciences-ink); }
+html[data-design='al-masar'] .masar-field-icon[data-tone='humanities'] { background: var(--tone-humanities-bg); color: var(--tone-humanities-ink); }
+html[data-design='al-masar'] .masar-field-icon[data-tone='agriculture'] { background: var(--tone-agriculture-bg); color: var(--tone-agriculture-ink); }
+html[data-design='al-masar'] .masar-field-icon[data-tone='education'] { background: var(--tone-education-bg); color: var(--tone-education-ink); }
+
+html[data-design='al-masar'] .masar-field-cue {
+  color: var(--ink-muted);
+  flex-shrink: 0;
+  transition: color 0.15s ease, transform 0.16s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html[data-design='al-masar'] .masar-field-tile:hover .masar-field-cue {
+  color: var(--accent-clay);
+}
+
+html[data-design='al-masar'] .masar-field-tile h3 {
+  font-size: 14.5px;
+  font-weight: 800;
+  line-height: 1.35;
+  color: var(--ink-primary);
+  overflow-wrap: break-word;
+}
+
+html[data-design='al-masar'] .masar-field-tile p {
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--ink-secondary);
+  margin-top: auto;
+}
+
+/* 5. Honest 1-line Footer Strip */
+html[data-design='al-masar'] .masar-honest-strip {
+  margin-top: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding: 14px 18px;
+  border-radius: 8px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+}
+
+html[data-design='al-masar'] .masar-honest-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13.5px;
+  color: var(--ink-secondary);
+  min-width: 0;
+}
+
+html[data-design='al-masar'] .masar-honest-note svg {
+  color: var(--status-ok-ink);
+  flex-shrink: 0;
+}
+
+html[data-design='al-masar'] .masar-honest-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+/* ==========================================================================
+   Al-Masar Responsive Rules (Zero Horizontal Overflow Down to 390px)
+   ========================================================================== */
+
+@media (max-width: 1080px) {
+  html[data-design='al-masar'] .masar-lanes-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  html[data-design='al-masar'] .masar-type-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  html[data-design='al-masar'] .masar-fields-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  html[data-design='al-masar'] .masar-command-board {
+    padding: 20px 16px 18px;
+  }
+  html[data-design='al-masar'] .masar-type-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  html[data-design='al-masar'] .masar-type-item:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+  html[data-design='al-masar'] .masar-fields-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+}
+
+@media (max-width: 560px) {
+  html[data-design='al-masar'] .masar-home {
+    padding-block: 16px 32px;
+  }
+  html[data-design='al-masar'] .masar-lanes-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  html[data-design='al-masar'] .masar-search-form {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+  }
+  html[data-design='al-masar'] .masar-search-field {
+    padding-inline: 8px 6px;
+  }
+  html[data-design='al-masar'] .masar-search-submit {
+    width: 100%;
+  }
+  html[data-design='al-masar'] .masar-board-meta {
+    white-space: normal;
+  }
+  html[data-design='al-masar'] .masar-field-tile {
+    padding: 12px;
+    gap: 8px;
+  }
+  html[data-design='al-masar'] .masar-field-tile h3 {
+    font-size: 13.5px;
+  }
+  html[data-design='al-masar'] .masar-honest-strip {
+    padding: 14px;
+  }
+}

@@ -1,0 +1,1546 @@
+/* ==========================================================================
+   Madar Design World #3: Daftar (دفتر) — Tactile Student Study Desk
+   Warm, reassuring Egyptian student notebook aesthetic with Forest-Jade,
+   Highlighter Yellow, Soft Violet, generous 16px corners & 999px pill CTAs.
+   All selectors strictly scoped under html[data-design='daftar'].
+   WCAG 2.1 AA >= 4.5:1 verified across Light & Dark themes · Full RTL/LTR.
+   ========================================================================== */
+
+html[data-design='daftar'] {
+  /* Core palette — Crisp Bright Notebook Paper */
+  --bg-canvas: #fbfcf9;
+  --bg-surface: #ffffff;
+  --bg-subtle: #ebf3ec;
+  --bg-subtle-2: #dceade;
+  --bg-elevated: #ffffff;
+
+  --ink-primary: #181c22;
+  --ink-secondary: #3a444f;
+  --ink-muted: #525e6b;
+  --ink-inverse: #ffffff;
+
+  --border-subtle: #d4dfd6;
+  --border-strong: #9eb5a3;
+
+  /* Forest-Jade primary accent + Highlighter Yellow + Soft Violet */
+  --accent-clay: #146c43;
+  --accent-clay-hover: #0f5434;
+  --accent-clay-ink: #ffffff;
+  --accent-clay-bright: #198754;
+
+  --accent-lime: #fde047;
+  --accent-lime-ink: #181c22;
+
+  --daftar-violet: #5b46d6;
+  --daftar-violet-hover: #4a37ba;
+  --daftar-violet-ink: #ffffff;
+  --daftar-violet-soft: #f0edfe;
+  --daftar-violet-border: #d4cbfa;
+
+  --daftar-yellow-soft: #fef9d6;
+  --daftar-yellow-border: #e9d157;
+  --daftar-yellow-ink: #5c4305;
+
+  --daftar-rose-soft: #fceae8;
+  --daftar-rose-ink: #8a2626;
+  --daftar-rose-border: #f2cbc6;
+
+  --daftar-dot-color: rgba(20, 108, 67, 0.11);
+  --daftar-highlight-mark: rgba(253, 224, 71, 0.72);
+
+  /* Semantic status tokens */
+  --status-ok-bg: #dff2e7;
+  --status-ok-ink: #0f5434;
+  --status-warn-bg: #fef3c7;
+  --status-warn-ink: #713f12;
+  --status-danger-bg: #fee2e2;
+  --status-danger-ink: #991b1b;
+
+  /* Soft layered jade-tinted elevation */
+  --shadow-sm: 0 3px 10px -4px rgba(20, 108, 67, 0.09), 0 1px 2px rgba(24, 28, 34, 0.04);
+  --shadow-md: 0 6px 20px -8px rgba(20, 108, 67, 0.14), 0 2px 6px -2px rgba(24, 28, 34, 0.05);
+  --shadow-lg: 0 18px 40px -14px rgba(20, 108, 67, 0.22), 0 4px 12px -4px rgba(24, 28, 34, 0.07);
+
+  /* Friendly, generous geometry */
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  /* Typography */
+  --font-ar: 'Readex Pro', system-ui, -apple-system, sans-serif;
+  --font-en: 'Manrope', 'Readex Pro', system-ui, -apple-system, sans-serif;
+  --font-sans: var(--font-ar);
+
+  /* Study field notebook tint tokens (all >= 5:1 contrast) */
+  --tone-cs-bg: #e3f3eb;
+  --tone-cs-ink: #0f5434;
+  --tone-engineering-bg: #e3eef8;
+  --tone-engineering-ink: #1e456e;
+  --tone-health-bg: #fceae8;
+  --tone-health-ink: #8a2626;
+  --tone-business-bg: #fcf4d9;
+  --tone-business-ink: #664908;
+  --tone-design-bg: #f6e8fb;
+  --tone-design-ink: #662483;
+  --tone-law-bg: #ece8fc;
+  --tone-law-ink: #3f2f96;
+  --tone-sciences-bg: #dff3f2;
+  --tone-sciences-ink: #115254;
+  --tone-humanities-bg: #fbeaf2;
+  --tone-humanities-ink: #7d2351;
+  --tone-agriculture-bg: #e5f3de;
+  --tone-agriculture-ink: #23571e;
+  --tone-education-bg: #fdf1e2;
+  --tone-education-ink: #753e0d;
+}
+
+html[data-design='daftar'][dir='ltr'] {
+  --font-sans: var(--font-en);
+}
+
+/* Dark Theme — Warm Graphite Study Desk */
+html[data-design='daftar'][data-theme='dark'] {
+  --bg-canvas: #111518;
+  --bg-surface: #181e22;
+  --bg-subtle: #20292f;
+  --bg-subtle-2: #2a353d;
+  --bg-elevated: #1e262c;
+
+  --ink-primary: #f3f6f4;
+  --ink-secondary: #c3d0c9;
+  --ink-muted: #93a49b;
+  --ink-inverse: #111518;
+
+  --border-subtle: #2b373f;
+  --border-strong: #465863;
+
+  --accent-clay: #34d399;
+  --accent-clay-hover: #6ee7b7;
+  --accent-clay-ink: #111518;
+  --accent-clay-bright: #34d399;
+
+  --accent-lime: #facc15;
+  --accent-lime-ink: #111518;
+
+  --daftar-violet: #a78bfa;
+  --daftar-violet-hover: #c4b5fd;
+  --daftar-violet-ink: #111518;
+  --daftar-violet-soft: #231f38;
+  --daftar-violet-border: #443a73;
+
+  --daftar-yellow-soft: #2d2712;
+  --daftar-yellow-border: #665416;
+  --daftar-yellow-ink: #fde047;
+
+  --daftar-rose-soft: #391d20;
+  --daftar-rose-ink: #fca5a5;
+  --daftar-rose-border: #6b3036;
+
+  --daftar-dot-color: rgba(52, 211, 153, 0.09);
+  --daftar-highlight-mark: rgba(250, 204, 21, 0.24);
+
+  --status-ok-bg: #123326;
+  --status-ok-ink: #86efac;
+  --status-warn-bg: #362910;
+  --status-warn-ink: #fde047;
+  --status-danger-bg: #3d1b1f;
+  --status-danger-ink: #fca5a5;
+
+  --shadow-sm: 0 3px 10px -4px rgba(0, 0, 0, 0.42);
+  --shadow-md: 0 10px 26px -10px rgba(0, 0, 0, 0.56);
+  --shadow-lg: 0 22px 48px -14px rgba(0, 0, 0, 0.7);
+
+  --tone-cs-bg: #133025;
+  --tone-cs-ink: #7ee2ba;
+  --tone-engineering-bg: #172b3d;
+  --tone-engineering-ink: #93c5fd;
+  --tone-health-bg: #391d20;
+  --tone-health-ink: #fca5a5;
+  --tone-business-bg: #312913;
+  --tone-business-ink: #fde047;
+  --tone-design-bg: #2d1d38;
+  --tone-design-ink: #d8b4fe;
+  --tone-law-bg: #231e3d;
+  --tone-law-ink: #c4b5fd;
+  --tone-sciences-bg: #143033;
+  --tone-sciences-ink: #7dd3fc;
+  --tone-humanities-bg: #361d2b;
+  --tone-humanities-ink: #f9a8d4;
+  --tone-agriculture-bg: #19301b;
+  --tone-agriculture-ink: #a7f3a0;
+  --tone-education-bg: #362514;
+  --tone-education-ink: #fdba74;
+}
+
+/* ==========================================================================
+   Typography & Browser Surfaces
+   ========================================================================== */
+
+html[data-design='daftar'] body {
+  font-family: var(--font-sans);
+  background: var(--bg-canvas);
+  color: var(--ink-primary);
+  caret-color: var(--accent-clay);
+}
+
+html[data-design='daftar'][dir='rtl'] h1,
+html[data-design='daftar'][dir='rtl'] h2,
+html[data-design='daftar'][dir='rtl'] h3,
+html[data-design='daftar'][dir='rtl'] h4 {
+  letter-spacing: 0 !important;
+  font-weight: 700;
+}
+
+html[data-design='daftar'][dir='ltr'] h1,
+html[data-design='daftar'][dir='ltr'] h2,
+html[data-design='daftar'][dir='ltr'] h3 {
+  font-weight: 800;
+}
+
+html[data-design='daftar'][dir='ltr'] h1 {
+  letter-spacing: -0.025em;
+}
+
+html[data-design='daftar'][dir='ltr'] h2 {
+  letter-spacing: -0.015em;
+}
+
+html[data-design='daftar'] ::selection {
+  background: var(--accent-lime);
+  color: var(--accent-lime-ink);
+}
+
+html[data-design='daftar'] ::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 999px;
+  border: 2px solid var(--bg-canvas);
+}
+
+html[data-design='daftar'] :focus-visible {
+  outline: 2.5px solid var(--accent-clay);
+  outline-offset: 2px;
+}
+
+/* ==========================================================================
+   Header & Navigation — Pill-Highlighted Active Tab + Yellow Shortlist Counter
+   ========================================================================== */
+
+html[data-design='daftar'] .site-header {
+  background: color-mix(in srgb, var(--bg-canvas) 94%, transparent);
+  border-bottom: 1px solid var(--border-subtle);
+  box-shadow: 0 2px 14px -8px rgba(20, 108, 67, 0.12);
+}
+
+html[data-design='daftar'][data-theme='dark'] .site-header {
+  box-shadow: 0 2px 16px -8px rgba(0, 0, 0, 0.48);
+}
+
+html[data-design='daftar'] .brand-mark {
+  border-radius: 12px;
+  background: var(--accent-clay);
+  color: var(--accent-lime);
+  box-shadow: 0 4px 12px -4px rgba(20, 108, 67, 0.36);
+}
+
+html[data-design='daftar'][data-theme='dark'] .brand-mark {
+  background: var(--accent-clay);
+  color: var(--accent-clay-ink);
+  box-shadow: none;
+}
+
+html[data-design='daftar'] .brand-name {
+  font-family: var(--font-sans);
+  font-weight: 800;
+  color: var(--ink-primary);
+}
+
+html[data-design='daftar'] .brand-dot {
+  color: var(--accent-clay);
+}
+
+html[data-design='daftar'] .nav-link {
+  border-radius: var(--radius-pill);
+  padding: 8px 11px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+}
+
+html[data-design='daftar'] .nav-link:hover {
+  background: var(--bg-subtle);
+  color: var(--ink-primary);
+}
+
+html[data-design='daftar'] .nav-link.active {
+  background: var(--bg-subtle);
+  color: var(--accent-clay);
+  font-weight: 700;
+  box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--accent-clay) 28%, transparent);
+}
+
+html[data-design='daftar'] .icon-chip {
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  color: var(--ink-primary);
+  box-shadow: 0 1px 3px rgba(24, 28, 34, 0.04);
+}
+
+html[data-design='daftar'] .icon-chip:hover {
+  border-color: var(--border-strong);
+  background: var(--bg-subtle);
+}
+
+html[data-design='daftar'] .kbd-hint {
+  border-radius: var(--radius-pill);
+  background: var(--bg-subtle);
+  color: var(--ink-muted);
+}
+
+html[data-design='daftar'] .shortlist-pill {
+  border-radius: var(--radius-pill);
+  background: var(--accent-clay);
+  color: var(--accent-clay-ink);
+  padding: 0 12px;
+  box-shadow: 0 6px 18px -8px rgba(20, 108, 67, 0.42);
+  transition: transform 0.14s ease, background-color 0.14s ease, box-shadow 0.14s ease;
+}
+
+html[data-design='daftar'] .shortlist-pill:hover {
+  opacity: 1;
+  background: var(--accent-clay-hover);
+  transform: translateY(-1px);
+}
+
+html[data-design='daftar'][data-theme='dark'] .shortlist-pill {
+  background: var(--bg-subtle);
+  color: var(--ink-primary);
+  border: 1px solid var(--border-strong);
+  box-shadow: none;
+}
+
+html[data-design='daftar'][data-theme='dark'] .shortlist-pill:hover {
+  background: var(--bg-subtle-2);
+  border-color: var(--accent-clay);
+}
+
+html[data-design='daftar'] .shortlist-pill .count-badge {
+  background: var(--accent-lime);
+  color: var(--accent-lime-ink);
+  font-weight: 800;
+  box-shadow: 0 1px 3px rgba(24, 28, 34, 0.16);
+}
+
+html[data-design='daftar'] .integrity-strip {
+  background: var(--bg-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+  color: var(--ink-secondary);
+}
+
+html[data-design='daftar'] .integrity-dot {
+  background: var(--accent-clay);
+}
+
+html[data-design='daftar'] .design-popover {
+  border-radius: var(--radius-md);
+  border-color: var(--border-subtle);
+  box-shadow: var(--shadow-lg);
+}
+
+html[data-design='daftar'] .design-option {
+  border-radius: var(--radius-sm);
+}
+
+html[data-design='daftar'] .mobile-drawer {
+  border-inline-start: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+}
+
+html[data-design='daftar'] .mobile-drawer-nav .nav-link {
+  border-radius: var(--radius-sm);
+}
+
+/* ==========================================================================
+   Cross-App Tactile Pill Buttons, Cards, Filters & Notebook Notes
+   ========================================================================== */
+
+html[data-design='daftar'] .btn {
+  border-radius: var(--radius-pill);
+  padding: 10px 20px;
+  font-weight: 700;
+}
+
+html[data-design='daftar'] .btn-sm {
+  padding: 7px 15px;
+}
+
+html[data-design='daftar'] .btn-primary {
+  background: var(--accent-clay);
+  color: var(--accent-clay-ink);
+  border-color: var(--accent-clay);
+  box-shadow: 0 6px 18px -8px rgba(20, 108, 67, 0.42);
+}
+
+html[data-design='daftar'] .btn-primary:hover:not(:disabled) {
+  background: var(--accent-clay-hover);
+  border-color: var(--accent-clay-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 10px 22px -10px rgba(20, 108, 67, 0.46);
+}
+
+html[data-design='daftar'] .btn-accent {
+  background: var(--accent-clay);
+  color: var(--accent-clay-ink);
+  border-color: var(--accent-clay);
+  box-shadow: 0 6px 18px -8px rgba(20, 108, 67, 0.36);
+}
+
+html[data-design='daftar'] .btn-accent:hover:not(:disabled) {
+  background: var(--accent-clay-hover);
+  border-color: var(--accent-clay-hover);
+  transform: translateY(-1px);
+}
+
+html[data-design='daftar'] .btn-secondary {
+  background: var(--bg-surface);
+  color: var(--ink-primary);
+  border-color: var(--border-strong);
+  box-shadow: 0 2px 6px -3px rgba(20, 108, 67, 0.12);
+}
+
+html[data-design='daftar'] .btn-secondary:hover:not(:disabled) {
+  background: var(--bg-subtle);
+  border-color: var(--accent-clay);
+  color: var(--ink-primary);
+}
+
+html[data-design='daftar'] .btn-ghost {
+  border-radius: var(--radius-pill);
+}
+
+html[data-design='daftar'] .btn-icon {
+  border-radius: var(--radius-sm);
+  border-color: var(--border-subtle);
+  background: var(--bg-surface);
+  transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.12s ease;
+}
+
+html[data-design='daftar'] .btn-icon:hover:not(:disabled) {
+  border-color: var(--accent-clay);
+  background: var(--bg-subtle);
+  transform: translateY(-1px);
+}
+
+html[data-design='daftar'] .btn-icon.selected {
+  background: var(--accent-lime);
+  color: var(--accent-lime-ink);
+  border-color: var(--daftar-yellow-border);
+  box-shadow: 0 3px 10px -4px rgba(202, 162, 14, 0.45);
+}
+
+html[data-design='daftar'] .inline-link {
+  color: var(--accent-clay);
+  text-underline-offset: 4px;
+}
+
+html[data-design='daftar'] .inline-link:hover {
+  color: var(--accent-clay-hover);
+}
+
+/* Generous filter panels & crisp result separation */
+html[data-design='daftar'] .filter-panel {
+  background: var(--bg-surface);
+  border: 1.5px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 22px;
+  margin-bottom: 26px;
+  box-shadow: var(--shadow-sm);
+}
+
+html[data-design='daftar'] .filter-grid {
+  gap: 14px;
+}
+
+html[data-design='daftar'] .field input,
+html[data-design='daftar'] .field select,
+html[data-design='daftar'] .field textarea {
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border-subtle);
+  background: var(--bg-canvas);
+  transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+html[data-design='daftar'] .field input:focus,
+html[data-design='daftar'] .field select:focus,
+html[data-design='daftar'] .field textarea:focus {
+  border-color: var(--accent-clay);
+  background: var(--bg-surface);
+}
+
+html[data-design='daftar'] .filter-pill {
+  border-radius: var(--radius-pill);
+  border-color: var(--border-subtle);
+  background: var(--bg-surface);
+  padding: 7px 15px;
+}
+
+html[data-design='daftar'] .filter-pill:hover {
+  border-color: var(--accent-clay);
+  background: var(--bg-subtle);
+  color: var(--ink-primary);
+}
+
+html[data-design='daftar'] .filter-pill.active {
+  background: var(--accent-clay);
+  color: var(--accent-clay-ink);
+  border-color: var(--accent-clay);
+}
+
+html[data-design='daftar'] .results-bar {
+  padding: 12px 16px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+  margin-bottom: 22px;
+}
+
+/* Cards across Universities, Programs, Catalog, Profile & Stats */
+html[data-design='daftar'] .card-grid {
+  gap: 22px;
+}
+
+html[data-design='daftar'] .catalog-list {
+  gap: 16px;
+}
+
+html[data-design='daftar'] .uni-card,
+html[data-design='daftar'] .program-card,
+html[data-design='daftar'] .catalog-row,
+html[data-design='daftar'] .stat-card,
+html[data-design='daftar'] .detail-cell,
+html[data-design='daftar'] .estimator-panel {
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-sm);
+}
+
+html[data-design='daftar'] .uni-card,
+html[data-design='daftar'] .program-card,
+html[data-design='daftar'] .catalog-row {
+  transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+html[data-design='daftar'] .uni-card:hover,
+html[data-design='daftar'] .program-card:hover,
+html[data-design='daftar'] .catalog-row:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--border-strong);
+}
+
+html[data-design='daftar'] .uni-card-media {
+  background: linear-gradient(135deg, #146c43 0%, #237f54 100%);
+}
+
+html[data-design='daftar'] .uni-card-media-fallback {
+  background: radial-gradient(circle at 20% 20%, rgba(253, 224, 71, 0.2), transparent 58%),
+    linear-gradient(135deg, #146c43 0%, #1d6245 100%);
+  color: #ffffff;
+}
+
+html[data-design='daftar'] .uni-card-kind {
+  background: rgba(24, 28, 34, 0.84);
+  color: #ffffff;
+  border-radius: var(--radius-pill);
+}
+
+html[data-design='daftar'] .uni-logo-badge {
+  border-radius: 12px;
+}
+
+html[data-design='daftar'] .coverage-track {
+  height: 6px;
+  background: var(--bg-subtle);
+}
+
+html[data-design='daftar'] .coverage-fill {
+  background: var(--accent-clay);
+}
+
+html[data-design='daftar'] .program-fee-block {
+  border-radius: var(--radius-sm);
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+  padding: 13px 15px;
+}
+
+html[data-design='daftar'] .profile-hero {
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, #125235 0%, #1d6f49 100%);
+  box-shadow: var(--shadow-md);
+}
+
+html[data-design='daftar'] .notice-box {
+  border-radius: var(--radius-md);
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+  padding: 16px 20px;
+}
+
+html[data-design='daftar'] .notice-box.warn {
+  background: var(--status-warn-bg);
+  color: var(--status-warn-ink);
+  border-color: color-mix(in srgb, var(--status-warn-ink) 24%, transparent);
+}
+
+html[data-design='daftar'] .field-card {
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-sm);
+}
+
+html[data-design='daftar'] .field-card:hover {
+  border-color: var(--accent-clay);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+/* Personal checklists & student notebook notes — distinct visual grouping */
+html[data-design='daftar'] .checklist-box {
+  margin-top: 14px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-subtle);
+  gap: 9px;
+}
+
+html[data-design='daftar'] .checklist-item {
+  color: var(--ink-primary);
+  font-size: 13.5px;
+}
+
+html[data-design='daftar'] .checklist-item input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--accent-clay);
+}
+
+html[data-design='daftar'] .note-box {
+  margin-top: 12px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid var(--daftar-yellow-border);
+  background: var(--daftar-yellow-soft);
+  gap: 8px;
+}
+
+html[data-design='daftar'] .note-box label {
+  color: var(--daftar-yellow-ink);
+  font-weight: 700;
+}
+
+html[data-design='daftar'] .note-box textarea {
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--daftar-yellow-border);
+  background: var(--bg-surface);
+  color: var(--ink-primary);
+  min-height: 84px;
+}
+
+html[data-design='daftar'] .tabs-bar {
+  border-radius: var(--radius-pill);
+  padding: 5px;
+  background: var(--bg-subtle);
+}
+
+html[data-design='daftar'] .tab-btn {
+  border-radius: var(--radius-pill);
+}
+
+html[data-design='daftar'] .tab-btn.active {
+  background: var(--bg-surface);
+  color: var(--accent-clay);
+  box-shadow: var(--shadow-sm);
+}
+
+html[data-design='daftar'] .interest-card {
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  box-shadow: var(--shadow-sm);
+}
+
+html[data-design='daftar'] .interest-card:hover {
+  border-color: var(--accent-clay);
+  transform: translateY(-1px);
+}
+
+html[data-design='daftar'] .interest-card.selected {
+  background: var(--accent-lime);
+  color: var(--accent-lime-ink);
+  border-color: var(--ink-primary);
+}
+
+html[data-design='daftar'] .compare-scroll {
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+html[data-design='daftar'] .compare-row-diff td {
+  background: color-mix(in srgb, var(--accent-lime) 22%, transparent);
+}
+
+html[data-design='daftar'] .compare-dock {
+  border-radius: var(--radius-pill);
+  padding: 10px 18px;
+  background: var(--ink-primary);
+  color: var(--ink-inverse);
+}
+
+html[data-design='daftar'][data-theme='dark'] .compare-dock {
+  background: var(--bg-elevated);
+  color: var(--ink-primary);
+  border: 1px solid var(--border-strong);
+}
+
+html[data-design='daftar'] .modal-panel,
+html[data-design='daftar'] .cmd-panel {
+  border-radius: var(--radius-lg);
+}
+
+html[data-design='daftar'] .empty-state {
+  border-radius: var(--radius-lg);
+  border-color: var(--border-strong);
+  background: var(--bg-surface);
+}
+
+html[data-design='daftar'] details.tbn-details {
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+html[data-design='daftar'] .map-canvas {
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+html[data-design='daftar'] .site-footer {
+  background: var(--bg-surface);
+  border-top: 1px solid var(--border-subtle);
+}
+
+/* ==========================================================================
+   Daftar Home — Signature First-Viewport Student Desk & 3-Step Journey
+   ========================================================================== */
+
+html[data-design='daftar'] .daftar-home {
+  padding-block: 22px 12px;
+}
+
+/* Warm notebook paper sheet housing headline + search + 3-step journey in viewport 1 */
+html[data-design='daftar'] .daftar-hero-sheet {
+  position: relative;
+  background-color: var(--bg-surface);
+  background-image: radial-gradient(var(--daftar-dot-color) 1.25px, transparent 1.25px);
+  background-size: 22px 22px;
+  border: 1.5px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 30px 32px 28px;
+  box-shadow: var(--shadow-md);
+}
+
+html[data-design='daftar'] .daftar-hero-header {
+  max-width: 760px;
+  margin-inline: auto;
+  text-align: center;
+}
+
+html[data-design='daftar'] .daftar-hero-title {
+  font-size: clamp(1.85rem, 3.6vw, 2.75rem);
+  line-height: 1.26;
+  color: var(--ink-primary);
+  margin-bottom: 12px;
+  text-wrap: balance;
+}
+
+html[data-design='daftar'] .daftar-highlight {
+  display: inline;
+  padding-inline: 6px;
+  border-radius: 6px;
+  box-shadow: inset 0 -0.44em 0 var(--daftar-highlight-mark);
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+html[data-design='daftar'] .daftar-hero-lead {
+  font-size: 15.5px;
+  color: var(--ink-secondary);
+  line-height: 1.75;
+  max-width: 62ch;
+  margin-inline: auto;
+}
+
+/* Immediate simple search bar with live instant dropdown */
+html[data-design='daftar'] .daftar-search-wrap {
+  position: relative;
+  max-width: 680px;
+  margin: 20px auto 24px;
+}
+
+html[data-design='daftar'] .daftar-search-form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px;
+  padding-inline-start: 16px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-surface);
+  border: 1.5px solid var(--border-strong);
+  box-shadow: var(--shadow-sm);
+  transition: border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+html[data-design='daftar'] .daftar-search-form:focus-within {
+  border-color: var(--accent-clay);
+  box-shadow: 0 8px 24px -10px rgba(20, 108, 67, 0.24);
+}
+
+html[data-design='daftar'] .daftar-search-icon {
+  color: var(--accent-clay);
+  flex-shrink: 0;
+}
+
+html[data-design='daftar'] .daftar-search-input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  min-height: 42px;
+  font-size: 15px;
+  color: var(--ink-primary);
+  outline: none;
+}
+
+html[data-design='daftar'] .daftar-search-input::placeholder {
+  color: var(--ink-muted);
+}
+
+html[data-design='daftar'] .daftar-search-clear {
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-pill);
+  display: inline-grid;
+  place-items: center;
+  color: var(--ink-muted);
+  flex-shrink: 0;
+}
+
+html[data-design='daftar'] .daftar-search-clear:hover {
+  background: var(--bg-subtle);
+  color: var(--ink-primary);
+}
+
+html[data-design='daftar'] .daftar-search-submit {
+  flex-shrink: 0;
+  min-height: 42px;
+  padding: 8px 22px;
+}
+
+html[data-design='daftar'] .daftar-search-dropdown {
+  position: absolute;
+  inset-inline: 0;
+  top: calc(100% + 8px);
+  z-index: 45;
+  background: var(--bg-surface);
+  border: 1.5px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-height: 340px;
+  overflow-y: auto;
+}
+
+html[data-design='daftar'] .daftar-dropdown-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  padding: 6px 10px 3px;
+}
+
+html[data-design='daftar'] .daftar-dropdown-item {
+  width: 100%;
+  text-align: start;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 12px;
+  border-radius: var(--radius-sm);
+  color: var(--ink-primary);
+  font-size: 14px;
+  transition: background-color 0.12s ease;
+}
+
+html[data-design='daftar'] .daftar-dropdown-item:hover {
+  background: var(--bg-subtle);
+}
+
+html[data-design='daftar'] .daftar-dropdown-item-main {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+}
+
+html[data-design='daftar'] .daftar-dropdown-item-main svg {
+  color: var(--accent-clay);
+  flex-shrink: 0;
+}
+
+html[data-design='daftar'] .daftar-dropdown-item-title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+html[data-design='daftar'] .daftar-dropdown-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 6px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+/* 3-Step Visual Journey Bar (Right in the first viewport) */
+html[data-design='daftar'] .daftar-steps-wrap {
+  position: relative;
+  margin-top: 4px;
+}
+
+html[data-design='daftar'] .daftar-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+html[data-design='daftar'] .daftar-step-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 18px;
+  border-radius: var(--radius-md);
+  background: var(--bg-canvas);
+  border: 1.5px solid var(--border-subtle);
+  transition: border-color 0.18s ease, box-shadow 0.18s ease, transform 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+  min-width: 0;
+}
+
+html[data-design='daftar'] .daftar-step-card:hover {
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+html[data-design='daftar'] .daftar-step-card[data-step='1'] {
+  background: color-mix(in srgb, var(--bg-subtle) 58%, var(--bg-surface));
+}
+
+html[data-design='daftar'] .daftar-step-card[data-step='2'] {
+  background: color-mix(in srgb, var(--daftar-violet-soft) 62%, var(--bg-surface));
+  border-color: var(--daftar-violet-border);
+}
+
+html[data-design='daftar'] .daftar-step-card[data-step='3'] {
+  background: color-mix(in srgb, var(--daftar-yellow-soft) 68%, var(--bg-surface));
+  border-color: var(--daftar-yellow-border);
+}
+
+html[data-design='daftar'] .daftar-step-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+html[data-design='daftar'] .daftar-step-num {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+html[data-design='daftar'] .daftar-step-circle {
+  width: 30px;
+  height: 30px;
+  border-radius: var(--radius-pill);
+  display: inline-grid;
+  place-items: center;
+  font-size: 14px;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+html[data-design='daftar'] .daftar-step-card[data-step='1'] .daftar-step-circle {
+  background: var(--accent-clay);
+  color: var(--accent-clay-ink);
+}
+
+html[data-design='daftar'] .daftar-step-card[data-step='1'] .daftar-step-num {
+  color: var(--accent-clay);
+}
+
+html[data-design='daftar'] .daftar-step-card[data-step='2'] .daftar-step-circle {
+  background: var(--daftar-violet);
+  color: var(--daftar-violet-ink);
+}
+
+html[data-design='daftar'] .daftar-step-card[data-step='2'] .daftar-step-num {
+  color: var(--daftar-violet);
+}
+
+html[data-design='daftar'] .daftar-step-card[data-step='3'] .daftar-step-circle {
+  background: var(--accent-lime);
+  color: var(--accent-lime-ink);
+  border: 1px solid var(--daftar-yellow-border);
+}
+
+html[data-design='daftar'] .daftar-step-card[data-step='3'] .daftar-step-num {
+  color: var(--daftar-yellow-ink);
+}
+
+html[data-design='daftar'] .daftar-step-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  display: inline-grid;
+  place-items: center;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  color: var(--ink-secondary);
+  flex-shrink: 0;
+}
+
+html[data-design='daftar'] .daftar-step-card[data-step='1'] .daftar-step-icon {
+  color: var(--accent-clay);
+}
+
+html[data-design='daftar'] .daftar-step-card[data-step='2'] .daftar-step-icon {
+  color: var(--daftar-violet);
+  border-color: var(--daftar-violet-border);
+}
+
+html[data-design='daftar'] .daftar-step-card[data-step='3'] .daftar-step-icon {
+  color: var(--daftar-yellow-ink);
+  border-color: var(--daftar-yellow-border);
+}
+
+html[data-design='daftar'] .daftar-step-title {
+  font-size: 16.5px;
+  line-height: 1.38;
+  color: var(--ink-primary);
+}
+
+html[data-design='daftar'] .daftar-step-desc {
+  font-size: 13.5px;
+  color: var(--ink-secondary);
+  line-height: 1.62;
+}
+
+html[data-design='daftar'] .daftar-step-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 6px;
+}
+
+html[data-design='daftar'] .daftar-step-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 6px 13px;
+  border-radius: var(--radius-pill);
+  font-size: 13px;
+  font-weight: 700;
+  background: var(--bg-surface);
+  color: var(--ink-primary);
+  border: 1px solid var(--border-strong);
+  transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease, transform 0.12s ease;
+}
+
+html[data-design='daftar'] .daftar-step-pill:hover {
+  background: var(--accent-clay);
+  border-color: var(--accent-clay);
+  color: var(--accent-clay-ink);
+  transform: translateY(-1px);
+}
+
+html[data-design='daftar'] .daftar-step-pill-primary {
+  background: var(--accent-clay);
+  border-color: var(--accent-clay);
+  color: var(--accent-clay-ink);
+}
+
+html[data-design='daftar'] .daftar-step-pill-primary:hover {
+  background: var(--accent-clay-hover);
+  border-color: var(--accent-clay-hover);
+  color: var(--accent-clay-ink);
+}
+
+html[data-design='daftar'] .daftar-step-card[data-step='2'] .daftar-step-pill-primary {
+  background: var(--daftar-violet);
+  border-color: var(--daftar-violet);
+  color: var(--daftar-violet-ink);
+}
+
+html[data-design='daftar'] .daftar-step-card[data-step='2'] .daftar-step-pill-primary:hover {
+  background: var(--daftar-violet-hover);
+  border-color: var(--daftar-violet-hover);
+  color: var(--daftar-violet-ink);
+}
+
+html[data-design='daftar'] .daftar-step-card[data-step='3'] .daftar-step-pill-primary {
+  background: var(--accent-lime);
+  border-color: var(--daftar-yellow-border);
+  color: var(--accent-lime-ink);
+}
+
+html[data-design='daftar'] .daftar-step-card[data-step='3'] .daftar-step-pill-primary:hover {
+  background: var(--ink-primary);
+  border-color: var(--ink-primary);
+  color: var(--ink-inverse);
+}
+
+html[data-design='daftar'] .daftar-step-count {
+  min-width: 20px;
+  height: 20px;
+  padding-inline: 6px;
+  border-radius: var(--radius-pill);
+  background: var(--ink-primary);
+  color: var(--ink-inverse);
+  font-size: 11.5px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.14s ease, color 0.14s ease;
+}
+
+html[data-design='daftar'] .daftar-step-pill:hover .daftar-step-count {
+  background: var(--accent-lime);
+  color: var(--accent-lime-ink);
+}
+
+/* ==========================================================================
+   Section 2 — Popular Quick Starts for Students (6 Relatable One-Click Tabs)
+   ========================================================================== */
+
+html[data-design='daftar'] .daftar-section {
+  margin-block: 44px;
+}
+
+html[data-design='daftar'] .daftar-section-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+html[data-design='daftar'] .daftar-section-head h2 {
+  font-size: clamp(1.35rem, 2.4vw, 1.85rem);
+  color: var(--ink-primary);
+}
+
+html[data-design='daftar'] .daftar-section-head p {
+  font-size: 14.5px;
+  color: var(--ink-secondary);
+  margin-top: 6px;
+  max-width: 64ch;
+  line-height: 1.65;
+}
+
+html[data-design='daftar'] .daftar-quick-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+html[data-design='daftar'] .daftar-quick-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 18px;
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  border: 1.5px solid var(--border-subtle);
+  box-shadow: var(--shadow-sm);
+  text-align: start;
+  min-width: 0;
+  transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
+}
+
+html[data-design='daftar'] .daftar-quick-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent-clay);
+  box-shadow: var(--shadow-md);
+  background: color-mix(in srgb, var(--bg-subtle) 35%, var(--bg-surface));
+}
+
+html[data-design='daftar'] .daftar-quick-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border: 1px solid transparent;
+}
+
+html[data-design='daftar'] .daftar-quick-card[data-accent='jade'] .daftar-quick-icon {
+  background: var(--bg-subtle);
+  color: var(--accent-clay);
+  border-color: var(--border-subtle);
+}
+
+html[data-design='daftar'] .daftar-quick-card[data-accent='rose'] .daftar-quick-icon {
+  background: var(--daftar-rose-soft);
+  color: var(--daftar-rose-ink);
+  border-color: var(--daftar-rose-border);
+}
+
+html[data-design='daftar'] .daftar-quick-card[data-accent='yellow'] .daftar-quick-icon {
+  background: var(--daftar-yellow-soft);
+  color: var(--daftar-yellow-ink);
+  border-color: var(--daftar-yellow-border);
+}
+
+html[data-design='daftar'] .daftar-quick-card[data-accent='violet'] .daftar-quick-icon {
+  background: var(--daftar-violet-soft);
+  color: var(--daftar-violet);
+  border-color: var(--daftar-violet-border);
+}
+
+html[data-design='daftar'] .daftar-quick-body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+html[data-design='daftar'] .daftar-quick-title-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+html[data-design='daftar'] .daftar-quick-title {
+  font-size: 15.5px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--ink-primary);
+}
+
+html[data-design='daftar'] .daftar-quick-arrow {
+  color: var(--ink-muted);
+  flex-shrink: 0;
+  margin-top: 2px;
+  transition: transform 0.16s ease, color 0.16s ease;
+}
+
+html[data-design='daftar'][dir='rtl'] .daftar-quick-card:hover .daftar-quick-arrow {
+  transform: translateX(-3px);
+  color: var(--accent-clay);
+}
+
+html[data-design='daftar'][dir='ltr'] .daftar-quick-card:hover .daftar-quick-arrow {
+  transform: translateX(3px);
+  color: var(--accent-clay);
+}
+
+html[data-design='daftar'] .daftar-quick-desc {
+  font-size: 13px;
+  color: var(--ink-secondary);
+  line-height: 1.58;
+}
+
+html[data-design='daftar'] .daftar-quick-meta {
+  margin-top: 4px;
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  font-size: 12px;
+  font-weight: 700;
+  background: var(--bg-subtle);
+  color: var(--ink-secondary);
+}
+
+/* ==========================================================================
+   Section 3 — Friendly Study Field Explorer (10 Fields)
+   ========================================================================== */
+
+html[data-design='daftar'] .daftar-fields-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 14px;
+}
+
+html[data-design='daftar'] .daftar-field-card {
+  display: flex;
+  flex-direction: column;
+  text-align: start;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--border-subtle);
+  background: var(--bg-surface);
+  overflow: hidden;
+  padding: 0;
+  box-shadow: var(--shadow-sm);
+  min-width: 0;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease, transform 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html[data-design='daftar'] .daftar-field-card:hover {
+  border-color: var(--accent-clay);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-3px);
+}
+
+html[data-design='daftar'] .daftar-field-art {
+  height: 102px;
+  display: grid;
+  place-items: center;
+  padding: 14px;
+}
+
+html[data-design='daftar'] .daftar-field-art svg {
+  width: 74px;
+  height: 66px;
+}
+
+html[data-design='daftar'] .daftar-field-art[data-tone='cs'] { background: var(--tone-cs-bg); color: var(--tone-cs-ink); }
+html[data-design='daftar'] .daftar-field-art[data-tone='engineering'] { background: var(--tone-engineering-bg); color: var(--tone-engineering-ink); }
+html[data-design='daftar'] .daftar-field-art[data-tone='health'] { background: var(--tone-health-bg); color: var(--tone-health-ink); }
+html[data-design='daftar'] .daftar-field-art[data-tone='business'] { background: var(--tone-business-bg); color: var(--tone-business-ink); }
+html[data-design='daftar'] .daftar-field-art[data-tone='design'] { background: var(--tone-design-bg); color: var(--tone-design-ink); }
+html[data-design='daftar'] .daftar-field-art[data-tone='law'] { background: var(--tone-law-bg); color: var(--tone-law-ink); }
+html[data-design='daftar'] .daftar-field-art[data-tone='sciences'] { background: var(--tone-sciences-bg); color: var(--tone-sciences-ink); }
+html[data-design='daftar'] .daftar-field-art[data-tone='humanities'] { background: var(--tone-humanities-bg); color: var(--tone-humanities-ink); }
+html[data-design='daftar'] .daftar-field-art[data-tone='agriculture'] { background: var(--tone-agriculture-bg); color: var(--tone-agriculture-ink); }
+html[data-design='daftar'] .daftar-field-art[data-tone='education'] { background: var(--tone-education-bg); color: var(--tone-education-ink); }
+
+html[data-design='daftar'] .daftar-field-body {
+  padding: 14px 15px 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+  min-width: 0;
+}
+
+html[data-design='daftar'] .daftar-field-body h3 {
+  font-size: 14.5px;
+  line-height: 1.4;
+  color: var(--ink-primary);
+}
+
+html[data-design='daftar'] .daftar-field-body p {
+  font-size: 12.5px;
+  color: var(--ink-secondary);
+  line-height: 1.55;
+}
+
+html[data-design='daftar'] .daftar-field-foot {
+  margin-top: auto;
+  padding-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--accent-clay);
+}
+
+/* ==========================================================================
+   Section 4 — Student Desk Bottom Reassurance Note
+   ========================================================================== */
+
+html[data-design='daftar'] .daftar-desk-footer-note {
+  margin-top: 40px;
+  padding: 22px 24px;
+  border-radius: var(--radius-lg);
+  background: var(--bg-subtle);
+  border: 1.5px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+html[data-design='daftar'] .daftar-desk-footer-copy {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  flex: 1 1 320px;
+  min-width: 0;
+}
+
+html[data-design='daftar'] .daftar-desk-footer-badge {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  background: var(--accent-lime);
+  color: var(--accent-lime-ink);
+  border: 1px solid var(--daftar-yellow-border);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+html[data-design='daftar'] .daftar-desk-footer-copy h3 {
+  font-size: 16.5px;
+  color: var(--ink-primary);
+  margin-bottom: 4px;
+}
+
+html[data-design='daftar'] .daftar-desk-footer-copy p {
+  font-size: 13.5px;
+  color: var(--ink-secondary);
+  line-height: 1.65;
+}
+
+html[data-design='daftar'] .daftar-desk-footer-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* ==========================================================================
+   Responsive Breakpoints — Zero Overflow Down to 390px Mobile
+   ========================================================================== */
+
+@media (max-width: 1080px) {
+  html[data-design='daftar'] .daftar-fields-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  html[data-design='daftar'] .daftar-quick-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 880px) {
+  html[data-design='daftar'] .daftar-hero-sheet {
+    padding: 24px 20px;
+  }
+  html[data-design='daftar'] .daftar-steps-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  html[data-design='daftar'] .daftar-step-card {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 640px) {
+  html[data-design='daftar'] .daftar-home {
+    padding-block: 14px 8px;
+  }
+  html[data-design='daftar'] .daftar-hero-sheet {
+    padding: 20px 16px;
+    border-radius: var(--radius-md);
+  }
+  html[data-design='daftar'] .daftar-hero-header {
+    text-align: start;
+  }
+  html[data-design='daftar'] .daftar-hero-title {
+    font-size: 1.65rem;
+    line-height: 1.3;
+  }
+  html[data-design='daftar'] .daftar-hero-lead {
+    font-size: 14px;
+    margin-inline: 0;
+  }
+  html[data-design='daftar'] .daftar-search-wrap {
+    margin: 16px auto 18px;
+  }
+  html[data-design='daftar'] .daftar-search-form {
+    padding: 5px;
+    padding-inline-start: 12px;
+    gap: 6px;
+  }
+  html[data-design='daftar'] .daftar-search-input {
+    font-size: 14px;
+    min-height: 40px;
+  }
+  html[data-design='daftar'] .daftar-search-submit {
+    padding: 8px 16px;
+    min-height: 40px;
+    font-size: 13.5px;
+  }
+  html[data-design='daftar'] .daftar-quick-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  html[data-design='daftar'] .daftar-quick-card {
+    padding: 15px;
+    gap: 12px;
+  }
+  html[data-design='daftar'] .daftar-fields-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  html[data-design='daftar'] .daftar-field-art {
+    height: 86px;
+    padding: 10px;
+  }
+  html[data-design='daftar'] .daftar-field-art svg {
+    width: 62px;
+    height: 56px;
+  }
+  html[data-design='daftar'] .daftar-field-body {
+    padding: 12px;
+  }
+  html[data-design='daftar'] .daftar-field-body h3 {
+    font-size: 13.5px;
+  }
+  html[data-design='daftar'] .daftar-field-body p {
+    font-size: 12px;
+  }
+  html[data-design='daftar'] .daftar-section {
+    margin-block: 32px;
+  }
+  html[data-design='daftar'] .daftar-desk-footer-note {
+    padding: 18px 16px;
+  }
+  html[data-design='daftar'] .filter-panel {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 420px) {
+  html[data-design='daftar'] .daftar-step-links {
+    gap: 6px;
+  }
+  html[data-design='daftar'] .daftar-step-pill {
+    padding: 6px 11px;
+    font-size: 12.5px;
+  }
+  html[data-design='daftar'] .daftar-search-submit {
+    padding: 8px 14px;
+  }
+}

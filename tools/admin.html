@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#133833" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; object-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; connect-src 'self'; base-uri 'self';" />
+  <title>Madar (مدار) · Local Catalog Authoring Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f7f6ee;
+      --surface: #fffef9;
+      --subtle: #eaeedf;
+      --ink: #133833;
+      --muted: #4a605b;
+      --line: #d2dacb;
+      --accent: #c8431e;
+      --lime: #e8ed8e;
+      --ok-bg: #dff0e6;
+      --ok-ink: #144a34;
+      --err-bg: #fae2dc;
+      --err-ink: #8c2414;
+      font-family: 'DM Sans', 'Cairo', system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); line-height: 1.65; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+    header { border-bottom: 1px solid var(--line); background: var(--surface); padding: 18px 0; }
+    .top { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+    .brand { font-size: 24px; font-weight: 800; text-decoration: none; color: var(--ink); }
+    .brand span { color: var(--accent); }
+    .hero { padding: 36px 0 20px; }
+    .hero h1 { margin: 0 0 8px; font-size: clamp(28px, 4vw, 40px); line-height: 1.2; }
+    .hero p { margin: 0; color: var(--muted); max-width: 72ch; }
+    .notice { margin: 18px 0; padding: 14px 18px; border-radius: 10px; background: var(--subtle); border: 1px solid var(--line); font-size: 13.5px; }
+    .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 22px; margin: 18px 0; }
+    .toolbar { display: grid; grid-template-columns: 1.2fr 1fr auto; gap: 12px; align-items: end; }
+    @media (max-width: 760px) { .toolbar { grid-template-columns: 1fr; } }
+    .field label { display: block; font-size: 12.5px; font-weight: 700; margin-bottom: 6px; }
+    .field input, .field select { width: 100%; min-height: 42px; padding: 9px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); font: inherit; }
+    .meta-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin: 14px 0 10px; font-size: 13px; color: var(--muted); }
+    .badge { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; background: var(--subtle); color: var(--ink); }
+    .badge.dirty { background: var(--lime); }
+    .editor { width: 100%; min-height: 460px; resize: vertical; padding: 16px; border: 1px solid var(--line); border-radius: 8px; background: #fbfbf6; color: var(--ink); font: 13px/1.6 ui-monospace, SFMono-Regular, Consolas, monospace; tab-size: 2; }
+    .buttons { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+    .btn { border: 1px solid transparent; border-radius: 8px; padding: 10px 16px; min-height: 42px; font: 700 13px inherit; cursor: pointer; background: var(--ink); color: #fffef9; }
+    .btn.secondary { background: var(--surface); color: var(--ink); border-color: var(--line); }
+    .btn.lime { background: var(--lime); color: var(--ink); }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .status { margin-top: 14px; padding: 10px 14px; border-radius: 8px; font-size: 13px; background: var(--subtle); color: var(--ink); }
+    .status.ok { background: var(--ok-bg); color: var(--ok-ink); }
+    .status.error { background: var(--err-bg); color: var(--err-ink); }
+    .changes-list { margin-top: 12px; font-size: 13px; color: var(--muted); }
+    code { background: var(--subtle); padding: 2px 6px; border-radius: 4px; }
+    footer { padding: 24px 0 42px; font-size: 12.5px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap top">
+      <a class="brand" href="../dist/index.html#home">Madar<span>.</span> Catalog Studio</a>
+      <div style="display:flex;gap:14px;align-items:center;font-size:13.5px;">
+        <label style="cursor:pointer;text-decoration:underline;">
+          Load local JSON file
+          <input id="fileInput" type="file" accept=".json" hidden />
+        </label>
+        <a href="../dist/index.html#home" style="color:var(--accent);font-weight:700;">Open student guide</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h1>University Catalog Authoring Studio</h1>
+      <p>Inspect, edit, and schema-validate records in <code>data/university-catalog.json</code>, then export the updated canonical JSON and run <code>npm run build</code> to rebuild the split production bundles.</p>
+      <div class="notice">
+        <strong>Strict validation enabled:</strong> enforces unique IDs, valid <code>http(s)://</code> URLs, Egypt coordinate bounds, trimmed names, and non-empty source references before allowing apply or export.
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="toolbar">
+        <div class="field">
+          <label for="recordSelect">Catalog record</label>
+          <select id="recordSelect" disabled><option>Loading catalog…</option></select>
+        </div>
+        <div class="field">
+          <label for="recordSearch">Filter records (AR / EN / ID)</label>
+          <input id="recordSearch" placeholder="e.g. cairo, bue, engineering, القاهرة…" disabled />
+        </div>
+        <div class="field">
+          <label for="kindFilter">Record type</label>
+          <select id="kindFilter" disabled>
+            <option value="all">All records</option>
+            <option value="university">Universities</option>
+            <option value="program">Program fee records</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="meta-row">
+        <span id="recordMeta">Loading <code>../data/university-catalog.json</code>…</span>
+        <span id="dirtyBadge" class="badge">Clean</span>
+      </div>
+
+      <label for="recordEditor" style="display:block;font-weight:700;font-size:13px;margin-bottom:6px;">Record JSON</label>
+      <textarea id="recordEditor" class="editor" spellcheck="false" disabled></textarea>
+
+      <div class="buttons">
+        <button id="formatButton" class="btn secondary" type="button" disabled>Format & Validate</button>
+        <button id="applyButton" class="btn" type="button" disabled>Apply record to memory</button>
+        <button id="revertButton" class="btn secondary" type="button" disabled>Revert record</button>
+        <button id="exportButton" class="btn lime" type="button" disabled>Export university-catalog.json</button>
+      </div>
+
+      <div id="status" class="status" role="status" aria-live="polite">Initializing…</div>
+      <div id="changesSummary" class="changes-list"></div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    Madar Local Authoring Studio · Never writes directly to disk; export JSON, replace <code>data/university-catalog.json</code>, and run <code>npm run validate:data &amp;&amp; npm run build</code>.
+  </footer>
+
+  <script src="admin.js"></script>
+</body>
+</html>

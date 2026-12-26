@@ -1,0 +1,1339 @@
+/* ==========================================================================
+   Design World #4: Bawsala (بوصلة) — Ultra-Minimalist Calm Precision
+   Apple HIG / Linear / Notion-caliber quiet clarity for Arabic & English
+   Pure Porcelain (Light) / True Obsidian (Dark) · Precision Teal accent
+   WCAG 2.1 AA >= 4.5:1 verified · Strictly scoped to html[data-design='bawsala']
+   ========================================================================== */
+
+html[data-design='bawsala'] {
+  /* Palette — Light (Pure Porcelain + Precision Teal) */
+  --bg-canvas: #ffffff;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f5f6f8;
+  --bg-subtle-2: #ebedf0;
+  --bg-elevated: #ffffff;
+
+  --ink-primary: #111315;
+  --ink-secondary: #454b54;
+  --ink-muted: #5a6270;
+  --ink-inverse: #ffffff;
+
+  --border-subtle: #e2e5ea;
+  --border-strong: #bcc3ce;
+
+  --accent-clay: #0f766e;
+  --accent-clay-hover: #0b5c56;
+  --accent-clay-ink: #ffffff;
+  --accent-clay-bright: #0f766e;
+  --accent-lime: #ccfbf1;
+  --accent-lime-ink: #111315;
+
+  --status-ok-bg: #ecfdf5;
+  --status-ok-ink: #065f46;
+  --status-warn-bg: #fffbeb;
+  --status-warn-ink: #92400e;
+  --status-danger-bg: #fef2f2;
+  --status-danger-ink: #991b1b;
+
+  /* Whisper-quiet elevation */
+  --shadow-sm: 0 1px 2px rgba(17, 19, 21, 0.04), 0 2px 6px -2px rgba(17, 19, 21, 0.04);
+  --shadow-md: 0 8px 24px -10px rgba(17, 19, 21, 0.1), 0 2px 6px -2px rgba(17, 19, 21, 0.04);
+  --shadow-lg: 0 22px 48px -16px rgba(17, 19, 21, 0.16), 0 4px 12px -4px rgba(17, 19, 21, 0.06);
+
+  /* Refined geometry */
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+
+  /* Typography */
+  --font-ar: 'Almarai', system-ui, -apple-system, sans-serif;
+  --font-en: 'Sora', 'Almarai', system-ui, -apple-system, sans-serif;
+  --font-sans: var(--font-ar);
+
+  /* Layout metrics */
+  --header-h: 62px;
+  --container-max: 1200px;
+
+  /* Restrained field surface tones (WCAG AA >= 4.5:1) */
+  --tone-cs-bg: #f0fdfa;
+  --tone-cs-ink: #0f766e;
+  --tone-engineering-bg: #f4f6f9;
+  --tone-engineering-ink: #2c435a;
+  --tone-health-bg: #fdf2f2;
+  --tone-health-ink: #8b2635;
+  --tone-business-bg: #f6f7f1;
+  --tone-business-ink: #475021;
+  --tone-design-bg: #fbf5f0;
+  --tone-design-ink: #7c3b20;
+  --tone-law-bg: #f4f3f9;
+  --tone-law-ink: #3e3766;
+  --tone-sciences-bg: #eef7f8;
+  --tone-sciences-ink: #18515c;
+  --tone-humanities-bg: #f9f3f7;
+  --tone-humanities-ink: #6a2f52;
+  --tone-agriculture-bg: #f2f7f1;
+  --tone-agriculture-ink: #2b542a;
+  --tone-education-bg: #faf6ee;
+  --tone-education-ink: #694b1a;
+
+  --bawsala-ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html[data-design='bawsala'][dir='ltr'] {
+  --font-sans: var(--font-en);
+}
+
+/* Dark Mode — True Obsidian + Luminous Teal */
+html[data-design='bawsala'][data-theme='dark'] {
+  --bg-canvas: #0a0b0d;
+  --bg-surface: #121418;
+  --bg-subtle: #1a1d24;
+  --bg-subtle-2: #222630;
+  --bg-elevated: #171a20;
+
+  --ink-primary: #f5f6f8;
+  --ink-secondary: #b8c0cc;
+  --ink-muted: #8d96a6;
+  --ink-inverse: #0a0b0d;
+
+  --border-subtle: #242832;
+  --border-strong: #373d4c;
+
+  --accent-clay: #2dd4bf;
+  --accent-clay-hover: #5eead4;
+  --accent-clay-ink: #0a0b0d;
+  --accent-clay-bright: #2dd4bf;
+  --accent-lime: #134e4a;
+  --accent-lime-ink: #ccfbf1;
+
+  --status-ok-bg: #0f2e28;
+  --status-ok-ink: #6ee7b7;
+  --status-warn-bg: #2e2212;
+  --status-warn-ink: #fcd34d;
+  --status-danger-bg: #32181a;
+  --status-danger-ink: #fca5a5;
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.32);
+  --shadow-md: 0 10px 28px -10px rgba(0, 0, 0, 0.52);
+  --shadow-lg: 0 24px 56px -14px rgba(0, 0, 0, 0.68);
+
+  --tone-cs-bg: #112a29;
+  --tone-cs-ink: #5eead4;
+  --tone-engineering-bg: #17202b;
+  --tone-engineering-ink: #93c5fd;
+  --tone-health-bg: #2c181b;
+  --tone-health-ink: #fda4af;
+  --tone-business-bg: #222517;
+  --tone-business-ink: #d9f99d;
+  --tone-design-bg: #291e16;
+  --tone-design-ink: #fdba74;
+  --tone-law-bg: #1e1b2c;
+  --tone-law-ink: #c4b5fd;
+  --tone-sciences-bg: #122629;
+  --tone-sciences-ink: #67e8f9;
+  --tone-humanities-bg: #291924;
+  --tone-humanities-ink: #f0abfc;
+  --tone-agriculture-bg: #162618;
+  --tone-agriculture-ink: #86efac;
+  --tone-education-bg: #282114;
+  --tone-education-ink: #fde68a;
+}
+
+/* ==========================================================================
+   Base Typography, Browser Surfaces & RTL Discipline
+   ========================================================================== */
+
+html[data-design='bawsala'] body {
+  background: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  line-height: 1.68;
+}
+
+html[data-design='bawsala'][dir='rtl'] h1,
+html[data-design='bawsala'][dir='rtl'] h2,
+html[data-design='bawsala'][dir='rtl'] h3,
+html[data-design='bawsala'][dir='rtl'] h4,
+html[data-design='bawsala'][dir='rtl'] .brand-name,
+html[data-design='bawsala'][dir='rtl'] .nav-link,
+html[data-design='bawsala'][dir='rtl'] .btn,
+html[data-design='bawsala'][dir='rtl'] .bawsala-headline {
+  letter-spacing: 0 !important;
+}
+
+html[data-design='bawsala'][dir='ltr'] h1 {
+  letter-spacing: -0.03em;
+}
+
+html[data-design='bawsala'][dir='ltr'] h2 {
+  letter-spacing: -0.02em;
+}
+
+html[data-design='bawsala'] ::selection {
+  background: var(--accent-lime);
+  color: var(--accent-lime-ink);
+}
+
+html[data-design='bawsala'] ::-webkit-scrollbar-track {
+  background: var(--bg-canvas);
+}
+
+html[data-design='bawsala'] ::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border: 2px solid var(--bg-canvas);
+}
+
+html[data-design='bawsala'] :focus-visible {
+  outline: 2px solid var(--accent-clay);
+  outline-offset: 2px;
+}
+
+/* ==========================================================================
+   Cross-App Signature: Ultra-Clean 62px Header & Quiet Monochrome Navigation
+   ========================================================================== */
+
+html[data-design='bawsala'] .site-header {
+  background: color-mix(in srgb, var(--bg-canvas) 90%, transparent);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+html[data-design='bawsala'] .header-inner {
+  min-height: var(--header-h);
+  gap: 16px;
+}
+
+html[data-design='bawsala'] .brand {
+  gap: 9px;
+}
+
+html[data-design='bawsala'] .brand-mark {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background: var(--ink-primary);
+  color: var(--ink-inverse);
+}
+
+html[data-design='bawsala'][data-theme='dark'] .brand-mark {
+  background: var(--bg-subtle);
+  color: var(--accent-clay);
+  border: 1px solid var(--border-subtle);
+}
+
+html[data-design='bawsala'] .brand-name {
+  font-family: var(--font-en);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+}
+
+html[data-design='bawsala'] .brand-dot {
+  color: var(--accent-clay);
+}
+
+html[data-design='bawsala'] .main-nav {
+  gap: 2px;
+}
+
+html[data-design='bawsala'] .nav-link {
+  padding: 7px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--ink-secondary);
+  transition: background-color 0.16s var(--bawsala-ease), color 0.16s var(--bawsala-ease);
+}
+
+html[data-design='bawsala'] .nav-link svg {
+  opacity: 0.72;
+  transition: opacity 0.16s var(--bawsala-ease);
+}
+
+html[data-design='bawsala'] .nav-link:hover {
+  background: var(--bg-subtle);
+  color: var(--ink-primary);
+}
+
+html[data-design='bawsala'] .nav-link:hover svg {
+  opacity: 1;
+}
+
+html[data-design='bawsala'] .nav-link.active {
+  background: var(--bg-subtle);
+  color: var(--ink-primary);
+  font-weight: 700;
+  box-shadow: none;
+}
+
+html[data-design='bawsala'] .nav-link.active svg {
+  opacity: 1;
+  color: var(--accent-clay);
+}
+
+html[data-design='bawsala'] .header-actions {
+  gap: 6px;
+}
+
+html[data-design='bawsala'] .icon-chip {
+  min-height: 36px;
+  min-width: 36px;
+  padding: 0 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: transparent;
+  color: var(--ink-secondary);
+  font-size: 12.5px;
+  font-weight: 600;
+  transition: border-color 0.16s var(--bawsala-ease), background-color 0.16s var(--bawsala-ease), color 0.16s var(--bawsala-ease);
+}
+
+html[data-design='bawsala'] .icon-chip:hover {
+  border-color: var(--border-strong);
+  background: var(--bg-subtle);
+  color: var(--ink-primary);
+}
+
+html[data-design='bawsala'] .kbd-hint {
+  font-family: var(--font-en);
+  font-size: 10.5px;
+  font-weight: 600;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: var(--bg-subtle);
+  color: var(--ink-muted);
+  border: 1px solid var(--border-subtle);
+}
+
+html[data-design='bawsala'] .shortlist-pill {
+  min-height: 36px;
+  padding: 0 11px;
+  border-radius: var(--radius-sm);
+  background: var(--ink-primary);
+  color: var(--ink-inverse);
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+html[data-design='bawsala'] .shortlist-pill .count-badge {
+  min-width: 20px;
+  height: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  background: var(--accent-lime);
+  color: var(--accent-lime-ink);
+}
+
+html[data-design='bawsala'] .integrity-strip {
+  background: var(--bg-canvas);
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: 12px;
+  color: var(--ink-muted);
+}
+
+html[data-design='bawsala'] .integrity-strip-inner {
+  padding-block: 7px;
+}
+
+html[data-design='bawsala'] .integrity-dot {
+  width: 6px;
+  height: 6px;
+  background: var(--accent-clay);
+}
+
+/* ==========================================================================
+   Cross-App Rhythm, Controls, Cards & Surfaces
+   ========================================================================== */
+
+html[data-design='bawsala'] .page-header {
+  padding-block: 44px 28px;
+}
+
+html[data-design='bawsala'] .section-block {
+  margin-block: 52px;
+}
+
+html[data-design='bawsala'] .section-head {
+  margin-bottom: 22px;
+}
+
+/* Buttons */
+html[data-design='bawsala'] .btn {
+  min-height: 42px;
+  padding: 9px 16px;
+  border-radius: var(--radius-sm);
+  font-size: 13.5px;
+  font-weight: 600;
+  transition: background-color 0.16s var(--bawsala-ease), border-color 0.16s var(--bawsala-ease), color 0.16s var(--bawsala-ease), transform 0.12s var(--bawsala-ease);
+}
+
+html[data-design='bawsala'] .btn-primary {
+  background: var(--ink-primary);
+  color: var(--ink-inverse);
+  border-color: var(--ink-primary);
+}
+
+html[data-design='bawsala'] .btn-primary:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--ink-primary) 86%, var(--bg-canvas));
+  border-color: color-mix(in srgb, var(--ink-primary) 86%, var(--bg-canvas));
+}
+
+html[data-design='bawsala'] .btn-accent {
+  background: var(--accent-clay);
+  color: var(--accent-clay-ink);
+  border-color: var(--accent-clay);
+}
+
+html[data-design='bawsala'] .btn-accent:hover:not(:disabled) {
+  background: var(--accent-clay-hover);
+  border-color: var(--accent-clay-hover);
+}
+
+html[data-design='bawsala'] .btn-secondary {
+  background: var(--bg-surface);
+  color: var(--ink-primary);
+  border-color: var(--border-subtle);
+}
+
+html[data-design='bawsala'] .btn-secondary:hover:not(:disabled) {
+  background: var(--bg-subtle);
+  border-color: var(--border-strong);
+}
+
+html[data-design='bawsala'] .btn-sm {
+  min-height: 36px;
+  padding: 6px 12px;
+  font-size: 13px;
+}
+
+html[data-design='bawsala'] .btn-icon {
+  min-width: 38px;
+  min-height: 38px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  color: var(--ink-secondary);
+  transition: border-color 0.16s var(--bawsala-ease), background-color 0.16s var(--bawsala-ease), color 0.16s var(--bawsala-ease);
+}
+
+html[data-design='bawsala'] .btn-icon:hover:not(:disabled) {
+  border-color: var(--border-strong);
+  background: var(--bg-subtle);
+  color: var(--ink-primary);
+}
+
+html[data-design='bawsala'] .btn-icon.selected {
+  background: var(--accent-lime);
+  color: var(--accent-lime-ink);
+  border-color: var(--accent-clay);
+}
+
+html[data-design='bawsala'] .inline-link {
+  color: var(--accent-clay);
+  font-weight: 600;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+html[data-design='bawsala'] .inline-link:hover {
+  color: var(--accent-clay-hover);
+}
+
+/* Monochrome-first subtle badges */
+html[data-design='bawsala'] .badge {
+  padding: 3px 9px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-subtle);
+  color: var(--ink-secondary);
+  font-size: 11.5px;
+  font-weight: 600;
+}
+
+html[data-design='bawsala'] .badge-ok {
+  background: var(--status-ok-bg);
+  color: var(--status-ok-ink);
+  border-color: color-mix(in srgb, var(--status-ok-ink) 18%, transparent);
+}
+
+html[data-design='bawsala'] .badge-warn {
+  background: var(--status-warn-bg);
+  color: var(--status-warn-ink);
+  border-color: color-mix(in srgb, var(--status-warn-ink) 18%, transparent);
+}
+
+html[data-design='bawsala'] .badge-lime {
+  background: var(--accent-lime);
+  color: var(--accent-lime-ink);
+  border-color: color-mix(in srgb, var(--accent-clay) 28%, transparent);
+}
+
+/* Inputs & Filter Panels */
+html[data-design='bawsala'] .filter-panel {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 20px;
+}
+
+html[data-design='bawsala'] .field input,
+html[data-design='bawsala'] .field select,
+html[data-design='bawsala'] .field textarea {
+  border-color: var(--border-subtle);
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface);
+  transition: border-color 0.16s var(--bawsala-ease), box-shadow 0.16s var(--bawsala-ease);
+}
+
+html[data-design='bawsala'] .field input:hover,
+html[data-design='bawsala'] .field select:hover,
+html[data-design='bawsala'] .field textarea:hover {
+  border-color: var(--border-strong);
+}
+
+html[data-design='bawsala'] .field input:focus,
+html[data-design='bawsala'] .field select:focus,
+html[data-design='bawsala'] .field textarea:focus {
+  outline: none;
+  border-color: var(--accent-clay);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-clay) 14%, transparent);
+}
+
+html[data-design='bawsala'] .filter-pill {
+  min-height: 36px;
+  padding: 5px 12px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  color: var(--ink-secondary);
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+html[data-design='bawsala'] .filter-pill:hover {
+  border-color: var(--border-strong);
+  background: var(--bg-subtle);
+  color: var(--ink-primary);
+}
+
+html[data-design='bawsala'] .filter-pill.active {
+  background: var(--ink-primary);
+  color: var(--ink-inverse);
+  border-color: var(--ink-primary);
+}
+
+/* University Card — Ultra-clean minimalist framing */
+html[data-design='bawsala'] .card-grid {
+  gap: 20px;
+}
+
+html[data-design='bawsala'] .uni-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: none;
+  transition: border-color 0.2s var(--bawsala-ease), box-shadow 0.2s var(--bawsala-ease);
+}
+
+html[data-design='bawsala'] .uni-card:hover {
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-sm);
+}
+
+html[data-design='bawsala'] .uni-card-media {
+  height: 156px;
+  background: linear-gradient(145deg, #16191e 0%, #242a32 100%);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+html[data-design='bawsala'] .uni-card-media-fallback {
+  color: #e2e5ea;
+  background: radial-gradient(circle at 18% 18%, rgba(45, 212, 191, 0.12), transparent 58%),
+    linear-gradient(145deg, #14171c 0%, #20252d 100%);
+}
+
+html[data-design='bawsala'] .uni-card-kind {
+  top: 10px;
+  inset-inline-end: 10px;
+  padding: 3px 10px;
+  background: rgba(17, 19, 21, 0.78);
+  color: #f5f6f8;
+  font-size: 11.5px;
+  font-weight: 600;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+html[data-design='bawsala'] .uni-logo-badge {
+  width: 42px;
+  height: 42px;
+  border-radius: 8px;
+  border: 1px solid rgba(17, 19, 21, 0.08);
+  box-shadow: var(--shadow-sm);
+}
+
+html[data-design='bawsala'] .uni-card-body {
+  padding: 18px 20px;
+  gap: 9px;
+}
+
+html[data-design='bawsala'] .uni-card-title {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.42;
+}
+
+html[data-design='bawsala'] .uni-card-loc {
+  font-size: 12.5px;
+  color: var(--ink-muted);
+}
+
+html[data-design='bawsala'] .uni-card-stats {
+  gap: 6px;
+  margin-top: 2px;
+}
+
+html[data-design='bawsala'] .coverage-meter {
+  padding-top: 12px;
+}
+
+html[data-design='bawsala'] .coverage-meter-head {
+  font-size: 11.5px;
+}
+
+html[data-design='bawsala'] .coverage-track {
+  height: 3px;
+  background: var(--bg-subtle-2);
+}
+
+html[data-design='bawsala'] .coverage-fill {
+  background: var(--accent-clay);
+}
+
+html[data-design='bawsala'] .uni-card-actions {
+  padding: 12px 20px 14px;
+  gap: 7px;
+  border-top: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+}
+
+/* Program cards, Catalog rows, Profile Hero, Tables & Modals */
+html[data-design='bawsala'] .program-card,
+html[data-design='bawsala'] .catalog-row,
+html[data-design='bawsala'] .detail-cell,
+html[data-design='bawsala'] .stat-card,
+html[data-design='bawsala'] .estimator-panel,
+html[data-design='bawsala'] details.tbn-details {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  transition: border-color 0.18s var(--bawsala-ease);
+}
+
+html[data-design='bawsala'] .program-card:hover,
+html[data-design='bawsala'] .catalog-row:hover {
+  border-color: var(--border-strong);
+}
+
+html[data-design='bawsala'] .program-fee-block {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+}
+
+html[data-design='bawsala'] .field-card {
+  border-radius: var(--radius-md);
+  border-color: var(--border-subtle);
+  box-shadow: none;
+}
+
+html[data-design='bawsala'] .field-card:hover {
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-sm);
+  transform: translateY(-1px);
+}
+
+html[data-design='bawsala'] .profile-hero {
+  border-radius: var(--radius-lg);
+  background: linear-gradient(145deg, #111315 0%, #22262e 100%);
+}
+
+html[data-design='bawsala'] .profile-hero-scrim {
+  background: linear-gradient(to top, rgba(10, 11, 13, 0.88) 0%, rgba(10, 11, 13, 0.36) 58%, rgba(10, 11, 13, 0.14) 100%);
+}
+
+html[data-design='bawsala'][dir='rtl'] .profile-hero-scrim {
+  background: linear-gradient(to left, rgba(10, 11, 13, 0.86) 0%, rgba(10, 11, 13, 0.4) 55%, rgba(10, 11, 13, 0.12) 100%),
+    linear-gradient(to top, rgba(10, 11, 13, 0.72) 0%, transparent 55%);
+}
+
+html[data-design='bawsala'][dir='ltr'] .profile-hero-scrim {
+  background: linear-gradient(to right, rgba(10, 11, 13, 0.86) 0%, rgba(10, 11, 13, 0.4) 55%, rgba(10, 11, 13, 0.12) 100%),
+    linear-gradient(to top, rgba(10, 11, 13, 0.72) 0%, transparent 55%);
+}
+
+html[data-design='bawsala'] .photo-credit-pill {
+  background: rgba(10, 11, 13, 0.76);
+  color: #f5f6f8;
+}
+
+html[data-design='bawsala'] .notice-box {
+  border-radius: var(--radius-md);
+  border-color: var(--border-subtle);
+  background: var(--bg-subtle);
+}
+
+html[data-design='bawsala'] .modal-backdrop,
+html[data-design='bawsala'] .mobile-drawer-backdrop {
+  background: rgba(10, 11, 13, 0.54);
+}
+
+html[data-design='bawsala'] .modal-panel,
+html[data-design='bawsala'] .cmd-panel,
+html[data-design='bawsala'] .design-popover {
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-lg);
+}
+
+html[data-design='bawsala'] .compare-scroll {
+  border-radius: var(--radius-md);
+  border-color: var(--border-subtle);
+}
+
+html[data-design='bawsala'] .compare-row-diff td {
+  background: color-mix(in srgb, var(--accent-lime) 32%, transparent);
+}
+
+html[data-design='bawsala'] .compare-dock {
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-strong);
+}
+
+html[data-design='bawsala'] .compare-dock-count {
+  color: var(--accent-clay-bright);
+}
+
+html[data-design='bawsala'][data-theme='light'] .compare-dock .compare-dock-count {
+  color: #5eead4;
+}
+
+html[data-design='bawsala'] .tabs-bar {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+}
+
+html[data-design='bawsala'] .tab-btn {
+  font-weight: 600;
+  color: var(--ink-secondary);
+  transition: background-color 0.15s var(--bawsala-ease), color 0.15s var(--bawsala-ease);
+}
+
+html[data-design='bawsala'] .tab-btn.active {
+  background: var(--bg-surface);
+  color: var(--ink-primary);
+  font-weight: 700;
+  box-shadow: var(--shadow-sm);
+}
+
+html[data-design='bawsala'] .interest-card {
+  border-width: 1px;
+  border-color: var(--border-subtle);
+  border-radius: var(--radius-md);
+}
+
+html[data-design='bawsala'] .interest-card:hover {
+  border-color: var(--border-strong);
+  background: var(--bg-subtle);
+}
+
+html[data-design='bawsala'] .interest-card.selected {
+  background: var(--accent-lime);
+  color: var(--accent-lime-ink);
+  border-color: var(--accent-clay);
+}
+
+html[data-design='bawsala'] .empty-state {
+  border-width: 1px;
+  border-style: dashed;
+  border-color: var(--border-strong);
+  border-radius: var(--radius-md);
+}
+
+html[data-design='bawsala'] .site-footer {
+  margin-top: 64px;
+  background: var(--bg-canvas);
+  border-top: 1px solid var(--border-subtle);
+  padding-block: 30px 38px;
+}
+
+html[data-design='bawsala'] .footer-inner {
+  color: var(--ink-muted);
+}
+
+/* ==========================================================================
+   Bespoke Home Layout — Centered Calm Spotlight (.bawsala-*)
+   ========================================================================== */
+
+html[data-design='bawsala'] .bawsala-home {
+  padding-bottom: 12px;
+}
+
+/* Centered single-column opening */
+html[data-design='bawsala'] .bawsala-spotlight {
+  max-width: 780px;
+  margin-inline: auto;
+  text-align: center;
+  padding-block: clamp(52px, 8.5vh, 92px) 48px;
+}
+
+html[data-design='bawsala'] .bawsala-headline {
+  font-size: clamp(2rem, 4.3vw, 3.15rem);
+  font-weight: 800;
+  line-height: 1.22;
+  color: var(--ink-primary);
+  text-wrap: balance;
+  margin-bottom: 16px;
+}
+
+html[data-design='bawsala'] .bawsala-lead {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  font-size: 15px;
+  color: var(--ink-secondary);
+  margin-bottom: 30px;
+}
+
+html[data-design='bawsala'] .bawsala-lead-sep {
+  color: var(--border-strong);
+  user-select: none;
+}
+
+/* Prominent centered search bar */
+html[data-design='bawsala'] .bawsala-search-form {
+  max-width: 660px;
+  width: 100%;
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px;
+  border-radius: 12px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-sm);
+  transition: border-color 0.2s var(--bawsala-ease), box-shadow 0.2s var(--bawsala-ease);
+}
+
+html[data-design='bawsala'] .bawsala-search-form:hover {
+  border-color: color-mix(in srgb, var(--ink-primary) 34%, var(--border-strong));
+}
+
+html[data-design='bawsala'] .bawsala-search-form:focus-within {
+  border-color: var(--accent-clay);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-clay) 14%, transparent), var(--shadow-md);
+}
+
+html[data-design='bawsala'] .bawsala-search-field {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-inline-start: 12px;
+}
+
+html[data-design='bawsala'] .bawsala-search-icon {
+  color: var(--ink-muted);
+  flex-shrink: 0;
+}
+
+html[data-design='bawsala'] .bawsala-search-input {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  border: 0;
+  background: transparent;
+  color: var(--ink-primary);
+  font-size: 15px;
+  outline: none;
+}
+
+html[data-design='bawsala'] .bawsala-search-input::placeholder {
+  color: var(--ink-muted);
+}
+
+html[data-design='bawsala'] .bawsala-kbd-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 30px;
+  padding: 0 8px;
+  border-radius: 6px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-subtle);
+  color: var(--ink-muted);
+  font-family: var(--font-en);
+  font-size: 11px;
+  font-weight: 600;
+  flex-shrink: 0;
+  transition: border-color 0.15s var(--bawsala-ease), color 0.15s var(--bawsala-ease), background-color 0.15s var(--bawsala-ease);
+}
+
+html[data-design='bawsala'] .bawsala-kbd-btn:hover {
+  border-color: var(--border-strong);
+  color: var(--ink-primary);
+  background: var(--bg-subtle-2);
+}
+
+html[data-design='bawsala'] .bawsala-search-submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 0 20px;
+  border-radius: 8px;
+  background: var(--accent-clay);
+  color: var(--accent-clay-ink);
+  font-size: 14px;
+  font-weight: 700;
+  flex-shrink: 0;
+  transition: background-color 0.16s var(--bawsala-ease), transform 0.12s var(--bawsala-ease);
+}
+
+html[data-design='bawsala'] .bawsala-search-submit:hover {
+  background: var(--accent-clay-hover);
+}
+
+html[data-design='bawsala'] .bawsala-search-submit:active {
+  transform: translateY(1px);
+}
+
+/* 1-click sample searches */
+html[data-design='bawsala'] .bawsala-samples {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+html[data-design='bawsala'] .bawsala-samples-label {
+  font-size: 12.5px;
+  color: var(--ink-muted);
+}
+
+html[data-design='bawsala'] .bawsala-sample-chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  color: var(--ink-secondary);
+  font-size: 12.5px;
+  font-weight: 600;
+  transition: border-color 0.15s var(--bawsala-ease), background-color 0.15s var(--bawsala-ease), color 0.15s var(--bawsala-ease);
+}
+
+html[data-design='bawsala'] .bawsala-sample-chip:hover {
+  border-color: var(--accent-clay);
+  background: var(--bg-subtle);
+  color: var(--ink-primary);
+}
+
+/* Calm inline quick-action shortcuts */
+html[data-design='bawsala'] .bawsala-shortcuts {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 26px;
+}
+
+html[data-design='bawsala'] .bawsala-shortcut {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 7px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-subtle);
+  color: var(--ink-primary);
+  font-size: 13.5px;
+  font-weight: 600;
+  transition: border-color 0.16s var(--bawsala-ease), background-color 0.16s var(--bawsala-ease);
+}
+
+html[data-design='bawsala'] .bawsala-shortcut svg {
+  color: var(--accent-clay);
+  flex-shrink: 0;
+}
+
+html[data-design='bawsala'] .bawsala-shortcut:hover {
+  border-color: var(--border-strong);
+  background: var(--bg-subtle-2);
+}
+
+/* Minimalist Hairline Divider */
+html[data-design='bawsala'] .bawsala-divider {
+  border: 0;
+  border-top: 1px solid var(--border-subtle);
+  margin-block: 0;
+}
+
+/* Home Sections */
+html[data-design='bawsala'] .bawsala-section {
+  padding-block: 52px;
+}
+
+html[data-design='bawsala'] .bawsala-section-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+html[data-design='bawsala'] .bawsala-section-head h2 {
+  font-size: clamp(1.3rem, 2.2vw, 1.65rem);
+  font-weight: 700;
+  color: var(--ink-primary);
+}
+
+html[data-design='bawsala'] .bawsala-section-head p {
+  font-size: 14px;
+  color: var(--ink-muted);
+  margin-top: 5px;
+  max-width: 62ch;
+}
+
+html[data-design='bawsala'] .bawsala-more-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  padding: 6px 10px;
+  border-radius: var(--radius-sm);
+  transition: background-color 0.16s var(--bawsala-ease), color 0.16s var(--bawsala-ease);
+}
+
+html[data-design='bawsala'] .bawsala-more-link:hover {
+  background: var(--bg-subtle);
+  color: var(--accent-clay);
+}
+
+/* Browse by Study Field — Compact 5x2 Desktop / 2x5 Mobile Grid */
+html[data-design='bawsala'] .bawsala-fields-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+}
+
+html[data-design='bawsala'] .bawsala-field-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: start;
+  gap: 10px;
+  padding: 15px 16px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  min-width: 0;
+  transition: border-color 0.18s var(--bawsala-ease), background-color 0.18s var(--bawsala-ease), box-shadow 0.18s var(--bawsala-ease);
+}
+
+html[data-design='bawsala'] .bawsala-field-item:hover {
+  border-color: var(--border-strong);
+  background: var(--bg-subtle);
+}
+
+html[data-design='bawsala'] .bawsala-field-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  background: var(--bg-subtle);
+  color: var(--ink-primary);
+  border: 1px solid var(--border-subtle);
+  flex-shrink: 0;
+  transition: background-color 0.18s var(--bawsala-ease), color 0.18s var(--bawsala-ease), border-color 0.18s var(--bawsala-ease);
+}
+
+html[data-design='bawsala'] .bawsala-field-item:hover .bawsala-field-icon {
+  background: var(--accent-lime);
+  color: var(--accent-lime-ink);
+  border-color: color-mix(in srgb, var(--accent-clay) 32%, transparent);
+}
+
+html[data-design='bawsala'] .bawsala-field-copy {
+  width: 100%;
+  min-width: 0;
+}
+
+html[data-design='bawsala'] .bawsala-field-title {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink-primary);
+  line-height: 1.35;
+  margin-bottom: 3px;
+}
+
+html[data-design='bawsala'] .bawsala-field-sub {
+  display: block;
+  font-size: 12.5px;
+  color: var(--ink-muted);
+  line-height: 1.45;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Explore by Institution Category — Clean Tabular Horizontal List */
+html[data-design='bawsala'] .bawsala-cat-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 36px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+html[data-design='bawsala'] .bawsala-cat-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  min-height: 56px;
+  padding: 13px 10px;
+  border-bottom: 1px solid var(--border-subtle);
+  min-width: 0;
+  transition: background-color 0.16s var(--bawsala-ease);
+}
+
+html[data-design='bawsala'] .bawsala-cat-row:hover {
+  background: var(--bg-subtle);
+}
+
+html[data-design='bawsala'] .bawsala-cat-main {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  min-width: 0;
+  flex: 1;
+}
+
+html[data-design='bawsala'] .bawsala-cat-name {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--ink-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+html[data-design='bawsala'] .bawsala-cat-hint {
+  font-size: 12.5px;
+  color: var(--ink-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+html[data-design='bawsala'] .bawsala-cat-metric {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+html[data-design='bawsala'] .bawsala-cat-bar {
+  width: 56px;
+  height: 3px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-subtle-2);
+  overflow: hidden;
+}
+
+html[data-design='bawsala'] .bawsala-cat-bar-fill {
+  display: block;
+  height: 100%;
+  border-radius: var(--radius-pill);
+  background: var(--accent-clay);
+}
+
+html[data-design='bawsala'] .bawsala-cat-count {
+  min-width: 28px;
+  text-align: end;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink-primary);
+}
+
+html[data-design='bawsala'] .bawsala-cat-arrow {
+  color: var(--ink-muted);
+  flex-shrink: 0;
+  transition: transform 0.18s var(--bawsala-ease), color 0.18s var(--bawsala-ease);
+}
+
+html[data-design='bawsala'] .bawsala-cat-row:hover .bawsala-cat-arrow {
+  color: var(--accent-clay);
+  transform: translateX(2px);
+}
+
+html[data-design='bawsala'][dir='rtl'] .bawsala-cat-row:hover .bawsala-cat-arrow {
+  transform: translateX(-2px);
+}
+
+/* Curated Starting Profiles Footer Link */
+html[data-design='bawsala'] .bawsala-all-cta {
+  display: flex;
+  justify-content: center;
+  margin-top: 28px;
+}
+
+/* ==========================================================================
+   Responsive Breakpoints — Zero Horizontal Overflow Down to 390px
+   ========================================================================== */
+
+@media (max-width: 960px) {
+  html[data-design='bawsala'] .bawsala-fields-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  html[data-design='bawsala'] .bawsala-cat-list {
+    gap: 0 24px;
+  }
+}
+
+@media (max-width: 720px) {
+  html[data-design='bawsala'] .bawsala-cat-list {
+    grid-template-columns: 1fr;
+  }
+  html[data-design='bawsala'] .bawsala-spotlight {
+    padding-block: 40px 36px;
+  }
+  html[data-design='bawsala'] .bawsala-section {
+    padding-block: 40px;
+  }
+}
+
+@media (max-width: 600px) {
+  html[data-design='bawsala'] .header-inner {
+    min-height: 58px;
+    gap: 6px;
+  }
+  html[data-design='bawsala'] .brand {
+    gap: 6px;
+  }
+  html[data-design='bawsala'] .brand-mark {
+    width: 28px;
+    height: 28px;
+  }
+  html[data-design='bawsala'] .brand-name {
+    font-size: 19px;
+  }
+  html[data-design='bawsala'] .header-actions {
+    gap: 5px;
+  }
+  html[data-design='bawsala'] .icon-chip {
+    min-width: 34px;
+    min-height: 36px;
+    padding: 0 7px;
+    font-size: 12px;
+    gap: 4px;
+  }
+  html[data-design='bawsala'] .shortlist-pill {
+    min-height: 36px;
+    padding: 0 8px;
+    gap: 5px;
+  }
+  html[data-design='bawsala'] .card-grid {
+    gap: 14px;
+  }
+  html[data-design='bawsala'] .bawsala-spotlight {
+    padding-block: 34px 30px;
+  }
+  html[data-design='bawsala'] .bawsala-headline {
+    font-size: clamp(1.65rem, 7vw, 2.1rem);
+  }
+  html[data-design='bawsala'] .bawsala-lead {
+    font-size: 13.5px;
+    margin-bottom: 22px;
+  }
+  html[data-design='bawsala'] .bawsala-search-form {
+    padding: 5px;
+    gap: 6px;
+  }
+  html[data-design='bawsala'] .bawsala-search-field {
+    padding-inline-start: 8px;
+    gap: 8px;
+  }
+  html[data-design='bawsala'] .bawsala-search-input {
+    font-size: 14px;
+    min-height: 40px;
+  }
+  html[data-design='bawsala'] .bawsala-kbd-btn {
+    display: none;
+  }
+  html[data-design='bawsala'] .bawsala-search-submit {
+    min-height: 40px;
+    padding: 0 14px;
+    font-size: 13.5px;
+  }
+  html[data-design='bawsala'] .bawsala-shortcuts {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    margin-top: 20px;
+  }
+  html[data-design='bawsala'] .bawsala-shortcut {
+    justify-content: flex-start;
+    text-align: start;
+    min-height: 44px;
+    padding: 8px 10px;
+    font-size: 12.5px;
+    line-height: 1.35;
+    min-width: 0;
+  }
+  html[data-design='bawsala'] .bawsala-fields-grid {
+    gap: 8px;
+  }
+  html[data-design='bawsala'] .bawsala-field-item {
+    padding: 13px 12px;
+    gap: 8px;
+  }
+  html[data-design='bawsala'] .bawsala-field-title {
+    font-size: 13.5px;
+  }
+  html[data-design='bawsala'] .bawsala-field-sub {
+    font-size: 12px;
+  }
+  html[data-design='bawsala'] .bawsala-cat-hint,
+  html[data-design='bawsala'] .bawsala-cat-bar {
+    display: none;
+  }
+  html[data-design='bawsala'] .bawsala-cat-row {
+    padding-inline: 4px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html[data-design='bawsala'] .bawsala-cat-row:hover .bawsala-cat-arrow,
+  html[data-design='bawsala'] .bawsala-search-submit:active,
+  html[data-design='bawsala'] .field-card:hover {
+    transform: none !important;
+  }
+}

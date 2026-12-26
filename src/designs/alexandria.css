@@ -1,0 +1,1332 @@
+/* ==========================================================================
+   Madar Design World #2 — Alexandria (إسكندرية)
+   Sunlit Mediterranean Coastal Editorial
+   Bibliotheca Alexandrina light · Deep Harbor Navy · Aegean Blue · Ochre Gold
+   WCAG 2.1 AA >= 4.5:1 verified (Light & Dark) · Strict RTL/LTR logical CSS
+   ALL selectors strictly scoped under html[data-design='alexandria']
+   ========================================================================== */
+
+html[data-design='alexandria'] {
+  /* Light Palette — Sunlit Chalk White, Soft Sea-Glass, Deep Harbor Navy */
+  --bg-canvas: #f8fbfd;
+  --bg-surface: #ffffff;
+  --bg-subtle: #e8f2f8;
+  --bg-subtle-2: #d8e8f2;
+  --bg-elevated: #ffffff;
+
+  --ink-primary: #0a2540;
+  --ink-secondary: #2c4c6b;
+  --ink-muted: #486581;
+  --ink-inverse: #f8fbfd;
+
+  --border-subtle: #c7dce9;
+  --border-strong: #8bb3cc;
+
+  /* Aegean Blue primary accent & Sunlit Ochre Gold active highlight */
+  --accent-clay: #0b63a3;
+  --accent-clay-hover: #084c7e;
+  --accent-clay-ink: #ffffff;
+  --accent-clay-bright: #167bc2;
+  --accent-lime: #f4c44e;
+  --accent-lime-ink: #0a2540;
+
+  /* Harmonized coastal semantic statuses (all >= 4.5:1) */
+  --status-ok-bg: #dff2ec;
+  --status-ok-ink: #0f4d3d;
+  --status-warn-bg: #fdf1d6;
+  --status-warn-ink: #6e4508;
+  --status-danger-bg: #fce4e2;
+  --status-danger-ink: #8b1e24;
+
+  /* Soft ocean-tinted depth */
+  --shadow-sm: 0 4px 14px -4px rgba(10, 37, 64, 0.09);
+  --shadow-md: 0 14px 34px -12px rgba(10, 37, 64, 0.13);
+  --shadow-lg: 0 26px 56px -18px rgba(10, 37, 64, 0.18);
+
+  /* Organic coastal radii */
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  /* Egyptian-designed Arabic display + expressive geometric Latin */
+  --font-ar: 'Alexandria', system-ui, -apple-system, sans-serif;
+  --font-en: 'Bricolage Grotesque', 'Alexandria', system-ui, -apple-system, sans-serif;
+  --font-sans: var(--font-ar);
+
+  --header-h: 78px;
+  --container-max: 1280px;
+
+  /* Coastal watercolor study-field surfaces (all >= 5:1 ink on bg) */
+  --tone-cs-bg: #e1eff8;
+  --tone-cs-ink: #0c4b75;
+  --tone-engineering-bg: #e3ebf5;
+  --tone-engineering-ink: #1d4166;
+  --tone-health-bg: #f6e7e6;
+  --tone-health-ink: #7a2926;
+  --tone-business-bg: #f6efd9;
+  --tone-business-ink: #5c4308;
+  --tone-design-bg: #f7eae0;
+  --tone-design-ink: #7b3a17;
+  --tone-law-bg: #eae8f6;
+  --tone-law-ink: #363069;
+  --tone-sciences-bg: #dcf1f2;
+  --tone-sciences-ink: #0e4e57;
+  --tone-humanities-bg: #f3e8f0;
+  --tone-humanities-ink: #692c54;
+  --tone-agriculture-bg: #e2f0e3;
+  --tone-agriculture-ink: #1e522a;
+  --tone-education-bg: #f5eedd;
+  --tone-education-ink: #5d4512;
+
+  /* Alexandria-specific tokens */
+  --alex-showcase-bg: linear-gradient(155deg, #0a2540 0%, #0e355c 100%);
+  --alex-showcase-border: rgba(140, 195, 232, 0.22);
+  --alex-showcase-ink: #f8fbfd;
+  --alex-showcase-muted: #cde2f2;
+  --alex-showcase-cell: rgba(248, 251, 253, 0.07);
+  --alex-showcase-cell-hover: rgba(248, 251, 253, 0.13);
+  --alex-showcase-line: rgba(140, 195, 232, 0.18);
+  --alex-arc-stroke: rgba(125, 211, 252, 0.24);
+  --alex-arc-gold: rgba(244, 196, 78, 0.34);
+  --alex-hero-glow: radial-gradient(ellipse 85% 60% at 50% -10%, rgba(216, 236, 248, 0.85), transparent 72%);
+}
+
+html[data-design='alexandria'][dir='ltr'] {
+  --font-sans: var(--font-en);
+}
+
+html[data-design='alexandria'][data-theme='dark'] {
+  /* Dark Palette — Deep Mediterranean Night, Luminous Sea-Blue, Warm Gold */
+  --bg-canvas: #071624;
+  --bg-surface: #0d2236;
+  --bg-subtle: #132e47;
+  --bg-subtle-2: #1a3c5c;
+  --bg-elevated: #112a42;
+
+  --ink-primary: #f0f7fc;
+  --ink-secondary: #bdd5e6;
+  --ink-muted: #8eb0c9;
+  --ink-inverse: #071624;
+
+  --border-subtle: #1c3f5e;
+  --border-strong: #356389;
+
+  --accent-clay: #38bdf8;
+  --accent-clay-hover: #7dd3fc;
+  --accent-clay-ink: #071624;
+  --accent-clay-bright: #38bdf8;
+  --accent-lime: #f4c44e;
+  --accent-lime-ink: #071624;
+
+  --status-ok-bg: #0f3831;
+  --status-ok-ink: #8ce5ca;
+  --status-warn-bg: #3b2d12;
+  --status-warn-ink: #f8d27d;
+  --status-danger-bg: #3e1920;
+  --status-danger-ink: #f9b4bc;
+
+  --shadow-sm: 0 4px 16px -4px rgba(2, 10, 18, 0.42);
+  --shadow-md: 0 16px 38px -12px rgba(2, 10, 18, 0.56);
+  --shadow-lg: 0 28px 60px -16px rgba(2, 10, 18, 0.68);
+
+  --tone-cs-bg: #10324a;
+  --tone-cs-ink: #8cd4fa;
+  --tone-engineering-bg: #152e47;
+  --tone-engineering-ink: #9cc6f0;
+  --tone-health-bg: #3a1f24;
+  --tone-health-ink: #f6b3b3;
+  --tone-business-bg: #332a14;
+  --tone-business-ink: #f4d682;
+  --tone-design-bg: #382519;
+  --tone-design-ink: #f4c09b;
+  --tone-law-bg: #232242;
+  --tone-law-ink: #c2bdf2;
+  --tone-sciences-bg: #0e353d;
+  --tone-sciences-ink: #8be0e8;
+  --tone-humanities-bg: #351f30;
+  --tone-humanities-ink: #ebb5db;
+  --tone-agriculture-bg: #143622;
+  --tone-agriculture-ink: #9ce0b2;
+  --tone-education-bg: #352b17;
+  --tone-education-ink: #efd190;
+
+  --alex-showcase-bg: linear-gradient(155deg, #0b1f33 0%, #102d4a 100%);
+  --alex-showcase-border: #265178;
+  --alex-showcase-ink: #f0f7fc;
+  --alex-showcase-muted: #bdd5e6;
+  --alex-showcase-cell: rgba(56, 189, 248, 0.08);
+  --alex-showcase-cell-hover: rgba(56, 189, 248, 0.16);
+  --alex-showcase-line: rgba(125, 211, 252, 0.18);
+  --alex-arc-stroke: rgba(56, 189, 248, 0.22);
+  --alex-arc-gold: rgba(244, 196, 78, 0.3);
+  --alex-hero-glow: radial-gradient(ellipse 85% 58% at 50% -10%, rgba(19, 54, 86, 0.72), transparent 72%);
+}
+
+/* ==========================================================================
+   Typography, Browser Surfaces & Airy Container
+   ========================================================================== */
+
+html[data-design='alexandria'] body {
+  font-family: var(--font-sans);
+  font-size: 15.5px;
+  line-height: 1.76;
+  background: var(--bg-canvas);
+  color: var(--ink-primary);
+  caret-color: var(--accent-clay);
+}
+
+html[data-design='alexandria'] ::selection {
+  background: var(--accent-lime);
+  color: var(--accent-lime-ink);
+}
+
+html[data-design='alexandria'] ::-webkit-scrollbar-track {
+  background: var(--bg-canvas);
+}
+
+html[data-design='alexandria'] ::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border: 2px solid var(--bg-canvas);
+  border-radius: 999px;
+}
+
+html[data-design='alexandria'] :focus-visible {
+  outline: 2.5px solid var(--accent-clay);
+  outline-offset: 3px;
+}
+
+/* Strictly enforce zero letter-spacing in RTL Arabic to preserve ligatures */
+html[data-design='alexandria'][dir='rtl'] h1,
+html[data-design='alexandria'][dir='rtl'] h2,
+html[data-design='alexandria'][dir='rtl'] h3,
+html[data-design='alexandria'][dir='rtl'] h4,
+html[data-design='alexandria'][dir='rtl'] .nav-link,
+html[data-design='alexandria'][dir='rtl'] .btn,
+html[data-design='alexandria'][dir='rtl'] .badge,
+html[data-design='alexandria'][dir='rtl'] .brand-name {
+  letter-spacing: 0 !important;
+}
+
+html[data-design='alexandria'][dir='ltr'] h1 {
+  letter-spacing: -0.03em;
+}
+
+html[data-design='alexandria'][dir='ltr'] h2 {
+  letter-spacing: -0.02em;
+}
+
+html[data-design='alexandria'] .wrap {
+  max-width: var(--container-max);
+  padding-inline: 36px;
+}
+
+html[data-design='alexandria'] .page-header {
+  padding-block: 44px 28px;
+}
+
+html[data-design='alexandria'] .section-block {
+  margin-block: 56px;
+}
+
+html[data-design='alexandria'] .section-head {
+  margin-bottom: 24px;
+}
+
+/* ==========================================================================
+   Translucent Sea-Glass Header & Pill Navigation with Ochre Gold Dot
+   ========================================================================== */
+
+html[data-design='alexandria'] .site-header {
+  background: color-mix(in srgb, var(--bg-canvas) 82%, var(--bg-subtle) 18%);
+  backdrop-filter: blur(18px) saturate(135%);
+  border-bottom: 1px solid color-mix(in srgb, var(--border-subtle) 85%, transparent);
+  box-shadow: 0 2px 16px -8px rgba(10, 37, 64, 0.08);
+}
+
+html[data-design='alexandria'][data-theme='dark'] .site-header {
+  background: color-mix(in srgb, #071624 84%, #132e47 16%);
+  border-bottom-color: var(--border-subtle);
+  box-shadow: 0 4px 20px -10px rgba(2, 10, 18, 0.55);
+}
+
+html[data-design='alexandria'] .brand-mark {
+  border-radius: 12px;
+  background: #0a2540;
+  color: #f4c44e;
+  box-shadow: var(--shadow-sm);
+}
+
+html[data-design='alexandria'][data-theme='dark'] .brand-mark {
+  background: #132e47;
+  color: #f4c44e;
+  border: 1px solid #2b547a;
+}
+
+html[data-design='alexandria'] .brand-dot {
+  color: var(--accent-clay);
+}
+
+html[data-design='alexandria'] .main-nav {
+  gap: 8px;
+}
+
+html[data-design='alexandria'] .nav-link {
+  border-radius: 999px;
+  padding: 9px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+html[data-design='alexandria'] .nav-link:hover {
+  background: var(--bg-subtle);
+  color: var(--ink-primary);
+}
+
+html[data-design='alexandria'] .nav-link.active {
+  background: #0a2540;
+  color: #f8fbfd;
+  font-weight: 700;
+  box-shadow: var(--shadow-sm);
+}
+
+html[data-design='alexandria'][data-theme='dark'] .nav-link.active {
+  background: #132e47;
+  color: #f0f7fc;
+  box-shadow: inset 0 0 0 1px #356389;
+}
+
+html[data-design='alexandria'] .nav-link.active::after {
+  content: '';
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--accent-lime);
+  flex-shrink: 0;
+  margin-inline-start: 2px;
+}
+
+html[data-design='alexandria'] .icon-chip {
+  border-radius: 999px;
+  border-color: var(--border-subtle);
+  background: color-mix(in srgb, var(--bg-surface) 92%, var(--bg-subtle) 8%);
+  padding: 0 13px;
+}
+
+html[data-design='alexandria'] .icon-chip:hover {
+  background: var(--bg-subtle);
+  border-color: var(--border-strong);
+}
+
+html[data-design='alexandria'] .shortlist-pill {
+  border-radius: 999px;
+  padding: 0 15px;
+  background: #0a2540;
+  color: #f8fbfd;
+  box-shadow: var(--shadow-sm);
+}
+
+html[data-design='alexandria'][data-theme='dark'] .shortlist-pill {
+  background: #132e47;
+  color: #f0f7fc;
+  border: 1px solid #356389;
+}
+
+html[data-design='alexandria'] .shortlist-pill .count-badge {
+  background: var(--accent-lime);
+  color: var(--accent-lime-ink);
+}
+
+html[data-design='alexandria'] .design-popover {
+  border-radius: 18px;
+  border-color: var(--border-subtle);
+  background: var(--bg-surface);
+  box-shadow: var(--shadow-lg);
+}
+
+html[data-design='alexandria'] .design-option {
+  border-radius: 12px;
+}
+
+html[data-design='alexandria'] .integrity-strip {
+  background: color-mix(in srgb, var(--bg-subtle) 78%, var(--bg-canvas) 22%);
+  border-bottom-color: var(--border-subtle);
+  color: var(--ink-secondary);
+}
+
+html[data-design='alexandria'] .integrity-dot {
+  background: var(--accent-clay);
+}
+
+/* ==========================================================================
+   Cross-App Components — Buttons, Filters, Badges, Modals & Footer
+   ========================================================================== */
+
+html[data-design='alexandria'] .btn {
+  border-radius: 14px;
+  padding: 11px 20px;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease, transform 0.16s ease;
+}
+
+html[data-design='alexandria'] .btn-primary {
+  background: #0a2540;
+  color: #f8fbfd;
+  border-color: #0a2540;
+  box-shadow: var(--shadow-sm);
+}
+
+html[data-design='alexandria'] .btn-primary:hover:not(:disabled) {
+  background: #0b63a3;
+  border-color: #0b63a3;
+  color: #ffffff;
+}
+
+html[data-design='alexandria'][data-theme='dark'] .btn-primary {
+  background: #38bdf8;
+  color: #071624;
+  border-color: #38bdf8;
+}
+
+html[data-design='alexandria'][data-theme='dark'] .btn-primary:hover:not(:disabled) {
+  background: #7dd3fc;
+  border-color: #7dd3fc;
+  color: #071624;
+}
+
+html[data-design='alexandria'] .btn-accent {
+  background: var(--accent-clay);
+  color: var(--accent-clay-ink);
+  border-color: var(--accent-clay);
+}
+
+html[data-design='alexandria'] .btn-accent:hover:not(:disabled) {
+  background: var(--accent-clay-hover);
+  border-color: var(--accent-clay-hover);
+}
+
+html[data-design='alexandria'] .btn-secondary {
+  background: var(--bg-surface);
+  color: var(--ink-primary);
+  border-color: var(--border-strong);
+}
+
+html[data-design='alexandria'] .btn-secondary:hover:not(:disabled) {
+  background: var(--bg-subtle);
+  border-color: var(--accent-clay);
+}
+
+html[data-design='alexandria'] .btn-icon {
+  border-radius: 12px;
+}
+
+html[data-design='alexandria'] .btn-icon.selected {
+  background: var(--accent-lime);
+  color: var(--accent-lime-ink);
+  border-color: var(--accent-lime-ink);
+}
+
+html[data-design='alexandria'] .filter-panel {
+  border-radius: 18px;
+  padding: 22px;
+  background: var(--bg-subtle);
+  border-color: var(--border-subtle);
+}
+
+html[data-design='alexandria'] .field input,
+html[data-design='alexandria'] .field select,
+html[data-design='alexandria'] .field textarea {
+  border-radius: 12px;
+  border-color: var(--border-subtle);
+  background: var(--bg-surface);
+}
+
+html[data-design='alexandria'] .field input:focus,
+html[data-design='alexandria'] .field select:focus,
+html[data-design='alexandria'] .field textarea:focus {
+  border-color: var(--accent-clay);
+}
+
+html[data-design='alexandria'] .filter-pill {
+  border-radius: 999px;
+  padding: 7px 15px;
+  border-color: var(--border-subtle);
+}
+
+html[data-design='alexandria'] .filter-pill.active {
+  background: #0a2540;
+  color: #f8fbfd;
+  border-color: #0a2540;
+}
+
+html[data-design='alexandria'][data-theme='dark'] .filter-pill.active {
+  background: #38bdf8;
+  color: #071624;
+  border-color: #38bdf8;
+}
+
+html[data-design='alexandria'] .notice-box {
+  border-radius: 16px;
+  padding: 18px 20px;
+}
+
+html[data-design='alexandria'] .tabs-bar {
+  border-radius: 999px;
+  padding: 5px;
+}
+
+html[data-design='alexandria'] .tab-btn {
+  border-radius: 999px;
+  padding: 8px 16px;
+}
+
+html[data-design='alexandria'] .modal-panel,
+html[data-design='alexandria'] .cmd-panel {
+  border-radius: 20px;
+  box-shadow: var(--shadow-lg);
+}
+
+html[data-design='alexandria'] .compare-dock {
+  border-radius: 999px;
+  padding: 10px 18px;
+  background: #0a2540;
+  color: #f8fbfd;
+}
+
+html[data-design='alexandria'][data-theme='dark'] .compare-dock {
+  background: #102a42;
+  color: #f0f7fc;
+  border-color: #356389;
+}
+
+html[data-design='alexandria'] .site-footer {
+  margin-top: 72px;
+  padding-block: 34px 44px;
+  background: color-mix(in srgb, var(--bg-subtle) 55%, var(--bg-surface) 45%);
+  border-top-color: var(--border-subtle);
+}
+
+/* ==========================================================================
+   Cross-App Signature: Spacious University Cards & Editorial Profile Hero
+   ========================================================================== */
+
+html[data-design='alexandria'] .card-grid {
+  gap: 24px;
+}
+
+html[data-design='alexandria'] .uni-card {
+  border-radius: 18px;
+  border-color: var(--border-subtle);
+  background: var(--bg-surface);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, border-color 0.22s ease;
+}
+
+html[data-design='alexandria'] .uni-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-md);
+}
+
+html[data-design='alexandria'] .uni-card-media {
+  height: 196px;
+  background: linear-gradient(145deg, #0a2540 0%, #0e4c7c 100%);
+}
+
+html[data-design='alexandria'] .uni-card-media img.campus-img {
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html[data-design='alexandria'] .uni-card:hover .uni-card-media img.campus-img {
+  transform: scale(1.035);
+}
+
+html[data-design='alexandria'] .uni-card-media-fallback {
+  background: radial-gradient(circle at 22% 20%, rgba(244, 196, 78, 0.16), transparent 58%),
+    linear-gradient(145deg, #0a2540 0%, #0e4a7b 100%);
+  color: #f0f7fc;
+}
+
+html[data-design='alexandria'] .uni-card-kind {
+  top: 12px;
+  inset-inline-end: 12px;
+  padding: 5px 12px;
+  background: rgba(7, 22, 36, 0.8);
+  color: #f8fbfd;
+  backdrop-filter: blur(6px);
+}
+
+html[data-design='alexandria'] .uni-logo-badge {
+  bottom: 12px;
+  inset-inline-start: 14px;
+  border-radius: 12px;
+  border-color: rgba(10, 37, 64, 0.12);
+}
+
+html[data-design='alexandria'] .uni-card-body {
+  padding: 20px 22px 18px;
+  gap: 10px;
+}
+
+html[data-design='alexandria'] .uni-card-title {
+  font-size: 18px;
+  line-height: 1.42;
+}
+
+html[data-design='alexandria'] .uni-card-actions {
+  padding: 14px 22px 18px;
+}
+
+html[data-design='alexandria'] .coverage-fill {
+  background: var(--accent-clay);
+}
+
+html[data-design='alexandria'] .program-card,
+html[data-design='alexandria'] .catalog-row,
+html[data-design='alexandria'] .stat-card,
+html[data-design='alexandria'] .detail-cell,
+html[data-design='alexandria'] .estimator-panel,
+html[data-design='alexandria'] .field-card,
+html[data-design='alexandria'] .interest-card,
+html[data-design='alexandria'] details.tbn-details {
+  border-radius: 16px;
+  box-shadow: var(--shadow-sm);
+}
+
+html[data-design='alexandria'] .catalog-list {
+  gap: 16px;
+}
+
+/* Tall Editorial University Profile Hero (360px) with Deep Harbor Scrim */
+html[data-design='alexandria'] .profile-hero {
+  min-height: 360px;
+  border-radius: 20px;
+  padding: 38px;
+  background: linear-gradient(145deg, #0a2540 0%, #0e4a7b 100%);
+  box-shadow: var(--shadow-md);
+}
+
+html[data-design='alexandria'] .profile-hero-scrim {
+  background: linear-gradient(to top, rgba(7, 22, 36, 0.9) 0%, rgba(10, 37, 64, 0.42) 56%, rgba(10, 37, 64, 0.14) 100%);
+}
+
+html[data-design='alexandria'][dir='rtl'] .profile-hero-scrim {
+  background: linear-gradient(to left, rgba(7, 22, 36, 0.9) 0%, rgba(10, 37, 64, 0.46) 56%, rgba(10, 37, 64, 0.14) 100%),
+    linear-gradient(to top, rgba(7, 22, 36, 0.78) 0%, transparent 58%);
+}
+
+html[data-design='alexandria'][dir='ltr'] .profile-hero-scrim {
+  background: linear-gradient(to right, rgba(7, 22, 36, 0.9) 0%, rgba(10, 37, 64, 0.46) 56%, rgba(10, 37, 64, 0.14) 100%),
+    linear-gradient(to top, rgba(7, 22, 36, 0.78) 0%, transparent 58%);
+}
+
+html[data-design='alexandria'] .profile-hero-logo {
+  border-radius: 16px;
+}
+
+html[data-design='alexandria'] .photo-credit-pill {
+  background: rgba(7, 22, 36, 0.78);
+  color: #f8fbfd;
+}
+
+html[data-design='alexandria'] .map-canvas {
+  border-radius: 18px;
+  box-shadow: var(--shadow-sm);
+}
+
+/* ==========================================================================
+   Bespoke Home Page — Sunlit Coastal Discovery (.alex-*)
+   ========================================================================== */
+
+@keyframes alexCoastSettle {
+  from {
+    opacity: 0.9;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+html[data-design='alexandria'] .alex-home {
+  overflow-x: clip;
+}
+
+html[data-design='alexandria'] .alex-hero-band {
+  position: relative;
+  background: var(--alex-hero-glow);
+  border-bottom: 1px solid color-mix(in srgb, var(--border-subtle) 70%, transparent);
+  padding-block: 52px 58px;
+}
+
+html[data-design='alexandria'] .alex-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.48fr) minmax(0, 1fr);
+  gap: 44px;
+  align-items: center;
+  animation: alexCoastSettle 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+html[data-design='alexandria'] .alex-hero-main {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+html[data-design='alexandria'] .alex-hero-title {
+  font-size: clamp(2.15rem, 4.3vw, 3.55rem);
+  font-weight: 800;
+  line-height: 1.22;
+  color: var(--ink-primary);
+  max-width: 17ch;
+  text-wrap: balance;
+}
+
+html[data-design='alexandria'][dir='ltr'] .alex-hero-title {
+  line-height: 1.1;
+  max-width: 16ch;
+}
+
+html[data-design='alexandria'] .alex-hero-lead {
+  font-size: clamp(1rem, 1.35vw, 1.125rem);
+  line-height: 1.85;
+  color: var(--ink-secondary);
+  max-width: 54ch;
+}
+
+/* Prominent Sunlit Pill Search Bar */
+html[data-design='alexandria'] .alex-search-form {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px;
+  margin-top: 4px;
+  border-radius: 999px;
+  background: var(--bg-surface);
+  border: 1.5px solid var(--border-strong);
+  box-shadow: var(--shadow-md);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+html[data-design='alexandria'] .alex-search-form:focus-within {
+  border-color: var(--accent-clay);
+  box-shadow: 0 14px 36px -12px rgba(11, 99, 163, 0.22);
+}
+
+html[data-design='alexandria'] .alex-search-field {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+  min-width: 0;
+  padding-inline-start: 16px;
+}
+
+html[data-design='alexandria'] .alex-search-icon {
+  color: var(--accent-clay);
+  flex-shrink: 0;
+}
+
+html[data-design='alexandria'] .alex-search-input {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  border: 0;
+  background: transparent;
+  color: var(--ink-primary);
+  font-size: 15px;
+  outline: none;
+}
+
+html[data-design='alexandria'] .alex-search-input::placeholder {
+  color: var(--ink-muted);
+}
+
+html[data-design='alexandria'] .alex-search-submit {
+  border-radius: 999px;
+  padding-inline: 24px;
+  min-height: 46px;
+  flex-shrink: 0;
+}
+
+html[data-design='alexandria'] .alex-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 2px;
+}
+
+html[data-design='alexandria'] .alex-pill-btn {
+  border-radius: 999px;
+  padding: 12px 24px;
+  min-height: 48px;
+}
+
+/* Companion Block: Committed Deep-Aegean Coastal Showcase (#0a2540) */
+html[data-design='alexandria'] .alex-showcase {
+  position: relative;
+  min-width: 0;
+  border-radius: 22px;
+  padding: 30px;
+  background: var(--alex-showcase-bg);
+  color: var(--alex-showcase-ink);
+  border: 1px solid var(--alex-showcase-border);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+html[data-design='alexandria'] .alex-showcase-arcs {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+html[data-design='alexandria'] .alex-showcase-head,
+html[data-design='alexandria'] .alex-metrics-grid,
+html[data-design='alexandria'] .alex-portals {
+  position: relative;
+  z-index: 1;
+}
+
+html[data-design='alexandria'] .alex-showcase-head h2 {
+  font-size: 1.25rem;
+  line-height: 1.38;
+  color: var(--alex-showcase-ink);
+  margin-bottom: 6px;
+}
+
+html[data-design='alexandria'] .alex-showcase-head p {
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: var(--alex-showcase-muted);
+}
+
+html[data-design='alexandria'] .alex-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+html[data-design='alexandria'] .alex-metric {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 16px;
+  border-radius: 14px;
+  background: var(--alex-showcase-cell);
+  border: 1px solid var(--alex-showcase-line);
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+html[data-design='alexandria'] .alex-metric:hover {
+  background: var(--alex-showcase-cell-hover);
+  border-color: rgba(244, 196, 78, 0.45);
+  transform: translateY(-2px);
+}
+
+html[data-design='alexandria'] .alex-metric strong {
+  font-size: clamp(1.55rem, 2.3vw, 2rem);
+  font-weight: 800;
+  line-height: 1.15;
+  color: #f4c44e;
+}
+
+html[data-design='alexandria'] .alex-metric span {
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--alex-showcase-muted);
+}
+
+html[data-design='alexandria'] .alex-portals {
+  padding-top: 18px;
+  border-top: 1px solid var(--alex-showcase-line);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+html[data-design='alexandria'] .alex-portals-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--alex-showcase-muted);
+}
+
+html[data-design='alexandria'] .alex-portals-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+html[data-design='alexandria'] .alex-portal-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 38px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: rgba(248, 251, 253, 0.11);
+  border: 1px solid rgba(205, 226, 242, 0.24);
+  color: #f8fbfd;
+  font-size: 13px;
+  font-weight: 700;
+  transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+}
+
+html[data-design='alexandria'] .alex-portal-chip:hover {
+  background: #f4c44e;
+  border-color: #f4c44e;
+  color: #0a2540;
+}
+
+/* ==========================================================================
+   Section 2: 3 Large Editorial Doors ("Where would you like to begin?")
+   ========================================================================== */
+
+html[data-design='alexandria'] .alex-section {
+  padding-block: 56px 0;
+}
+
+html[data-design='alexandria'] .alex-section-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 26px;
+  flex-wrap: wrap;
+}
+
+html[data-design='alexandria'] .alex-section-head h2 {
+  font-size: clamp(1.5rem, 2.5vw, 2.05rem);
+  color: var(--ink-primary);
+  margin-bottom: 6px;
+}
+
+html[data-design='alexandria'] .alex-section-head p {
+  font-size: 15px;
+  color: var(--ink-secondary);
+  max-width: 60ch;
+  line-height: 1.7;
+}
+
+html[data-design='alexandria'] .alex-doors-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+html[data-design='alexandria'] .alex-door {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 28px 26px 24px;
+  border-radius: 18px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.22s ease, box-shadow 0.26s ease, background-color 0.22s ease;
+}
+
+html[data-design='alexandria'] .alex-door.is-featured {
+  background: linear-gradient(165deg, var(--bg-surface) 0%, var(--bg-subtle) 100%);
+  border-color: color-mix(in srgb, var(--accent-clay) 36%, var(--border-subtle) 64%);
+}
+
+html[data-design='alexandria'] .alex-door:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent-clay);
+  box-shadow: var(--shadow-md);
+}
+
+html[data-design='alexandria'] .alex-door-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+html[data-design='alexandria'] .alex-door-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+  background: var(--bg-subtle);
+  color: var(--accent-clay);
+  border: 1px solid var(--border-subtle);
+  flex-shrink: 0;
+}
+
+html[data-design='alexandria'] .alex-door.is-featured .alex-door-icon {
+  background: #0a2540;
+  color: #f4c44e;
+  border-color: #0a2540;
+}
+
+html[data-design='alexandria'][data-theme='dark'] .alex-door.is-featured .alex-door-icon {
+  background: #132e47;
+  color: #f4c44e;
+  border-color: #356389;
+}
+
+html[data-design='alexandria'] .alex-door-meta {
+  font-size: 12.5px;
+  font-weight: 700;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: var(--bg-subtle);
+  color: var(--ink-secondary);
+}
+
+html[data-design='alexandria'] .alex-door h3 {
+  font-size: 1.24rem;
+  line-height: 1.38;
+  color: var(--ink-primary);
+}
+
+html[data-design='alexandria'] .alex-door p {
+  font-size: 14.5px;
+  line-height: 1.75;
+  color: var(--ink-secondary);
+}
+
+html[data-design='alexandria'] .alex-door-foot {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--accent-clay);
+}
+
+html[data-design='alexandria'] .alex-door-arrow {
+  transition: transform 0.22s ease;
+}
+
+html[data-design='alexandria'][dir='rtl'] .alex-door:hover .alex-door-arrow {
+  transform: translateX(-4px);
+}
+
+html[data-design='alexandria'][dir='ltr'] .alex-door:hover .alex-door-arrow {
+  transform: translateX(4px);
+}
+
+/* ==========================================================================
+   Section 3: Campus Photography Spotlight (Spacious 2x2 Gallery Grid)
+   ========================================================================== */
+
+html[data-design='alexandria'] .alex-spotlight-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 26px;
+}
+
+html[data-design='alexandria'] .alex-spotlight-grid .uni-card-media {
+  height: 244px;
+}
+
+html[data-design='alexandria'] .alex-spotlight-grid .uni-card-title {
+  font-size: 19px;
+}
+
+/* ==========================================================================
+   Section 4: All 10 Study Fields (Breathable 5x2 Editorial Strip)
+   ========================================================================== */
+
+html[data-design='alexandria'] .alex-fields-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 18px;
+}
+
+html[data-design='alexandria'] .alex-field-tile {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  text-align: start;
+  padding: 0;
+  border-radius: 16px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.24s ease;
+}
+
+html[data-design='alexandria'] .alex-field-tile:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent-clay);
+  box-shadow: var(--shadow-md);
+}
+
+html[data-design='alexandria'] .alex-field-art {
+  height: 112px;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+}
+
+html[data-design='alexandria'] .alex-field-art svg {
+  width: 78px;
+  height: 68px;
+}
+
+html[data-design='alexandria'] .alex-field-art[data-tone='cs'] { background: var(--tone-cs-bg); color: var(--tone-cs-ink); }
+html[data-design='alexandria'] .alex-field-art[data-tone='engineering'] { background: var(--tone-engineering-bg); color: var(--tone-engineering-ink); }
+html[data-design='alexandria'] .alex-field-art[data-tone='health'] { background: var(--tone-health-bg); color: var(--tone-health-ink); }
+html[data-design='alexandria'] .alex-field-art[data-tone='business'] { background: var(--tone-business-bg); color: var(--tone-business-ink); }
+html[data-design='alexandria'] .alex-field-art[data-tone='design'] { background: var(--tone-design-bg); color: var(--tone-design-ink); }
+html[data-design='alexandria'] .alex-field-art[data-tone='law'] { background: var(--tone-law-bg); color: var(--tone-law-ink); }
+html[data-design='alexandria'] .alex-field-art[data-tone='sciences'] { background: var(--tone-sciences-bg); color: var(--tone-sciences-ink); }
+html[data-design='alexandria'] .alex-field-art[data-tone='humanities'] { background: var(--tone-humanities-bg); color: var(--tone-humanities-ink); }
+html[data-design='alexandria'] .alex-field-art[data-tone='agriculture'] { background: var(--tone-agriculture-bg); color: var(--tone-agriculture-ink); }
+html[data-design='alexandria'] .alex-field-art[data-tone='education'] { background: var(--tone-education-bg); color: var(--tone-education-ink); }
+
+html[data-design='alexandria'] .alex-field-body {
+  padding: 16px 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+html[data-design='alexandria'] .alex-field-body h3 {
+  font-size: 15px;
+  line-height: 1.4;
+  color: var(--ink-primary);
+  overflow-wrap: break-word;
+}
+
+html[data-design='alexandria'] .alex-field-body p {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--ink-secondary);
+}
+
+html[data-design='alexandria'] .alex-field-cue {
+  margin-top: auto;
+  padding-top: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--accent-clay);
+}
+
+/* ==========================================================================
+   Section 5: Quiet, Warm Bottom Invitation to #interests
+   ========================================================================== */
+
+html[data-design='alexandria'] .alex-undecided {
+  margin-top: 60px;
+  padding: 36px 40px;
+  border-radius: 20px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+
+html[data-design='alexandria'] .alex-undecided-lead {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  flex: 1 1 380px;
+  min-width: 0;
+}
+
+html[data-design='alexandria'] .alex-undecided-mark {
+  width: 50px;
+  height: 50px;
+  border-radius: 16px;
+  background: var(--accent-lime);
+  color: var(--accent-lime-ink);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  box-shadow: var(--shadow-sm);
+}
+
+html[data-design='alexandria'] .alex-undecided-copy {
+  min-width: 0;
+}
+
+html[data-design='alexandria'] .alex-undecided-copy h2 {
+  font-size: clamp(1.35rem, 2.2vw, 1.7rem);
+  color: var(--ink-primary);
+  margin-bottom: 6px;
+}
+
+html[data-design='alexandria'] .alex-undecided-copy p {
+  font-size: 15px;
+  line-height: 1.75;
+  color: var(--ink-secondary);
+  max-width: 56ch;
+}
+
+/* ==========================================================================
+   Responsive Breakpoints (Spacious 2-col Universities <= 1240px -> 390px safe)
+   ========================================================================== */
+
+@media (max-width: 1240px) {
+  html[data-design='alexandria'] .card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+}
+
+@media (max-width: 1080px) {
+  html[data-design='alexandria'] .alex-fields-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+  }
+}
+
+@media (max-width: 960px) {
+  html[data-design='alexandria'] .wrap {
+    padding-inline: 22px;
+  }
+  html[data-design='alexandria'] .alex-hero-band {
+    padding-block: 36px 40px;
+  }
+  html[data-design='alexandria'] .alex-hero {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  html[data-design='alexandria'] .alex-hero-title {
+    max-width: none;
+  }
+  html[data-design='alexandria'] .alex-doors-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+
+@media (max-width: 720px) {
+  html[data-design='alexandria'] .alex-spotlight-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  html[data-design='alexandria'] .alex-spotlight-grid .uni-card-media {
+    height: 208px;
+  }
+  html[data-design='alexandria'] .alex-undecided {
+    padding: 26px 22px;
+  }
+}
+
+@media (max-width: 640px) {
+  html[data-design='alexandria'] .wrap {
+    padding-inline: 14px;
+  }
+  html[data-design='alexandria'] .icon-chip {
+    min-width: 36px;
+    min-height: 38px;
+    padding: 0 7px;
+  }
+  html[data-design='alexandria'] .shortlist-pill {
+    min-height: 38px;
+    padding: 0 9px;
+  }
+  html[data-design='alexandria'] .card-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  html[data-design='alexandria'] .alex-fields-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  html[data-design='alexandria'] .alex-field-art {
+    height: 92px;
+    padding: 12px;
+  }
+  html[data-design='alexandria'] .alex-field-art svg {
+    width: 64px;
+    height: 56px;
+  }
+  html[data-design='alexandria'] .alex-field-body {
+    padding: 13px 12px 14px;
+  }
+  html[data-design='alexandria'] .alex-field-body h3 {
+    font-size: 14px;
+  }
+  html[data-design='alexandria'] .alex-field-body p {
+    font-size: 12.5px;
+  }
+  html[data-design='alexandria'] .alex-search-form {
+    flex-direction: column;
+    align-items: stretch;
+    border-radius: 20px;
+    padding: 10px;
+    gap: 8px;
+  }
+  html[data-design='alexandria'] .alex-search-field {
+    padding-inline: 10px;
+  }
+  html[data-design='alexandria'] .alex-search-submit {
+    width: 100%;
+    border-radius: 14px;
+  }
+  html[data-design='alexandria'] .alex-hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  html[data-design='alexandria'] .alex-pill-btn {
+    width: 100%;
+  }
+  html[data-design='alexandria'] .alex-showcase {
+    padding: 22px 18px;
+    border-radius: 18px;
+  }
+  html[data-design='alexandria'] .alex-metric {
+    padding: 14px 12px;
+  }
+  html[data-design='alexandria'] .alex-section {
+    padding-top: 42px;
+  }
+  html[data-design='alexandria'] .alex-undecided {
+    margin-top: 42px;
+  }
+  html[data-design='alexandria'] .alex-undecided-lead {
+    flex-direction: column;
+    gap: 12px;
+  }
+  html[data-design='alexandria'] .profile-hero {
+    min-height: 290px;
+    padding: 22px;
+    border-radius: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html[data-design='alexandria'] .alex-hero,
+  html[data-design='alexandria'] .uni-card,
+  html[data-design='alexandria'] .uni-card-media img.campus-img,
+  html[data-design='alexandria'] .alex-door,
+  html[data-design='alexandria'] .alex-door-arrow,
+  html[data-design='alexandria'] .alex-field-tile,
+  html[data-design='alexandria'] .alex-metric {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+  }
+}
